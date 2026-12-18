@@ -1,0 +1,141 @@
+UNSEEN REALITY — EPISODE 67
+FACT CHECK AND SOURCES — "Thumba: The Church Where India's Space Program
+Began"
+
+====================================================================
+1. THE LAUNCH
+====================================================================
+CLAIM  21 November 1963, about 6:25 pm, Thumba: a two-stage Nike-Apache
+       sounding rocket, first rocket from Indian soil.
+SRC    VSSC "Genesis" (vssc.gov.in) — "On November 21, 1963, a two stage
+       sounding rocket, Nike-Apache, was launched from TERLS"; multiple
+       independent accounts give the 6:25 pm time.
+STATUS Confirmed. The exact minute is from secondary accounts; the date
+       is from ISRO's own history page.
+
+CLAIM  Payload: sodium vapour, producing a luminous cloud tracked by
+       ground cameras to measure upper-atmosphere winds; data on the
+       equatorial electrojet.
+SRC    VSSC; launch accounts; standard sodium-vapour technique.
+STATUS Confirmed.
+
+CLAIM  Apogee around 200 km.
+SRC    Nike-Apache programme specifications (NASA): ~100-200 km class.
+STATUS Given as "do sau kilometer tak" — the upper end of the vehicle's
+       range. Acceptable; the stat card says "~200 km".
+
+====================================================================
+2. WHY THUMBA
+====================================================================
+CLAIM  Thumba sits almost on the geomagnetic equator, where the dip angle
+       approaches zero, making the equatorial electrojet directly
+       observable; balloons cannot reach the altitude, satellites fly
+       above it.
+SRC    VSSC "Genesis"; standard aeronomy.
+STATUS Confirmed. Stat card: "0° dip angle".
+
+CLAIM  Open sea to the west (Arabian Sea) for downrange safety.
+SRC    Mission-planning logic, stated in every history of the site; the
+       TERLS map plate shows the sea boundary.
+STATUS Confirmed as the standard explanation.
+
+====================================================================
+3. THE CHURCH AND THE LAND
+====================================================================
+CLAIM  The site held a fishing village, a school and St Mary Magdalene
+       Church; the bishop was Rev. Peter Bernard Pereira; he put the
+       question to his Sunday congregation; the parish agreed and moved
+       to a new church in about 100 days; the church became the workshop,
+       the bishop's house the office, cattle sheds the labs.
+SRC    VSSC "Genesis" (church used as office/laboratories; Bishop's House
+       as the TERLS Director's office); multiple accounts of the
+       congregation vote and the ~100-day relocation.
+STATUS Confirmed in substance. The "100 days" figure appears in several
+       accounts and is presented as approximate.
+HONESTY NOTE: accounts differ on whether Sarabhai asked the bishop alone
+       or the congregation was consulted through the Mass. The episode
+       follows the version in which the congregation decided — which is
+       the more widely repeated one — and words it as "bishop ne
+       congregation se poochha".
+
+====================================================================
+4. PEOPLE AND DATES
+====================================================================
+CLAIM  INCOSPAR formed February 1962 under the Department of Atomic Energy,
+       chaired by Vikram Sarabhai, with Homi Bhabha heading the DAE.
+SRC    VSSC; INCOSPAR records summarised in the same sources.
+STATUS Confirmed.
+
+CLAIM  Sarabhai founded the Physical Research Laboratory, Ahmedabad, in
+       1947; was born in 1919; died 30 December 1971, aged 52, at
+       Trivandrum.
+SRC    Standard biography (PRL, ISRO).
+STATUS Confirmed. Narration says "bavan saal" (52).
+
+CLAIM  ISRO formed 15 August 1969, replacing INCOSPAR.
+SRC    ISRO history.
+STATUS Confirmed.
+
+CLAIM  2 February 1968: Indira Gandhi dedicated TERLS to the United
+       Nations; sounding rockets from the US, USSR, France, Japan and
+       Germany were flown from Thumba.
+SRC    VSSC "Genesis" (dedication date and the list of countries).
+STATUS Confirmed.
+
+CLAIM  First indigenous Rohini sounding rocket flew in 1967.
+SRC    Rohini Sounding Rocket programme history (RH-75, 1967).
+STATUS Confirmed.
+
+CLAIM  VSSC formed in 1972 (TERLS and other units brought under it).
+SRC    VSSC "Genesis" — July 1972.
+STATUS Confirmed.
+
+CLAIM  A. P. J. Abdul Kalam worked at Thumba after training at NASA's
+       Wallops Island; later SLV-3 project director, head of the missile
+       programme, and President of India.
+SRC    Standard biography.
+STATUS Confirmed. NOTE: the bicycle story is told here as a team image,
+       not attributed personally to Kalam, because the accounts do not
+       name the rider.
+
+CLAIM  SITE (Satellite Instructional Television Experiment) 1975-76 took
+       educational TV to about 2,400 villages.
+SRC    ISRO/NASA SITE records.
+STATUS Confirmed. Stat card: "2,400 villages, 1975-76".
+
+CLAIM  Aryabhata, India's first satellite, launched 1975.
+SRC    ISRO. (Also the subject of EP62.)
+STATUS Confirmed.
+
+====================================================================
+5. WHAT IS NOT CLAIMED
+====================================================================
+- The video does not claim the church building is shown. It says the
+  building is a museum today, and no church photograph is used anywhere.
+- The video does not say who rode the bicycle. Accounts say components
+  came by bicycle and bullock cart; the famous photograph shows a nose
+  cone on a bicycle. The narration attributes the act to the team.
+- The telegram quote "Gee whiz, wonderful rocket show" is reported in
+  secondary accounts; it is presented as a quote, not as verified
+  archival text.
+
+====================================================================
+6. THINGS A CAREFUL VIEWER MIGHT CHALLENGE
+====================================================================
+1. Some accounts say the church was handed over by the local community in
+   1962, others in early 1963, before the November launch. The video does
+   not give the handover year, deliberately.
+2. "Sau din" is approximate across sources.
+3. The Nike-Apache photograph at "Fort Churchill" is NASA archival and is
+   used for the vehicle only — labelled in credits.
+
+====================================================================
+7. SOURCES
+====================================================================
+- Vikram Sarabhai Space Centre, "Genesis" (vssc.gov.in)
+- ISRO history pages on INCOSPAR, TERLS, the Rohini sounding rockets and
+  the 1968 UN dedication
+- Thunder-sounding-rocket and Nike-Apache programme documentation (NASA)
+- Press and feature accounts of the 21 November 1963 launch
+- Standard biographies of Vikram Sarabhai and A. P. J. Abdul Kalam
+- SITE (1975-76) programme records

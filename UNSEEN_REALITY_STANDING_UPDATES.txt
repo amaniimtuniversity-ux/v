@@ -667,3 +667,42 @@ NEW LESSONS
 
 WORKSPACE: no video files kept.
 Next: EP67 = Thumba.
+
+====================================================================
+EPISODE 67 — "THUMBA: THE CHURCH WHERE INDIA'S SPACE PROGRAM BEGAN"
+Appended 2026-11-24.
+====================================================================
+DELIVERED
+- Master ep67_thumba.mp4 — 1080p30, 636.53 s (10:36), 44.8 MB,
+  -16.7 LUFS / TP -1.5 dBFS / LRA 13.6 LU. FIRST CLEAN RENDER since EP62
+  (no chapter re-renders, no fixes after the master was built).
+- Shorts ep67_short1/2/3.mp4 — 28.5 / 25.6 / 34.2 s.
+- Thumbnail ep67_thumbnail.jpg — 1963 Nike-Apache on the launcher,
+  "INDIA'S FIRST ROCKET / BY BICYCLE".
+- Kits: upload, shorts, fact-check, credits, duplicate check, completion
+  record, narration, ur_studio/ep67_spec.json.
+- Pushed: repo files + release tag ep67 (4 MP4 assets), local MP4s
+  deleted.
+
+NEW LESSONS
+1. SOME SUBJECTS HAVE NO FREE IMAGE FOR THE CENTRAL OBJECT. The Thumba
+   church — the whole point of the episode — has no free-licensed
+   photograph anywhere. The correct move is NOT a substitute church, NOT a
+   render, and NOT silence: show the surrounding real material, say in
+   narration what the building is today, and state the gap in the credits.
+   Audiences accept "this is what survives"; they do not accept a fake.
+2. NEVER BLOW UP A SCAN TO FILL A 2800 px PLATE. 1960s scans at 350-750 px
+   look like forgeries at 7x. Use the framed-archival-print treatment
+   (fit at 0.46-0.52 W on a dark ground with a thin border) and let the
+   grain be visible.
+3. BITRATE IS CONTENT-DRIVEN: a photo-only historical episode encodes at
+   ~440-560 kb/s at crf 27 and still looks right (44.8 MB for 10:36).
+   Do not "fix" a small file size on a static episode.
+4. THUMBNAIL CROP FIX that recurs: a portrait scan cropped to a landscape
+   panel must be cropped by PANEL HEIGHT (crop_h = w0 * H / panel_w), not
+   by zooming into the subject, or the context (people, horizon) is lost.
+5. SPEECH TOTAL 291.7 s this time vs 293.7 (EP66) vs 343.9 (EP64).
+   Interludes of 50-58 s each landed 10:36 exactly.
+
+WORKSPACE: no video files kept.
+Next: EP68 = solar storms / space weather.

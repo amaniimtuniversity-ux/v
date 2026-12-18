@@ -1,0 +1,463 @@
+{
+ "ep": 67,
+ "title": "Thumba: The Church Where India's Space Program Began",
+ "tagline": "21 November 1963, 6:25 pm",
+ "cta": "Sarabhai said space is for the poor. Which mission helps the ordinary Indian most: weather, internet, or GPS? Tell us in the comments.",
+ "outro_sub": "Sources and image credits: description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep67",
+ "music": "/home/user/.cache/ep67/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 34.0,
+ "gap": 5.5,
+ "out": "/home/user/ep67_thumba.mp4",
+ "short_prefix": "/home/user/ep67_short",
+ "short_chapters": [
+  "S02",
+  "S04",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "audio": "/home/user/.cache/ep67/audio/S00.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/terls1.jpg",
+     "caption": "21 November 1963. 6:25 pm. Thumba.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/terls_launch.jpg",
+     "caption": "A rocket lifted off from a church courtyard.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/thumba_beach.jpg",
+     "caption": "Kerala coast. A fishing village.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "audio": "/home/user/.cache/ep67/audio/X1.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/terls_loc.jpg",
+     "caption": "Almost exactly on the magnetic equator.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/nikeapache.jpg",
+     "caption": "A two-stage sounding rocket, from NASA.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "audio": "/home/user/.cache/ep67/audio/S01.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/terls_loc.jpg",
+     "caption": "Why here: the equatorial electrojet passes overhead.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "0°",
+      "dip angle at Thumba"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/thumba_beach.jpg",
+     "caption": "And to the west: open sea. Nothing to hit.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/nikeapache.jpg",
+     "caption": "Balloons cannot reach it. Satellites fly above it.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep67/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/vssc_exhibit.jpg",
+     "caption": "The church is a space museum today.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/thumba_beach.jpg",
+     "caption": "The village agreed to move. It took about 100 days.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "100 days",
+      "to relocate the whole parish"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/terls1.jpg",
+     "caption": "The nave became the rocket workshop.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/home/user/.cache/ep67/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/sarabhai.jpg",
+     "caption": "Vikram Sarabhai, physicist, Ahmedabad.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/sarabhai2.jpg",
+     "caption": "1962: INCOSPAR formed. He chairs it.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/vssc_exhibit.jpg",
+     "caption": "Under the Department of Atomic Energy, with Homi Bhabha.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep67/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/terls1.jpg",
+     "caption": "No roads. No cranes. No vehicles.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/nikeapache.jpg",
+     "caption": "The nose cone came on a bicycle.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/terls_launch.jpg",
+     "caption": "After the launch he wired: \"Gee whiz, wonderful rocket show.\"",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/home/user/.cache/ep67/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/terls_launch.jpg",
+     "caption": "The first flight: 21 November 1963.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/nikeapache.jpg",
+     "caption": "Nike-Apache: two stages, sodium vapour payload.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "~200 km",
+      "apogee"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/thumba_beach.jpg",
+     "caption": "A glowing sodium cloud, tracked by cameras on the ground.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "audio": "/home/user/.cache/ep67/audio/X2.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/sarabhai_statue.jpg",
+     "caption": "The programme was bigger than one rocket.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/terls_loc.jpg",
+     "caption": "A range open to the world.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep67/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/terls_loc.jpg",
+     "caption": "2 February 1968: dedicated to the United Nations.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/nikeapache.jpg",
+     "caption": "US, USSR, France, Japan, Germany all flew from here.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/vssc_exhibit.jpg",
+     "caption": "1969: ISRO. 1972: Vikram Sarabhai Space Centre.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "audio": "/home/user/.cache/ep67/audio/S07.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/kalam.jpg",
+     "caption": "One of the young engineers: A. P. J. Abdul Kalam.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/kalam.jpg",
+     "caption": "Trained at Wallops Island, then worked at Thumba.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/sarabhai_statue.jpg",
+     "caption": "Later: SLV-3, the missile programme, the presidency.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/home/user/.cache/ep67/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/thumba_beach.jpg",
+     "caption": "1975: SITE took television to 2,400 villages.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2,400",
+      "villages, 1975-76"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/sarabhai2.jpg",
+     "caption": "Sarabhai died on 30 December 1971, aged 52.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/terls_launch.jpg",
+     "caption": "Aryabhata, India’s first satellite, flew in 1975.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "audio": "/home/user/.cache/ep67/audio/X3.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/vssc_exhibit.jpg",
+     "caption": "The church, the office, the sheds.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/terls1.jpg",
+     "caption": "All of it improvised.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "audio": "/home/user/.cache/ep67/audio/S09.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/vssc_exhibit.jpg",
+     "caption": "Today: a museum, not a workshop.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/terls_launch.jpg",
+     "caption": "One church. One bicycle. One telegram.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/sarabhai_statue.jpg",
+     "caption": "Which mission helps the ordinary Indian most?",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "audio": "/home/user/.cache/ep67/audio/X4.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/thumba_beach.jpg",
+     "caption": "1963 to 2026.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep67/plate/terls1.jpg",
+     "caption": "It started on this beach.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  }
+ ]
+}

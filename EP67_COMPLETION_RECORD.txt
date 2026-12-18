@@ -1,0 +1,108 @@
+UNSEEN REALITY — EPISODE 67
+COMPLETION RECORD
+"Thumba: The Church Where India's Space Program Began"
+Closed 2026-11-24. Fourth episode under publish-then-delete; third with
+English titles.
+
+====================================================================
+1. DELIVERED
+====================================================================
+MASTER
+  ep67_thumba.mp4
+  1920x1080 · 30 fps · 636.53 s (10 min 36 s) · 44.8 MB · 562 kb/s
+  (low bitrate because almost every plate is a static archival
+  photograph — crf 27 preserves what is there)
+  H.264 + AAC 113k 48 kHz stereo
+  Integrated loudness -16.7 LUFS · true peak -1.5 dBFS · LRA 13.6 LU
+  One full render; no chapter re-renders were needed this time. That is
+  the first clean run since EP62.
+
+SHORTS (1080x1920)
+  ep67_short1.mp4  28.45 s  2.7 MB  the church that said yes  (S02)
+  ep67_short2.mp4  25.57 s  2.6 MB  the nose cone on a bicycle (S04)
+  ep67_short3.mp4  34.20 s  2.9 MB  Thumba to ISRO            (S06)
+
+THUMBNAIL
+  ep67_thumbnail.jpg 1280x720 — the real 1963 Nike-Apache on its launcher
+  at Thumba, "THUMBA, 1963 / INDIA'S FIRST ROCKET / Launched from a
+  church. / BY BICYCLE".
+
+TEXT
+  ep67_youtube_upload_kit.txt · ep67_shorts_reels_kit.txt
+  ep67_fact_check_and_sources.txt · EP67_CREDITS_AND_LICENSES.txt
+  ep67_duplicate_check.txt · ep67_production_notes/
+  NARRATION_HINGLISH_voice00.txt · ur_studio/ep67_spec.json
+
+====================================================================
+2. STRUCTURE
+====================================================================
+14 chapters, 38 shots, 10 plates.
+  0:00  opener, EPISODE 67
+  0:11  21 November 1963, 6:25 pm, Thumba
+  0:56  Interlude: on the magnetic equator
+  1:53  Why Thumba
+  3:13  The church said yes                  <- Short 1
+  3:44  Vikram Sarabhai, INCOSPAR
+  4:19  The bicycle                          <- Short 2
+  4:45  The first flight
+  5:40  Interlude: bigger than one rocket
+  6:18  Thumba to ISRO, the UN dedication    <- Short 3
+  7:24  Kalam
+  7:56  The lecture: space for the poor
+  8:46  Interlude: all of it improvised
+  9:09  The museum + the question
+ 10:36  end card
+Ends on: "space garib ke liye hai — aaj kaunsa mission aam aadmi ke
+sabse kaam aata hai: mausam, internet, ya GPS?"
+
+====================================================================
+3. THE BIG CONSTRAINT OF THIS EPISODE
+====================================================================
+There is NO free-licensed photograph of the St Mary Magdalene church at
+Thumba. Commons' category for it is empty; the entire TERLS category holds
+five files. The church is the centre of the story, so the episode solves
+it the honest way: it never shows a church, it shows the 1963 launch site,
+the beach, the Thumba space-exhibition sign and the site map, and the
+narration says the building is a museum today. The credits state the gap
+explicitly. A different church from Kerala would have been a lie; a
+render would have broken the channel's imagery rule.
+
+The 1963 photographs are 537x752 and 343x616 scans. They are presented as
+framed archival prints on a dark ground rather than blown up to fill the
+frame, because a 7x upscale would look like a fake.
+
+====================================================================
+4. IMAGES AND MUSIC
+====================================================================
+10 plates, all real: the 1963 Nike-Apache on its launcher and lifting off
+(PD archival), TERLS site map (CC BY-SA 2.0), Thumba beach today
+(CC BY-SA 4.0), Sarabhai portrait (CC BY-SA 4.0) and the NASA agreement
+photo (PD), Sarabhai bust (CC BY-SA 4.0), Kalam (CC BY-SA 3.0), NASA
+Nike-Apache archival (PD), the VSSC exhibition sign (CC BY-SA 3.0).
+Rejected: a Rohini "family" illustration (a drawing, not a photograph).
+Music: Controlled Chaos / Meditation Impromptu 02 / Firesong
+(Kevin MacLeod, CC BY 4.0) — the warmest bed used so far.
+
+====================================================================
+5. QC
+====================================================================
+- 15-frame contact sheet across the whole timeline; captions match what is
+  visible in every frame (the EP64/EP66 lesson held).
+- Duplicate check run before the render: 0 caption clashes, 0 plate
+  clashes against 24 archived specs.
+- Loudness -16.7 LUFS / TP -1.5 dBFS.
+- Thumbnail rejected once: the first crop put only the rocket nose on
+  screen with the launcher and people cut off; re-cropped to the full
+  landscape window of the archival frame.
+
+====================================================================
+6. PUSH / CLEANUP
+====================================================================
+Pushed to GitHub (repo files + release tag ep67 with 4 MP4 assets), then
+local MP4s deleted. Workspace keeps text + thumbnail only.
+
+====================================================================
+7. NEXT
+====================================================================
+EP68 per the growth plan: solar storms / space weather and what a Carrington
+class event would do to India's grid and satellites.

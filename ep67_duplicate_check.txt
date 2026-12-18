@@ -1,0 +1,46 @@
+UNSEEN REALITY — EPISODE 67
+DUPLICATE CHECK — run 2026-11-24, BEFORE the master render finished
+
+====================================================================
+A. TOPIC CHECK
+====================================================================
+EP67 topic: Thumba / TERLS and the 1963 first rocket — the founding of
+Indian spaceflight.
+Archived specs compared: 24 (ep37 … ep59, ep62 … ep66).
+Closest earlier episodes:
+- EP62 Aryabhata (satellite)     -> 1975 satellite; EP67 ends with one
+                                    line about Aryabhata, does not retell
+- EP63 Gaganyaan                 -> today's human spaceflight
+- EP66 Chandrayaan-4             -> today's lunar mission
+- EP53 Sputnik / EP54 Gagarin    -> Soviet spaceflight history
+Verdict: FIRST TIME for Thumba/TERLS. This is the archive's first
+"origins" episode for Indian space.
+
+====================================================================
+B. CAPTION CHECK (machine)
+====================================================================
+38 captions in ur_studio/ep67_spec.json vs every caption in the 24
+archived specs -> 0 exact overlaps.
+
+====================================================================
+C. PLATE CHECK (machine)
+====================================================================
+10 plates vs the archived specs -> 0 overlaps. Nothing from EP62-66
+returns. Note deliberate care: EP63 used LVM3/GSLV hardware and EP66 used
+Chandrayaan-3/LVM3/PSLV; EP67 uses only 1963-era and heritage imagery, so
+there was no natural collision to fix this time.
+
+====================================================================
+D. FIGURE CONSISTENCY
+====================================================================
+- Sarabhai death: 30 December 1971, aged 52 — consistent with the
+  timeline used in EP62 (Aryabhata, launched 1975 after his death).
+- ISRO 1969, Aryabhata 1975 — consistent with EP62.
+- Kalam's later roles are stated without dates, so nothing can clash with
+  other episodes.
+
+====================================================================
+E. RESULT
+====================================================================
+PASS. Topic unique, captions 0 clashes, plates 0 clashes, figures
+consistent.

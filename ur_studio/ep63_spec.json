@@ -1,0 +1,496 @@
+{
+ "ep": 63,
+ "title": "Gaganyaan: Astronaut se Pehle Robot Kyun?",
+ "tagline": "India ka pehla insaan wala mission",
+ "cta": "India ka pehla astronaut Indian rocket se kab jaayega? Comments mein saal likhiye.",
+ "outro_sub": "Sources and image credits: description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep63",
+ "music": "/home/user/.cache/ep63/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 34.0,
+ "gap": 5.5,
+ "out": "/home/user/ep63_gaganyaan.mp4",
+ "short_prefix": "/home/user/ep63_short",
+ "short_chapters": [
+  "S03",
+  "S05",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "audio": "/home/user/.cache/ep63/audio/S00.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/lvm3_pad.jpg",
+     "caption": "Sriharikota. Ek rocket \u2014 aur usme koi insaan nahi.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/vyommitra.jpg",
+     "caption": "Sirf ek robot.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/earth_orbit.jpg",
+     "caption": "1984 se 2025: untaalis saal ka faasla.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "41 saal",
+      "India ka space mein doosra insaan"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "audio": "/home/user/.cache/ep63/audio/X1.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/lvm3_night.jpg",
+     "caption": "India ka pehla insaan wala mission.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/gslv_pad.jpg",
+     "caption": "Yahan har system do baar check hota hai.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/delhi_night.jpg",
+     "caption": "Ab poora system apna.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "audio": "/home/user/.cache/ep63/audio/S01.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/delhi_night.jpg",
+     "caption": "28 December 2018: plan approve hua.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "\u20b910,000 crore",
+      "original budget"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/gslv_pad.jpg",
+     "caption": "Deadline thi 2022.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/lvm3_pad.jpg",
+     "caption": "October 2024: budget \u20b920,193 crore, aath mission.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "\u20b920,193 crore",
+      "eight missions by 2028"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep63/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/lvm3_liftoff.jpg",
+     "caption": "HLVM3: 53 metre, 640 tonne.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "53 m",
+      "640 t at lift-off"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/lvm3_night.jpg",
+     "caption": "Do solid booster \u2014 204 tonne fuel har ek mein.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/lvm3_pad.jpg",
+     "caption": "Ascent mein maximum 4 G, insaan ke liye.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/home/user/.cache/ep63/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/tv_d1_stack.jpg",
+     "caption": "21 October 2023.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/parachute_bay.jpg",
+     "caption": "Das parachute, aur capsule samundar mein.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/recovery_deck.jpg",
+     "caption": "Capsule ulta ho gaya. Design badalna pada.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep63/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/parachute_bay.jpg",
+     "caption": "Das parachute. Ek bhi na khula \u2014 baat khatam.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "10",
+      "parachutes"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/recovery_deck.jpg",
+     "caption": "Capsule samundar se nikal kar deck par.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/tv_d1_stack.jpg",
+     "caption": "October 2026: crew aur service module alag karne ka test.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/home/user/.cache/ep63/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/vyommitra.jpg",
+     "caption": "Vyommitra: Hindi bolti hai, panel padhti hai.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/vyommitra.jpg",
+     "caption": "Insaan se pehle yeh jaayegi.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/earth_orbit.jpg",
+     "caption": "Agar kuch galat ho, to mare koi robot.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep63/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/lvm3_pad.jpg",
+     "caption": "G1 ka target: 2026 ki aakhri timaahi.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/tv_d1_stack.jpg",
+     "caption": "20 November: reports ne kaha February 2027.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/gslv_pad.jpg",
+     "caption": "\u201cDelay nahi hai\u201d \u2014 ISRO chairman, 24 November.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "audio": "/home/user/.cache/ep63/audio/X2.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/lvm3_night.jpg",
+     "caption": "Taiyyari poori. Taarikh kisi ke paas nahi.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/delhi_night.jpg",
+     "caption": "Poora mulk intezaar mein.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "audio": "/home/user/.cache/ep63/audio/S07.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/earth_orbit.jpg",
+     "caption": "G2 aur G3 \u2014 2027, dono insaan ke bina.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/lvm3_liftoff.jpg",
+     "caption": "H1: teen astronaut, 400 km, teen din.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "3",
+      "crew on the first crewed flight"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/lvm3_pad.jpg",
+     "caption": "BAS-01: December 2028.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/delhi_night.jpg",
+     "caption": "Indian Moon: 2040.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/home/user/.cache/ep63/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/delhi_night.jpg",
+     "caption": "Plan 2022 ke liye tha. Aaj 2027 hai.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/recovery_deck.jpg",
+     "caption": "Ek saal mein sirf 26% budget kharch.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/gslv_pad.jpg",
+     "caption": "Par ek cheez kharidi nahi ja sakti.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/lvm3_pad.jpg",
+     "caption": "Rocket se parachute tak \u2014 sab ghar mein bana.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "audio": "/home/user/.cache/ep63/audio/X3.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/parachute_bay.jpg",
+     "caption": "Aath hazaar test.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/earth_orbit.jpg",
+     "caption": "Ek capsule. Teen zindagi.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "audio": "/home/user/.cache/ep63/audio/S09.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/vyommitra.jpg",
+     "caption": "Pehle robot.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/lvm3_night.jpg",
+     "caption": "Phir insaan.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/delhi_night.jpg",
+     "caption": "Aapke hisaab se kab?",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "audio": "/home/user/.cache/ep63/audio/X4.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/earth_orbit.jpg",
+     "caption": "Ab agla kadam.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep63/plate/lvm3_pad.jpg",
+     "caption": "Apne rocket se.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  }
+ ]
+}

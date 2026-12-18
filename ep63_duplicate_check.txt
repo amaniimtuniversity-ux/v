@@ -1,0 +1,49 @@
+UNSEEN REALITY — EPISODE 63
+DUPLICATE CHECK — run 2026-11-24 against 20 archived specs
+(ep37…ep59 + ep62; ep60 and ep61 specs were deleted at the user's
+request on 2026-11-24 after being compared and cleared).
+
+====================================================================
+1. RESULT
+====================================================================
+Caption overlap  . . . . . . . . 0 of 41 captions
+Plate overlap  . . . . . . . . . none of the 10 source images
+Title/topic overlap . . . . . . none
+=> EP63 passes.
+
+====================================================================
+2. PLATE CHECK
+====================================================================
+EP63 uses 10 images, none of which appears in any earlier spec:
+  lvm3_pad.jpg (7 shots) · delhi_night.jpg (6) · vyommitra.jpg (5)
+  earth_orbit.jpg (5) · gslv_pad.jpg (4) · tv_d1_stack.jpg (4)
+  lvm3_liftoff.jpg (3) · lvm3_night.jpg (3) · recovery_deck.jpg (3)
+  parachute_bay.jpg (3)
+All are ISRO (GODL-India) or NASA (public domain) sources downloaded
+fresh for this episode. EP2 (Chandrayaan south pole) and EP12 (Artemis
+preview) used different files even where the subject was Indian space.
+
+====================================================================
+3. TOPIC CHECK — nearest neighbours and why this is different
+====================================================================
+EP2  "How India Conquered the Moon's South Pole" — Chandrayaan history,
+     ended 2023. EP63 is about human spaceflight hardware and the 2026
+     G1 flight; the Moon appears only in the 2040 roadmap line.
+EP12 "Return to the Moon: Artemis II…" — American programme, pre-flight.
+EP43 ISS 25 years / EP44 Tiangong — other countries' stations.
+EP61 Deep Space Network — ground antennas.
+EP26 History of spaceflight — global survey, no Indian crewed hardware.
+EP62 Aryabhata — ancient Indian astronomy.
+EP63 is the channel's FIRST Gaganyaan / Indian human-spaceflight
+episode, and the first to use ISRO's own test photography.
+
+====================================================================
+4. SELF-REPEAT CHECK
+====================================================================
+- No chapter cards (spec chapter_cards = false); verified on frames.
+- Episode number appears only in the logo opener and the end card.
+- Vyommitra is reused across 5 shots and the thumbnail — deliberate: she
+  is the episode's subject, and every appearance carries a different
+  caption.
+- "Delhi at night" appears 6 times as the "India" visual; captions differ
+  each time (2018 approvals, 2020, 2040, the closing question).

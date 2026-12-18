@@ -1,0 +1,85 @@
+UNSEEN REALITY — EPISODE 63
+SHORTS / REELS KIT — three vertical cuts, 1080x1920, 30 fps
+NEW THIS EPISODE: each Short is 25-31 seconds, not 45. One Short = one
+idea. No episode number in any title (channel rule).
+
+====================================================================
+SHORT 1 — ep63_short1.mp4 — 29.4 s, 4.2 MB
+The capsule that fell over (chapter S03)
+====================================================================
+TITLE (≤60 chars):
+  A. Capsule Theek Utri — Phir Samundar Mein Ulti Ho Gayi
+  B. Ek Ulti Hui Capsule Ne Poora Design Badal Diya
+
+FIRST FRAME (0.2 s par text): "21 OCTOBER 2023"
+BEATS: countdown 5 second pehle ruk gaya → Mach 1.2 par escape →
+10 parachute → capsule ulta → design badla
+CAPTION:
+21 October 2023. Gaganyaan ka pehla abort test. Sab kuch theek hua —
+cabin, parachute, splashdown. Phir capsule samundar mein ulti ho gayi.
+Usi ek pal ne ISRO ko naya system banane par majboor kiya: uprighting
+balloons. Poora episode channel par.
+HASHTAGS: #gaganyaan #isro #tv-d1 #indianspace #shorts #unseenreality
+
+====================================================================
+SHORT 2 — ep63_short2.mp4 — 25.6 s, 2.5 MB
+Vyommitra (chapter S05)
+====================================================================
+TITLE:
+  A. India Ke Astronaut Se Pehle Ek Robot Jaayega
+  B. Vyommitra: Robot Jo Hindi Bolti Hai
+
+FIRST FRAME: "VYOMMITRA"
+BEATS: robot Hindi bolti hai → panel padhti hai → insaan se pehle
+jaayegi → "usse wapas laane ki zaroorat nahi hoti"
+CAPTION:
+Gaganyaan ke pehle flight mein astronaut nahi, Vyommitra jaayegi.
+Aadhi insaan jaisi robot — Hindi bolti hai, panel padhti hai,
+life-support chala sakti hai. Insaan se pehle kyun? Kyunki agar kuch
+galat ho, to mare koi robot.
+HASHTAGS: #vyommitra #gaganyaan #isro #robot #shorts #unseenreality
+
+====================================================================
+SHORT 3 — ep63_short3.mp4 — 31.0 s, 2.9 MB
+G1 kab? (chapter S06)
+====================================================================
+TITLE:
+  A. Gaganyaan G1 Kab Udega? Do Khabrein, Ek Sach
+  B. ISRO Ne Delay Se Inkaar Kiya — Par Date Nahi Di
+
+FIRST FRAME: "G1 · 2026?"
+BEATS: official target Q4 2026 → 20 Nov reports: Feb 2027 → 24 Nov
+chairman: "delay nahi hai" → date kisi ke paas nahi
+CAPTION:
+ISRO ka official target: 2026 ki aakhri timaahi. 20 November 2026 ki
+reports: February 2027 se pehle nahi. 24 November ko chairman ne delay
+se inkaar kiya — par taarikh nahi di. Date officially open hai.
+HASHTAGS: #gaganyaan #isro #g1 #indianspace #shorts #unseenreality
+
+====================================================================
+POSTING PLAN
+====================================================================
+Day 1 (upload day): Short 1, main video ke 2 ghante baad.
+Day 2: Short 3 (news value zyada hai — search traffic aayega).
+Day 3: Short 2.
+Har Short ka pinned comment seedha main video par jaaye, aur wahi sawaal
+poochhe jo video mein poochha gaya hai (2027 / 2028?).
+
+====================================================================
+WHY THESE ARE SHORTER (data note)
+====================================================================
+EP62 ke Shorts 39-45 s the. Retention 30 s ke baad girti hai aur
+"one idea per Short" rule se completion rate badhta hai — isliye is baar
+teesra beat deliberately 20-25 second ka likha gaya. Short 3 (31 s) sabse
+lamba hai kyunki usme do khabron ka contrast hai; agar woh underperform
+kare to pehle usi ko 25 s mein kaato.
+
+====================================================================
+QC
+====================================================================
+- Vertical 1080x1920, no letterboxing; caption lower third, stat card
+  top area, progress bar bottom — checked at 6 s and 22 s in each Short.
+- Audio same mix as master (-16.8 LUFS), clean loop point.
+- No episode number in titles; number only in each Short's own opener
+  and end card.
+- No human faces anywhere; Vyommitra is a robot.

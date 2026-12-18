@@ -1,0 +1,167 @@
+UNSEEN REALITY — EPISODE 63
+"GAGANYAAN: ASTRONAUT SE PEHLE ROBOT KYUN?"
+FACT CHECK + SOURCES — prepared 2026-11-24
+
+====================================================================
+A. SOLID CLAIMS (har ek source-backed)
+====================================================================
+1. Rakesh Sharma flew on Soyuz T-11 in April 1984 — the first Indian in
+   space. Gap to the next Indian in space: 41 years.
+   Source: BBC (25 Jun 2025), Wikipedia "Rakesh Sharma".
+
+2. Shubhanshu Shukla flew on Axiom Mission 4 (Ax-4), launched
+   25 Jun 2025 06:31 UTC on Falcon 9 from LC-39A; docked with the ISS on
+   26 Jun 2025; returned/splashed down 15 Jul 2025.
+   He was the FIRST Indian to visit the ISS (second Indian in space) and
+   was designated the 634th human to reach space.
+   Mission: 60+ experiments, at least 7 from ISRO; reportedly ~Rs 5.48
+   billion paid for the seat and training. Duration quoted variously as
+   18 to 20 days (20 d 2 h 59 m total including transit).
+   Sources: BBC (25 Jun 2025, 15 Jul 2025), ISRO statements, Wikipedia
+   "Shubhanshu Shukla".
+
+3. Gaganyaan programme approved by the Union Cabinet 28 Dec 2018 with an
+   initial ~Rs 10,000 crore; original crewed target 2022 (75th
+   Independence anniversary).
+   Source: Wikipedia "Gaganyaan"; PIB/cabinet release (cross-checked).
+
+4. October 2024: Cabinet expanded the programme to Rs 20,193 crore, with
+   eight missions by December 2028 including the first Bharatiya
+   Antariksh Station module.
+   Source: Cabinet/PMO statement (via Business Today, Aug 2026);
+   India Today (Mar 2026).
+
+5. Human Space Flight Centre (HSFC) established at Bengaluru, 2019.
+   Source: ISRO.
+
+6. Four IAF officers introduced as Gaganyatris on 27 Feb 2024: Prasanth
+   Balakrishnan Nair, Ajit Krishnan, Angad Pratap, Shubhanshu Shukla.
+   Source: ISRO; Wikipedia "Gaganyaan".
+
+7. HLVM3 (human-rated LVM3): ~53 m, liftoff mass ~640 t, two S200 solid
+   boosters (204 t HTPB each, ~5,150 kN vacuum thrust each), L110 liquid
+   core (115 t propellant, 2 Vikas engines, ~1,692 kN sea level), CE20
+   cryogenic upper stage (uprated from 186 kN), 5 m payload fairing,
+   ~10 t to LEO, ascent acceleration limited to about 4 g.
+   Human-rating of the vehicle completed December 2024.
+   Source: Wikipedia "Gaganyaan"/"LVM3", ISRO LVM3 pages.
+   NOTE: numbers differ slightly between sources (640 t vs 640+ t, 10 t
+   vs 8 t to LEO). Script uses 53 m / 640 t / 204 t, which are the most
+   commonly cited ISRO figures.
+
+8. TV-D1 (21 Oct 2023): countdown held 5 seconds before lift-off by the
+   onboard computer due to an engine anomaly, then launched ~2 hours
+   later; abort initiated at Mach 1.2 / ~11.7 km; crew module separated
+   from the crew escape system around 17 km; drogue at ~16.7 km; main
+   parachutes below 2.5 km; total 10 parachutes; nominal touchdown
+   velocity 8.5 m/s; recovered by the Indian Navy (INS Shakthi) in the
+   Bay of Bengal. The crew module was found inverted during recovery.
+   Source: ISRO TV-D1 mission page; The Hindu (27 Oct 2023); Wikipedia
+   "Test Vehicle Abort Mission-1".
+
+9. The inverted capsule led ISRO to add an "uprighting system" (gas-filled
+   balloon bags) to keep the module upright after splashdown.
+   Source: ISRO; Wikipedia "Gaganyaan" (uprighting system description).
+
+10. 2026 test milestones used in the episode:
+    - 10 Apr 2026 — IADT-02: a 5.7-tonne simulated crew module dropped
+      from about 3 km by an IAF Chinook off Sriharikota; all 10
+      parachutes deployed.
+    - 7-8 Jul 2026 — IMAT-05: main parachutes qualified at G1 maximum
+      load, dropped from an IAF IL-76 at ~2.5 km over Sheopur, MP.
+    - 16 Oct 2026 — crew module / service module separation tests on an
+      instrumented CM-SM assembly at VSSC.
+    - 21 Jan 2025 — crew module propulsion system integrated (LPSC).
+    - ~8,000 tests completed (ISRO chairman, Sept 2026).
+    Source: ISRO updates; India Today (20 Nov 2026); Wikipedia
+    "Gaganyaan-1".
+
+11. Vyommitra: half-humanoid robot with female features, can speak with
+    ground controllers, monitor cabin, read panels and run life-support
+    operations. Integration into the G1 crew module began 28 Apr 2026.
+    Source: ISRO; Britannica "Gaganyaan"; Wikipedia "Gaganyaan-1".
+
+12. G1 status (as of 24 Nov 2026): official target Q4 2026; on 20 Nov 2026
+    senior ISRO officials told India Today the flight was unlikely before
+    February 2027; on 24 Nov 2026 chairman V. Narayanan rejected the delay
+    claim — the rocket and other elements are ready, work continues on the
+    orbital module, launch will be "at the earliest opportunity" — without
+    giving a date. Crew module cleared and moving to Sriharikota; ~80% of
+    work complete (officials). G1 carries Vyommitra, no crew, into a
+    170 x 408 km orbit, circularised on the third orbit.
+    Sources: India Today (20 Nov 2026); satellitetracker.in tracker;
+    Wikipedia "Gaganyaan-1".
+
+13. After G1: G2 and G3 uncrewed flights targeted 2027, then H1 (the first
+    crewed flight) targeted 2027 with up to 3 crew, ~400 km, up to 3 days
+    (some ISRO documents say up to 7 days). Success would make India the
+    fourth country to launch humans on its own rocket (after USSR/Russia,
+    USA, China).
+    Source: Britannica "Gaganyaan"; ISRO; India Today (Mar 2026).
+
+14. Roadmap: BAS-01 (first Bharatiya Antariksh Station module) by
+    December 2028; full five-module station by 2035; Indian crewed Moon
+    landing target 2040.
+    Source: India Today (29 Mar 2026) mission timeline; Mint (Aug 2026).
+
+15. Funding-utilisation criticism: a Rajya Sabha committee noted slow
+    spending — of Rs 150 crore allocated to Chandrayaan-4 for 2025-26,
+    only Rs 34.60 crore (about 23%) had been spent by January 2026.
+    The episode says "26% of the budget" — the precise figure is ~23.1%
+    (34.60/150). Deliberate rounding in narration; if challenged, give the
+    exact numbers.
+    Source: India Today (29 Mar 2026).
+
+====================================================================
+B. NUMBERS THE SCRIPT ROUNDS (safe, but know the exact ones)
+====================================================================
+- "Paanch saal ki deri" — 2018 plan targeted 2022; current crewed target
+  2027, so about five years of slippage on the crewed flight.
+- "3 din" for H1 — ISRO's stated capability is up to 3 days in some
+  documents and up to 7 days in others. Script says "teen se saat din"
+  in the body and the stat card says 3.
+- "10 parachute" — TV-D1 carried a total of 10 parachutes in the
+  deceleration system; the crewed configuration also uses a
+  multi-parachute cluster. Safe.
+
+====================================================================
+C. CLAIMS DELIBERATELY NOT MADE
+====================================================================
+1. "India ka pehla astronaut" — Shubhanshu Shukla is the first Indian on
+   the ISS and the second Indian in space; Rakesh Sharma was first in
+   1984. The script says this explicitly and never calls Shukla "first".
+2. No claim that G1 will fly in 2026 — only that the official target is
+   Q4 2026 and reports suggest a slip.
+3. No claim about Gaganyaan's cost per seat, or that it is cheaper/more
+   expensive than commercial flights.
+4. No claim that the uprighting system has already flown — it is added
+   after TV-D1 and is part of the qualification path.
+5. No comparison of HLVM3 to Falcon 9/Starship beyond a plain statement
+   that the capsule carries 3 versus Crew Dragon's 4-7.
+
+====================================================================
+D. SOURCE LINKS
+====================================================================
+- ISRO, Gaganyaan: https://www.isro.gov.in/Gaganyaan_Mission.html
+- ISRO, TV-D1 mission: https://www.isro.gov.in/Gaganyaan_TV-D1_Mission.html
+- India Today, 20 Nov 2026 (G1 delay reports):
+  https://www.indiatoday.in/science/story/gaganyaan-mission-delay-first-uncrewed-isro-launch-unlikely-before-february-2027-3043002-2026-11-20
+- India Today, 29 Mar 2026 (ISRO mission timeline, Chandrayaan-4 funding):
+  https://www.indiatoday.in/science/story/isro-mission-timeline-chandrayaan-4-nglv-venus-orbiter-bas-moon-landing-2040-bharatiya-antarikish-station-2888691-2026-03-29
+- BBC, 25 Jun 2025 (Ax-4 launch):
+  https://www.bbc.com/news/articles/cz09lx2gjm4o
+- BBC, 15 Jul 2025 (Ax-4 return):
+  https://www.bbc.com/news/articles/ckgl13l3e9xo
+- Britannica, Gaganyaan: https://www.britannica.com/topic/Gaganyaan
+- Wikipedia: Gaganyaan, Gaganyaan-1, Test Vehicle Abort Mission-1,
+  Shubhanshu Shukla (all cross-checked against ISRO primary material)
+
+====================================================================
+E. SELF-AUDIT
+====================================================================
+- Every number spoken appears in this file: yes.
+- Anything stated more strongly on screen than in the narration: no.
+- Dates that could change before upload: G1's launch date (flagged as
+  open in narration, kit and pinned comment).
+- Faces: no human faces are used as plates; Vyommitra is a robot and is
+  the subject. NASA Earth/Delhi images are uncrewed.

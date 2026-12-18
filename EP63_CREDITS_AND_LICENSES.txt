@@ -1,0 +1,135 @@
+UNSEEN REALITY — EPISODE 63
+"GAGANYAAN: ASTRONAUT SE PEHLE ROBOT KYUN?"
+CREDITS AND LICENCES — prepared 2026-11-24
+No on-screen credits (channel rule). This file + the video description
+satisfy attribution.
+
+====================================================================
+1. IMAGES — ten used, all cropped / colour-graded / re-composed to
+   2800x1575 plates, then animated. All are derivatives of the files
+   below; each derivative keeps its source licence.
+====================================================================
+
+[A] Vyommitra (Space friend), ISRO
+    Author: Indian Space Research Organisation (video by RSTV)
+    Licence: GODL-India (Government Open Data Licence — India)
+    Source: https://commons.wikimedia.org/wiki/File:Vyommitra_(Space_friend),_ISRO.jpg
+    Use: 5 shots. Attribution required, commercial use permitted.
+
+[B] TV-D1 mission stacking operations 06
+    Author: ISRO
+    Licence: GODL-India
+    Source: https://commons.wikimedia.org/wiki/File:TV-D1_mission_stacking_operations_06.jpg
+    Use: 4 shots (the test-vehicle stack inside the assembly building).
+
+[C] Gaganyaan TV-D1 successfully secured on deck 01
+    Author: ISRO
+    Licence: GODL-India
+    Source: https://commons.wikimedia.org/wiki/File:Gaganyaan_TV-D1_successfully_secured_on_deck_01.jpg
+    Use: 3 shots (recovery deck of the Indian Navy vessel).
+
+[D] Deceleration system housed in the parachute compartment of dummy
+    Gaganyaan Crew Module for TV-D1 abort test
+    Author: ISRO
+    Licence: GODL-India
+    Source: https://commons.wikimedia.org/wiki/File:Deceleration_system_housed_in_the_parachute_compartment_of_dummy_Gaganyaan_Crew_Module_for_TV-D1_abort_test.jpg
+    Use: 3 shots (the 10-parachute pack, shot from above).
+
+[E] LVM3 M4 (Chandrayaan-3) lifting off from the Second Launch Pad,
+    SDSC-SHAR, Sriharikota
+    Author: ISRO (derivative work on Commons)
+    Licence: GODL-India
+    Source: https://commons.wikimedia.org/wiki/File:LVM3_M4,_Chandrayaan-3_-_Launch_vehicle_lifting_off_from_the_Second_Launch_Pad_(SLP)_of_SDSC-SHAR,_Sriharikota_(edit).jpg
+    Use: 3 shots. NOTE: this is an LVM3 flight (Chandrayaan-3), the same
+    vehicle family as the human-rated HLVM3; the video never claims this
+    photograph is a Gaganyaan flight.
+
+[F] LVM3 M4 at the Second Launch Pad, SDSC-SHAR
+    Author: ISRO
+    Licence: GODL-India
+    Source: https://commons.wikimedia.org/wiki/File:LVM3_M4,_Chandrayaan-3_-_Launch_vehicle_at_the_Second_Launch_Pad_(SLP)_of_SDSC-SHAR,_Sriharikota_02.webp
+    Use: 7 shots (the most-used plate: the vehicle on the pad).
+
+[G] Launch of GSLV Mk III D2 with GSAT-29, Second Launch Pad, SDSC-SHAR
+    Author: ISRO
+    Licence: GODL-India
+    Source: https://commons.wikimedia.org/wiki/File:02_Launch_of_GSLV_Mk_III_D2_with_GSAT-29_from_Second_Launch_Pad_of_Satish_Dhawan_Space_Centre,_Sriharikota_(SDSC_SHAR).jpg
+    Use: 3 shots (night lift-off).
+
+[H] GSLV Mk III D2 with GSAT-29 on the Second Launch Pad
+    Author: ISRO
+    Licence: GODL-India
+    Source: https://commons.wikimedia.org/wiki/File:03_GSLV_Mk_III_D2_with_GSAT-29_on_Second_Launch_Pad_of_Satish_Dhawan_Space_Centre,_Sriharikota_(SDSC_SHAR).jpg
+    Use: 4 shots (pad at dusk).
+
+[I] ISS-64 India, the Himalayas and China
+    Author: NASA
+    Licence: Public domain
+    Source: https://commons.wikimedia.org/wiki/File:ISS-64_India,_the_Himalayas_and_China.jpg
+    Use: 5 shots (Earth from orbit).
+
+[J] ISS-47 Delhi, India at night
+    Author: NASA / Tim Kopra
+    Licence: Public domain
+    Source: https://commons.wikimedia.org/wiki/File:ISS-47_Delhi,_India_at_night.jpg
+    Use: 6 shots (city lights — used for every "India" beat).
+
+Downloaded but NOT used in the final cut (both under 1400 px wide, too
+small for a 1080p hero shot): Simulated Crew Module (SCM) structure
+assembly, Dummy Gaganyaan Crew Module for TV-D1 abort test. They were
+research material only and are absent from the video.
+
+====================================================================
+2. MUSIC
+====================================================================
+"Controlled Chaos" — Kevin MacLeod (incompetech.com)
+"The Descent"      — Kevin MacLeod (incompetech.com)
+"Firesong"         — Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0
+http://creativecommons.org/licenses/by/4.0/
+
+Bed: the three tracks are joined with 5-second equal-power crossfades in
+the order Controlled Chaos -> The Descent -> Firesong, cut to 624 s, with
+a +6.5 dB level lift baked into the four narration-free interludes and
+ducked under the voice elsewhere.
+
+Attribution line for the description:
+"Music: 'Controlled Chaos', 'The Descent', 'Firesong' by Kevin MacLeod
+(incompetech.com), CC BY 4.0."
+
+====================================================================
+3. NARRATION
+====================================================================
+Written and voiced for this channel: Hinglish narration, English
+on-screen text. All photographs are real ISRO/NASA imagery — no concept
+art, no AI-generated imagery, no human faces used as plates.
+
+====================================================================
+4. LICENCE COMPLIANCE
+====================================================================
+- GODL-India: attribution given to ISRO for every file, in the
+  description and in this file. GODL permits commercial use and
+  adaptation with attribution; no share-alike obligation.
+- NASA public domain: credited as good practice.
+- No CC BY-SA content in this episode at all — the credits burden is
+  lower than EP62, and there is no share-alike question to answer.
+- Every plate is an adaptation (crop + grade + animated 16:9
+  composition). Attribution covers it.
+- No logos, watermarks or ISRO insignia were added or removed.
+- No on-screen credits anywhere: confirmed in QC.
+
+====================================================================
+5. QUICK COPY BLOCK (for the description)
+====================================================================
+IMAGE CREDITS
+ISRO (GODL-India, via Wikimedia Commons): Vyommitra; TV-D1 stacking
+operations; TV-D1 recovery on deck; deceleration system / parachute
+compartment; LVM3 M4 lift-off and on-pad; GSLV Mk III D2 lift-off and
+on-pad.
+NASA (public domain): Earth from the ISS (ISS-64); Delhi at night (ISS-47,
+Tim Kopra).
+All images cropped and adapted for this video.
+
+MUSIC
+"Controlled Chaos", "The Descent", "Firesong" — Kevin MacLeod
+(incompetech.com), CC BY 4.0.

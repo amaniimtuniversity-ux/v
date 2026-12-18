@@ -1,0 +1,100 @@
+UNSEEN REALITY — EPISODE 63
+COMPLETION RECORD
+"Gaganyaan: Astronaut se Pehle Robot Kyun?" — closed 2026-11-24
+
+====================================================================
+1. DELIVERED
+====================================================================
+MASTER
+  ep63_gaganyaan.mp4
+  1920x1080 · 30 fps · 618.13 s (10 min 18 s) · 80.9 MB
+  H.264 (veryfast, crf 29) + AAC 112k 48 kHz stereo, faststart
+  Integrated loudness -16.8 LUFS · true peak -1.6 dBFS
+  Encoded once; the S04 caption fix was a single-chapter re-render +
+  stream-copy re-join (no full re-encode).
+
+SHORTS (1080x1920, 30 fps) — deliberately SHORT this time
+  ep63_short1.mp4   29.40 s   4.2 MB   capsule that fell over (S03)
+  ep63_short2.mp4   25.57 s   2.5 MB   Vyommitra (S05)
+  ep63_short3.mp4   31.00 s   2.9 MB   G1 kab? (S06)
+
+THUMBNAIL
+  ep63_thumbnail.jpg  1280x720 — Vyommitra right, "ROBOT / PEHLE",
+  "2026", "G1 · FIRST FLIGHT". Three words + a number (new packaging
+  rule applied).
+
+TEXT
+  ep63_youtube_upload_kit.txt · ep63_shorts_reels_kit.txt
+  ep63_fact_check_and_sources.txt · EP63_CREDITS_AND_LICENSES.txt
+  ep63_duplicate_check.txt · ep63_production_notes/
+  NARRATION_HINGLISH_voice00.txt · ur_studio/ep63_spec.json
+
+====================================================================
+2. STRUCTURE
+====================================================================
+14 chapters (10 narrated + 4 music-only interludes), 41 shots, 10 plates,
+no chapter cards, episode number only in opener and end card.
+  0:00  logo opener, EPISODE 63
+  0:11  1984 se 2026: 41 saal
+  1:02  Interlude: pehla insaan wala mission
+  1:49  Plan: 2018 se ab tak
+  2:34  Rocket: HLVM3
+  3:18  Capsule jo ulta gir gaya          <- Short 1
+  3:48  10 parachute, 8,000 test
+  4:37  Vyommitra                        <- Short 2
+  5:04  G1 kab?                          <- Short 3
+  5:36  Interlude: intezaar
+  6:22  Uske baad: G2, G3, H1, station
+  7:02  Seedhi baat: paanch saal ki deri
+  7:43  Interlude: 8,000 test
+  8:29  Sawaal
+  8:58  Interlude: agla kadam
+Ends on a question: "India ka pehla astronaut Indian rocket se kab
+jaayega — 2027, 2028, ya uske baad?"
+
+====================================================================
+3. GROWTH RULES APPLIED (the point of this episode)
+====================================================================
+[x] Search-driven topic: Gaganyaan / Vyommitra / ISRO launch date —
+    high Hindi search demand, unlike EP61's DSN or EP59's Lagrange points
+[x] Title is a Hinglish question with the search word first
+[x] Thumbnail: 3 words + a number, not 8 words
+[x] Hook in the first sentence: a rocket with "no human inside"
+[x] Shorts 25-31 s instead of 39-45 s; one idea each
+[x] End card asks a question that can be answered in one word (a year),
+    which is the cheapest possible comment to leave
+[x] Honest "seedhi baat" chapter (5-year delay, 23% budget spend) —
+    credibility beats cheerleading
+
+====================================================================
+4. IMAGES AND MUSIC
+====================================================================
+10 plates: 8 ISRO (GODL-India) + 2 NASA (public domain). No CC BY-SA
+content this episode, so no share-alike question. Music: "Controlled
+Chaos", "The Descent", "Firesong" — Kevin MacLeod, CC BY 4.0 (3-track
+crossfade chain, interlude lifts baked in).
+
+====================================================================
+5. QC PERFORMED
+====================================================================
+- 14-frame contact sheet: opener, all mid-show beats, interludes, end
+  card. Captions legible, no letterboxing, no episode number outside the
+  two brand frames.
+- Caption/image integrity pass found ONE mismatch (a recovery-deck photo
+  captioned as the April 2026 5.7-tonne drop test). Fixed by re-captioning
+  rather than re-shooting: "Capsule samundar se nikal kar deck par." and
+  moving the drop-test number into narration only. S04 re-rendered, master
+  re-joined by stream copy, verified at 236 / 250 / 262 s.
+- ebur128 on the full master: -16.8 LUFS, TP -1.6 dBFS.
+- Thumbnail reviewed three times: first two rejected (face cut at frame
+  edge, "2026" colliding with the sub-label), third version shipped.
+- Segment caches kept until push, then removed.
+
+====================================================================
+6. STATUS / NEXT
+====================================================================
+EPISODE 63 — COMPLETE. Media pushed to GitHub:
+  repo    https://github.com/amaniimtuniversity-ux/v
+  release https://github.com/amaniimtuniversity-ux/v/releases/tag/ep63
+Next episode per the growth plan: EP64 = 2024 YR4 (the asteroid that
+almost hit the Moon) — three-act story, ideal for Shorts.

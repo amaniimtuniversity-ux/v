@@ -1,0 +1,125 @@
+UNSEEN REALITY — EPISODE 63
+YOUTUBE UPLOAD KIT
+"Gaganyaan: Astronaut se Pehle Robot Kyun?"
+Master: ep63_gaganyaan.mp4 — 1920x1080, 30 fps, 10 min 18 s
+Thumbnail: ep63_thumbnail.jpg — 1280x720
+
+====================================================================
+1. TITLE (pehla 40 character mobile par dikhta hai — sawaal wahan rakho)
+====================================================================
+A.  Gaganyaan: Astronaut Se Pehle ROBOT Kyun Ja Raha Hai?
+B.  India Ka Pehla Insaan Wala Mission: Robot Pehle Kyun?
+C.  Gaganyaan 2026: Robot, 10 Parachute Aur 3 Astronaut
+
+Recommended: A. Ismein search word (Gaganyaan) + sawaal (kyun) + curiosity
+(robot) teeno hain. 52 characters.
+
+====================================================================
+2. DESCRIPTION
+====================================================================
+21 October 2026. Sriharikota. Ek rocket, aur uske upar ek capsule —
+jisme koi astronaut nahi, ek robot hai.
+
+India apne pehle insaan wale space mission ki tayyari kar raha hai, aur
+uska pehla passenger Vyommitra hai: aadhi insaan jaisi robot, jo Hindi
+mein baat karti hai, panel padhti hai, aur life-support chala sakti hai.
+Agar kuch galat hota hai, to marta robot hai — insaan nahi.
+
+Is video mein:
+• 1984 (Rakesh Sharma) se 2025 (Shubhanshu Shukla) — 41 saal ka faasla
+• 2018 ka ₹10,000 crore plan aur 2024 ka ₹20,193 crore budget
+• HLVM3 rocket: 53 m, 640 tonne, 4 G limit
+• 2023 ka TV-D1 test: capsule theek utra, par samundar mein ulta ho gaya —
+  aur us ek pal ne design badal diya
+• 10 parachute aur 2026 ke do bade drop tests
+• G1 kab? 20 November ki reports vs 24 November ko ISRO chairman ka bayan
+• Uske baad: G2, G3, H1, Bharatiya Antariksh Station 2028, Moon 2040
+• Aur woh baat jo koi thumbnail par nahi likhta: paanch saal ki deri
+
+—
+TIMESTAMPS
+0:00 Opening
+0:11 1984 se 2026: 41 saal
+1:02 Interlude: pehla insaan wala mission
+1:49 Plan: 2018 se ab tak
+2:34 Rocket: HLVM3
+3:18 Capsule jo ulta gir gaya
+3:48 10 parachute, 8,000 test
+4:37 Vyommitra
+5:04 G1 kab?
+5:36 Interlude: intezaar
+6:22 Uske baad: G2, G3, H1, station
+7:02 Seedhi baat: paanch saal ki deri
+7:43 Interlude: 8,000 test
+8:29 Sawaal
+8:58 Interlude: agla kadam
+
+—
+SOURCES
+ISRO — Gaganyaan programme page aur TV-D1 mission page: https://www.isro.gov.in
+ISRO chairman V. Narayanan ka 24 Nov 2026 bayan (G1 "at the earliest opportunity")
+India Today, 20 Nov 2026: G1 February 2027 se pehle sambhav nahi
+BBC Hindi/English: Shubhanshu Shukla, Axiom-4, 25 Jun – 15 Jul 2025
+Wikipedia (cross-checked): Gaganyaan, Gaganyaan-1, TV-D1
+
+—
+IMAGE CREDITS
+All photographs: Indian Space Research Organisation (ISRO), GODL-India,
+via Wikimedia Commons — cropped and adapted for this video.
+NASA (public domain): Earth from ISS, Delhi at night.
+
+MUSIC
+"Controlled Chaos", "The Descent", "Firesong" — Kevin MacLeod
+(incompetech.com), CC BY 4.0.
+
+—
+UNSEEN REALITY. Ek sky, theek se, Hinglish mein.
+Naya episode har hafte.
+
+====================================================================
+3. TAGS
+====================================================================
+gaganyaan, gaganyaan launch date, gaganyaan mission 2026, vyommitra,
+isro gaganyaan, g1 mission, hlvm3, indian astronaut, shubhanshu shukla,
+rakesh sharma, tv-d1, crew escape system, parachute test, isro 2026,
+bharatiya antariksh station, chandrayaan, india space station, hinglish
+documentary, unseen reality, gaganyaan hindi, isro hindi
+
+====================================================================
+4. THUMBNAIL
+====================================================================
+Vyommitra (right, face + torso) | "ROBOT PEHLE" | "2026" | "G1 · FIRST
+FLIGHT". Sirf 3 shabd — mobile par bhi poora padha jaata hai.
+A/B test: agar CTR 4% se kam ho to "2026" ko "G1" se replace karo.
+
+====================================================================
+5. PINNED COMMENT
+====================================================================
+Do cheezein jo comments mein zaroor poochhi jaayengi:
+
+1. "Robot ka naam kya hai?" — Vyommitra. ISRO ne ise G1 mission ke liye
+   banaya; iska integration crew module mein 28 April 2026 se shuru hua.
+2. "G1 kab?" — Official target Q4 2026 hai. 20 November 2026 ki press
+   reports ne kaha February 2027 se pehle nahi. 24 November ko chairman
+   V. Narayanan ne delay se inkaar kiya par date nahi di. Yaani date
+   officially open hai — jo bhi naya bayan aaye, wohi sach hoga.
+
+Aur haan — aapka jawab: India ka pehla astronaut Indian rocket se kab
+jaayega, 2027 ya 2028?
+
+====================================================================
+6. UPLOAD CHECKLIST
+====================================================================
+[ ] ep63_gaganyaan.mp4 (1080p30, ~10:18)
+[ ] ep63_thumbnail.jpg
+[ ] Title: option A
+[ ] Description + timestamps
+[ ] Tags
+[ ] Category: Education
+[ ] Language: Hindi (Hinglish narration)
+[ ] Not made for kids
+[ ] Pinned comment, 10 min ke andar
+[ ] Shorts: ep63_short1/2/3.mp4 usi din — pehla 2 ghante baad
+[ ] Playlist: "Gaganyaan & India in Space" (naya banao)
+[ ] Community post: "G1 ka target Q4 2026, par reports Feb 2027 bol rahi
+    hain" — polling format mein

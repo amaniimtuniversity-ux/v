@@ -476,3 +476,51 @@ bana hai wahi rehne do")
   historical thumbnail and text kit, this log, ur_studio/kit_ep62/.
 - WORKSPACE NOW: 168 MB, 618 files. 135 MB = EP62 media, ~33 MB =
   archive. Same total as before: EP61's leftovers were only ~200 KB.
+
+====================================================================
+EPISODE 63 — "GAGANYAAN: ASTRONAUT SE PEHLE ROBOT KYUN?"
+Appended 2026-11-24. First growth-driven episode.
+====================================================================
+DELIVERED
+- Master ep63_gaganyaan.mp4 — 1080p30, 618.13 s (10:18), 80.9 MB,
+  crf 29 veryfast, -16.8 LUFS / -1.6 dBFS. One encode; S04 caption fix
+  re-rendered as a single chapter and re-joined by stream copy.
+- Shorts ep63_short1/2/3.mp4 — 29.4 / 25.6 / 31.0 s (SHORT by design).
+- Thumbnail ep63_thumbnail.jpg — 3 words + a number.
+- Kits: upload, shorts, fact-check, credits, duplicate check, completion
+  record, narration, ur_studio/ep63_spec.json.
+- Pushed to GitHub: repo files + release tag ep63 with 4 assets.
+
+NEW LESSONS
+1. GROWTH-FIRST TOPIC SELECTION: EP63 is the first episode chosen for
+   search demand (Gaganyaan / ISRO launch date) rather than for the
+   object's own interest. 20-topic plan lives at
+   UNSEEN_REALITY_20_GROWTH_TOPICS.md — follow its order, not instinct.
+2. "SHORT-SAFE CHAPTERS": three of the ten narration beats were written
+   as self-contained 20-26 s stories, so the Shorts come out at 25-31 s
+   from the same audio as the master (no separate speech generation, no
+   drift between the Short and the long video). Use this pattern every
+   episode from now on.
+3. SPEECH CAP MATH: the generate_speech cap is 10 clips per turn.
+   10 spoken beats + 4 silent X interludes = exactly at the cap; if a
+   future episode needs 11+ beats, either merge beats or plan two turns.
+4. SINGLE-CHAPTER RE-RENDER RECIPE (used to fix a caption):
+       delete .cache/<ep>/seg_master/<CHAPTER>.mp4
+       REUSE_SEGMENTS=1 MOTION_CRF=29 python3 build_ep.py <spec> master
+   Other chapters are reused by mtime, the video is re-joined by stream
+   copy, and the whole fix took ~5 minutes instead of a 25-minute render.
+   This is the correct way to fix one caption — never re-encode the master.
+5. CAPTION/IMAGE INTEGRITY: pair each caption with a photo that actually
+   shows the thing named. Where no photo exists (e.g. the 2026 parachute
+   drop tests), put the number in narration and keep the caption about
+   what is visible. This was caught in QC and fixed before release.
+6. GODL-India (ISRO imagery) is the easiest licence path this channel has
+   used: attribution + commercial use, no share-alike. Prefer ISRO
+   photography for Indian-space episodes; it removed the whole CC BY-SA
+   compliance question that EP62 needed.
+7. THUMBNAIL: build it from the raw portrait, verify the subject's head is
+   not clipped at the frame edge, and keep text left of x=0.7W. Two
+   rejections this episode were both the same mistake (crop anchor).
+
+WORKSPACE: master 81 MB + 3 shorts 9.6 MB. Delete media only on request.
+Next: EP64 = 2024 YR4.

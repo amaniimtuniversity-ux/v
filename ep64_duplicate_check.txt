@@ -1,0 +1,61 @@
+UNSEEN REALITY — EPISODE 64
+DUPLICATE CHECK — run 2026-11-24 before publish
+
+====================================================================
+A. TOPIC CHECK
+====================================================================
+EP64 topic: asteroid 2024 YR4 / its 2032 Earth-then-Moon impact risk.
+
+Closest earlier episodes, checked one by one:
+- EP11  asteroid defence (general)      -> different: no named object,
+                                            DART-era policy overview
+- EP45  DART                             -> different: the mission itself;
+                                            here DART is 2 sentences in S08
+- EP41  Mars sample return               -> unrelated
+- EP49  Quasars                          -> unrelated
+- EP59  Lagrange points                  -> unrelated
+Verdict: FIRST TIME this channel covers 2024 YR4. EP64 is a single-object
+story (discovery to resolution), EP11/EP45 were programme-level.
+Cross-reference: EP64 narration names DART in 1 beat and does not retell
+the DART story.
+
+====================================================================
+B. CAPTION CHECK (machine)
+====================================================================
+Method: all 39 captions in ur_studio/ep64_spec.json compared for exact
+match against every caption in the 21 archived specs
+(ep37 … ep59, ep62, ep63).
+Result: 0 overlapping captions.
+
+====================================================================
+C. PLATE CHECK (machine)
+====================================================================
+Method: 12 plate filenames in EP64 compared against plate filenames in the
+21 archived specs.
+Result: 5 filename hits, all the same generic name "jwst.jpg" in EP49
+(quasars) and EP59 (Lagrange points).
+Assessment: FILENAME COLLISION ONLY, not image reuse — those episodes
+used their own copies of a JWST photograph in their own working folders,
+which are no longer on disk to compare. EP64's jwst.jpg is a Commons
+file ("James Webb Space Telescope spacecraft model", NASA/Goddard,
+CC BY 2.0) chosen this session. No plate on screen in EP64 is known to
+reappear from another episode.
+
+No other plate name is shared with any archived episode.
+
+====================================================================
+D. CLAIM CHECK against the earlier archive
+====================================================================
+Numbers used in EP64 that also appear elsewhere in the archive, checked
+for consistency:
+- Tunguska 1908, "usi size ka pathhar" (60 m): consistent with the
+  channel's earlier asteroid episodes (no size contradiction).
+- DART 2022 changed an asteroid's orbit: consistent with EP45.
+- Chelyabinsk 2013, ~20 m: consistent with EP11.
+No contradicting figure found.
+
+====================================================================
+E. RESULT
+====================================================================
+PASS. EP64 may publish. Runs recorded: topics 1/1 unique, captions
+0 clashes, plates 0 verified clashes (5 name-only), figures consistent.

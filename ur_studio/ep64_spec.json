@@ -1,0 +1,487 @@
+{
+ "ep": 64,
+ "title": "2024 YR4: Woh Pathhar Jo Chaand Se Takra Sakta Tha",
+ "tagline": "Ek asteroid, do khatre, do saal",
+ "cta": "Agar pata chale ki das saal baad asteroid aa raha hai, sabse pehle kya karna chahiye? Comments mein likhiye.",
+ "outro_sub": "Sources and image credits: description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep64",
+ "music": "/home/user/.cache/ep64/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 34.0,
+ "gap": 5.5,
+ "out": "/home/user/ep64_asteroid.mp4",
+ "short_prefix": "/home/user/ep64_short",
+ "short_chapters": [
+  "S02",
+  "S04",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "audio": "/home/user/.cache/ep64/audio/S00.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/yr4_vlt.jpg",
+     "caption": "27 December 2024. Chile. Ek chhota sa dhabba.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/corridor.jpg",
+     "caption": "Do mahine baad: 22 December 2032 ka raasta.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "3.1%",
+      "peak impact probability"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/moon.jpg",
+     "caption": "Aur phir nishana badal gaya.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "audio": "/home/user/.cache/ep64/audio/X1.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/bennu.jpg",
+     "caption": "Ek pathhar. Ek grah.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/tunguska.jpg",
+     "caption": "Yeh pehle bhi hua hai.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "audio": "/home/user/.cache/ep64/audio/S01.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/mro.jpg",
+     "caption": "Duniya bhar ki survey telescopes aasman scan karti hain.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/bennu.jpg",
+     "caption": "60 meter: bees manzil ki building jitna.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "60 m",
+      "JWST measurement, ± 7 m"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/tunguska.jpg",
+     "caption": "1908, Tunguska: usi size ka pathhar, 2,000 km² jungle.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep64/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/corridor.jpg",
+     "caption": "Har raat photo, aur chance badhta gaya.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "3.1%",
+      "18 February 2025"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/chelyabinsk.jpg",
+     "caption": "Jo pathhar roshni kam dete hain, woh aakhri mein dikhte hain.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/earth.jpg",
+     "caption": "Ek pathhar, poora grah.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/home/user/.cache/ep64/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/mro.jpg",
+     "caption": "Phir data aaya — aur dar gir gaya.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/yr4_vlt.jpg",
+     "caption": "8 March 2025: 2032 ka takrao khatam.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "0.001%",
+      "residual risk"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/moon.jpg",
+     "caption": "Par raaste mein ek aur cheez thi.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep64/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/moon.jpg",
+     "caption": "22 December 2032: Chaand se takrao?",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "4.3%",
+      "peak lunar impact probability"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/earth.jpg",
+     "caption": "Earth ke liye nahi. Chaand ke liye.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/moonsurface.jpg",
+     "caption": "Aur yeh number girta nahi tha.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/home/user/.cache/ep64/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/moonsurface.jpg",
+     "caption": "Chaand par koi rehta nahi. Insaan safe.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/moon.jpg",
+     "caption": "Gravity kam — malba door tak udta hai.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/earth.jpg",
+     "caption": "Lunar orbiters, satellites, Artemis ka raasta.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep64/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/jwst.jpg",
+     "caption": "18 February 2026: James Webb ne dekha.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "mag 30.5",
+      "faintest asteroid ever measured"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/yr4_webb.jpg",
+     "caption": "Do observations. 291 din ka naya data.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/moon.jpg",
+     "caption": "Takrab to nahi — 22,900 km door se guzrega.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "22,900 km",
+      "miss distance, ± 800 km"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "audio": "/home/user/.cache/ep64/audio/X2.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/yr4_vlt.jpg",
+     "caption": "Ek telescope. Do saal bachaye.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/earth.jpg",
+     "caption": "Aur ek sawaal khaali.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "audio": "/home/user/.cache/ep64/audio/S07.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/jwst.jpg",
+     "caption": "Gaia ke stars reference bane.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/yr4_webb.jpg",
+     "caption": "NIRCam: ek pixel ke dasve hisse tak.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/earth.jpg",
+     "caption": "Ground telescopes 2028 tak kuch nahi dekh sakti.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/home/user/.cache/ep64/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/dart.jpg",
+     "caption": "2022: DART ne asteroid ka orbit badal diya.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "DART",
+      "first planetary defence test"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/earth.jpg",
+     "caption": "2027: NEO Surveyor infrared mein scan karega.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/corridor.jpg",
+     "caption": "1% chance aur 50 saal: alert ka rule.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "audio": "/home/user/.cache/ep64/audio/X3.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/bennu.jpg",
+     "caption": "Aur jo abhi nahi mila?",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/earth.jpg",
+     "caption": "Woh sawaal baaki hai.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "audio": "/home/user/.cache/ep64/audio/S09.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/chelyabinsk.jpg",
+     "caption": "2013: 20 meter, kisi ne pehle nahi dekha.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/bennu.jpg",
+     "caption": "140 meter se bade: ek bada hissa abhi bhi gayab.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "~40%",
+      "not yet discovered"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/moonsurface.jpg",
+     "caption": "Warning time hi sab kuch hai.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/moon.jpg",
+     "caption": "22 December 2032: aasman khaali. Aapka jawaab?",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "audio": "/home/user/.cache/ep64/audio/X4.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/earth.jpg",
+     "caption": "Agla pathhar.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep64/plate/moon.jpg",
+     "caption": "Agli baar, taiyaari.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  }
+ ]
+}

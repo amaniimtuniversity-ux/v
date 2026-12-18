@@ -524,3 +524,58 @@ NEW LESSONS
 
 WORKSPACE: master 81 MB + 3 shorts 9.6 MB. Delete media only on request.
 Next: EP64 = 2024 YR4.
+
+====================================================================
+EPISODE 64 — "2024 YR4: WOH PATHHAR JO CHAAND SE TAKRA SAKTA THA"
+Appended 2026-11-24.
+====================================================================
+DELIVERED
+- Master ep64_asteroid.mp4 — 1080p30, 627.99 s (10:28), 94.6 MB,
+  -16.8 LUFS / TP -1.6 dBFS / LRA 6.7 LU.
+- Shorts ep64_short1/2/3.mp4 — 34.2 / 28.5 / 32.9 s.
+- Thumbnail ep64_thumbnail.jpg — "3.1% / PHIR NISHANA / CHAAND".
+- Kits: upload, shorts, fact-check, credits, duplicate check, completion
+  record, narration, ur_studio/ep64_spec.json.
+- Pushed: repo files + release tag ep64 (4 MP4 assets).
+
+NEW RULE AFTER THIS EPISODE (user instruction)
+- PUBLISH-THEN-DELETE: after every push, delete the local MP4s. Workspace
+  keeps text kits, thumbnails, specs, narration, standing updates — never
+  video. Never delete anything from GitHub; GitHub is the video archive.
+- Do not ask again about pushing: build -> release -> clean -> report.
+
+NEW LESSONS
+1. SPEECH QUOTA IS PER TURN, NOT PER CONVERSATION: 10 clips max. A full
+   episode uses all 10, so a re-record is impossible in the same turn. If
+   a spoken line turns out wrong AFTER the quota is spent, either (a)
+   splice the audio at word boundaries if a clean cut leaves a true
+   sentence, or (b) finish the turn and re-record next turn. Never ship a
+   known-wrong number.
+   SPLICE RECIPE that worked: ffmpeg atrim x2 + concat, 60 ms fades,
+   boundaries found with faster-whisper word timestamps
+   (pip install faster-whisper; transcribe a 16 kHz mono wav of the clip;
+   faster_whisper's own decoder fails on this box, so decode with ffmpeg
+   and pass a numpy array). Then rm seg_master/<ID>.mp4 and re-run with
+   REUSE_SEGMENTS=1 — a 40 s chapter costs ~3 min.
+2. NON-ASCII ESCAPES: writing captions through a heredoc turns "\u00b2"
+   into a literal backslash sequence that prints on screen. Never write
+   escapes into specs; write the real characters (km², ±, ₹, ·) and save
+   JSON with ensure_ascii=False. QC frames caught it at 148 s.
+3. brand.paste_logo(canvas, size, margin) — the first two numbers are
+   SIZE and MARGIN, not x/y. Passing a position produced a giant blurred
+   disc over the thumbnail.
+4. INTERLUDES NEED SILENT AUDIO FILES: mkspec computes interlude windows
+   from dur(X*.mp3), so the X chapters must exist as real silent mp3s
+   (ffmpeg anullsrc, 34-40 s each) before mkspec runs. Otherwise the
+   interludes collapse to ~6 s and the master comes out 8 minutes short.
+5. RENDER TIMING on this box: ~1 min per ~15 s of finished footage for a
+   full master (39 shots ≈ 45 min wall clock; 16:9 plates at 2800 px).
+   Do not run anything else heavy during a master render; write kits
+   while it runs instead.
+6. "fit" PLATES: a diagram/map that would be destroyed by a cover-crop
+   should be letterboxed on a blurred copy of itself at 0.88 W with a thin
+   border. Used for the risk-corridor map; readable and honest.
+
+WORKSPACE: no video files kept (per the new rule). Archive of text +
+thumbnails only.
+Next: EP65 = Brahmagupta / zero.

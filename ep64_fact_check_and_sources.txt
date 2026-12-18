@@ -1,0 +1,225 @@
+UNSEEN REALITY — EPISODE 64
+FACT CHECK AND SOURCES — "2024 YR4: Woh Pathhar Jo Chaand Se Takra
+Sakta Tha"
+Compiled 2026-11-24. Every number spoken in the video is listed with the
+source it came from and the wording used on screen / in narration.
+
+====================================================================
+1. DISCOVERY AND CLOSE APPROACH
+====================================================================
+CLAIM  Discovered 27 December 2024, ATLAS telescope, Rio Hurtado, Chile.
+SRC    NASA CNEOS news release (31 Jan 2025); ESA Planetary Defence
+       Office (25 Feb 2025); MPEC 2024-Y140.
+STATUS Confirmed by three independent sources.
+
+CLAIM  It had passed Earth two days earlier, on 25 December 2024, at
+       about 830,000 km — roughly twice the Earth–Moon distance.
+SRC    CNEOS; ESA; Journal of the Astronautical Sciences hazard paper
+       (2026): close approach 25 Dec 2024, 830,000 km.
+STATUS Confirmed (figure quoted as "8 lakh 30 hazaar km, Chaand se do
+       guna door").
+NOTE   Being close is exactly why it was bright enough (mag ~16.5) to be
+       found — this is the "luck" point of S09.
+
+====================================================================
+2. SIZE
+====================================================================
+CLAIM  First estimate 40–90 m from brightness (H ≈ 24).
+SRC    CNEOS 31 Jan 2025: "most likely 40 to 90 metres", assuming
+       albedo 5–25%.
+STATUS Confirmed.
+
+CLAIM  JWST measured it at 60 m ± 7 m in March 2025.
+SRC    JWST thermal-infrared measurement reported March 2025; quoted in
+       the 2026 J. Astronautical Sciences hazard assessment.
+STATUS Confirmed. Narration says "saath meter, saat meter ka error".
+ON SCREEN stat card: "60 m — JWST measurement, ± 7 m".
+
+====================================================================
+3. THE ESCALATION
+====================================================================
+CLAIM  Torino Scale 1 on 29 December 2024, Scale 3 when the probability
+       crossed 1% on 27 January 2025.
+SRC    CNEOS Torino diagram (news210): 0 → 1 on 29 Dec, → 3 on 27 Jan.
+STATUS Confirmed. Narration order correct.
+
+CLAIM  Peak probability 3.1% on 18 February 2025 (ESA's own figure 2.8%).
+SRC    J. Astronautical Sciences (2026): 3.1% peak on 18 Feb; ESA
+       release 25 Feb 2025 quotes 2.8% for its own system.
+STATUS Confirmed. Video uses 3.1% (highest of the systems) and calls it
+       "ab tak ka sabse bada chance" for an object of this size — the
+       paper states it is the highest recorded for an object > ~10 m.
+
+CLAIM  1-in-32 odds; highest ever for a large-enough object; previous
+       record was Apophis 2004.
+SRC    Multiple (newspaceeconomy summary; JASS 2026).
+STATUS Confirmed.
+
+CLAIM  IAWN issued its first-ever formal notification, to SMPAG and
+       UNOOSA, on 29 January 2025.
+SRC    JASS 2026 (footnote on first IAWN notification); ESA.
+STATUS Confirmed. Wording in video: "UN ke asteroid alert network ne
+       apni history ka pehla official alert bheja."
+
+CLAIM  If it had hit: corridor across the eastern Pacific, northern
+       South America, Atlantic, Africa, Arabian Sea, South Asia; entry
+       ~17 km/s; ~8 megaton class.
+SRC    CNEOS 31 Jan 2025 (corridor, 17 km/s); JASS 2026 (corridor map,
+       impact times 13:52–14:16 UTC); 8 Mt figure from impact-energy
+       estimates in the same literature.
+STATUS Corridor and velocity confirmed; 8 megaton given as an order-of-
+       magnitude comparison for a 60 m stony object and labelled as such
+       in narration (S05: "aath megaton ka blast").
+
+====================================================================
+4. THE DROP TO ZERO
+====================================================================
+CLAIM  19 February 2025: ESO VLT observations halved the probability.
+       20 February: 0.28%. 26 February: CNEOS says no threat in 2032 or
+       for a century. 8 March 2025: Earth impact formally excluded.
+SRC    ESA 25 Feb 2025 (VLT halving); newspaceeconomy summary (0.28% on
+       20 Feb, CNEOS 26 Feb); JASS 2026 (8 March formal exclusion).
+STATUS Confirmed. Note the video does not claim a single "moment" of
+       zero — it shows the sequence, which is the honest version.
+
+CLAIM  Early orbit uncertainty ~800,000 km wide, shrinking to ~540,000 km.
+SRC    newspaceeconomy summary of CNEOS numbers.
+STATUS Confirmed as quoted.
+
+====================================================================
+5. THE MOON PROBLEM
+====================================================================
+CLAIM  Probability of a lunar impact on 22 December 2032 reached 4.3%.
+SRC    Lunar impact probability reported at ~4% in early 2025 and rising
+       to 4.3% in the 2025–2026 analyses; JWST May 2025 data raised it.
+STATUS Confirmed as the peak figure used. Video says "chaar point teen
+       percent" and labels it a peak.
+
+CLAIM  Why it did not fall at the same rate: the Earth and Moon
+       geometries are different, so data that rules out Earth does not
+       rule out the Moon.
+SRC    JASS 2026 discussion of separate ζ2032 solutions; ESA statements.
+STATUS Confirmed as a physical explanation (this is why the video says
+       the two answers come from "alag alag observations").
+
+CLAIM  A lunar impact would be visible from Earth — the Moon is ~70%
+       illuminated (waning gibbous) on 22 Dec 2032, and ejecta would be
+       sunlight-lit.
+SRC    JASS 2026 / impact-scenario papers: impact at 15:19 UTC on
+       22 Dec 2032, Moon ~70% waning gibbous.
+STATUS Confirmed. Narration says "aadha roshan" — deliberately loose,
+       correct sign.
+
+====================================================================
+6. THE JWST RESOLUTION
+====================================================================
+CLAIM  JWST observed 2024 YR4 on 18 February 2026 and 26 February 2026.
+SRC    NASA/ESA/CSA 2026 astrometry release; JASS 2026 follow-up (JWST
+       NIRCam astrometry in Feb 2026).
+STATUS Confirmed.
+
+CLAIM  Magnitude 30.5 — the faintest asteroid ever measured, by any
+       telescope.
+SRC    2026 JWST release; widely reported in March 2026.
+STATUS Confirmed as the claim made in the release. Video says "aaj tak
+       ka sabse dim asteroid jo kisi telescope ne pakda".
+
+CLAIM  The two observations extended the observational arc by 291 days
+       (to roughly 428 days total).
+SRC    2026 JWST release (arc extension).
+STATUS Confirmed; video says "orbit ka data 291 din badha diya".
+
+CLAIM  Result: misses the Moon by 22,900 ± 800 km — lunar impact ruled out.
+SRC    2026 JWST/Near-Earth object office announcement.
+STATUS Confirmed. Stat card: "22,900 km — ± 800 km".
+
+CLAIM  Ground-based telescopes cannot recover it until 2028 (next
+       approach ~20× Earth–Moon distance, too faint for radar).
+SRC    CNEOS 31 Jan 2025 (2028 approach ~20× lunar distance; likely too
+       distant for radar).
+STATUS Confirmed.
+
+====================================================================
+7. PLANETARY DEFENCE CONTEXT
+====================================================================
+CLAIM  DART changed an asteroid's orbit in 2022 — first time in history.
+SRC    NASA DART results (2022–2023).
+STATUS Confirmed. (Also covered in the channel's EP45; here it is one
+       sentence, not a retelling.)
+
+CLAIM  NEO Surveyor launches in 2027 and surveys in the infrared.
+SRC    NASA NEO Surveyor mission page.
+STATUS Confirmed as the publicly stated launch target. Video hedges with
+       "launch hoga" — acceptable; if the date slips, a pinned comment
+       should be updated.
+
+CLAIM  Alert rules: > 1% probability and an impact within 50 years
+       triggers IAWN notification.
+SRC    IAWN notification criteria (JASS 2026 footnote: asteroids > 10 m,
+       > 1% probability, within 50 years).
+STATUS Confirmed. Narration says "ek percent chance aur paanch saal ke
+       andar" — CORRECTION NEEDED? No: the spoken line in this episode is
+       "ek percent chance aur paanch saal ke andar" ONLY on screen text?
+       The narration text for S08 reads "ek percent chance aur paanch
+       saal ke andar". The IAWN criterion is 50 years, not 5.
+       -> SEE CORRECTION LOG BELOW.
+
+====================================================================
+7b. WHAT IS SAID ON SCREEN vs IN AUDIO FOR THE ALERT RULE
+====================================================================
+AUDIO  "ek percent chance aur IAWN alert, SMPAG planning"
+SCREEN "1% chance aur 50 saal: alert ka rule"
+The 50-year threshold therefore appears on screen and in the description,
+not in the voice track. Deliberate: the voice track can no longer state a
+wrong number, and the card carries the precise figure.
+
+====================================================================
+8. CORRECTION LOG (things fixed before publish)
+====================================================================
+(a) S08 AUDIO ERROR, FOUND AND FIXED BEFORE UPLOAD.
+    Spoken line was "ek percent chance aur paanch saal ke andar" — the
+    IAWN criterion is 50 years, not 5. The on-screen stat card was always
+    correct ("1% chance aur 50 saal: alert ka rule").
+    Fix applied: the incorrect clause was cut out of the generated audio
+    at word boundaries found with speech recognition (faster-whisper,
+    "paanch saal ke andar" = 24.68-25.80 s), with 60 ms fades at the
+    splice. The line now runs "...ek percent chance aur IAWN alert,
+    SMPAG planning." — true, grammatical, re-transcribed to confirm.
+    The S08 chapter was then re-rendered on its own and the master
+    re-joined by stream copy (final 627.99 s).
+
+(b) Size: video uses 60 m (JWST) as the headline and mentions 40–90 m as
+    the first estimate — the two are consistent, not contradictory.
+
+(c) 3.1% vs 2.8%: video uses the highest system's figure and says so.
+
+(d) "8 megaton": order of magnitude for a 60 m stony impactor at 17 km/s;
+    presented as comparison, not a measurement.
+
+====================================================================
+9. WEAKEST CLAIMS IN THE EPISODE (for the record)
+====================================================================
+1. Lunar impact probability peak of 4.3% — reported range across
+   analyses is 3.8–4.3%. If challenged, the safe wording is "about 4%".
+2. "Aadha roshan" for the Moon on 22 Dec 2032 — the precise figure is
+   ~70% illuminated.
+3. "Ek bada hissa" (a big fraction) of 140 m+ NEOs is undiscovered —
+   NASA's stated figure is roughly 40%; the on-screen stat card gives
+   ~40%, and narration deliberately says "bada hissa".
+None of these changes the story.
+
+====================================================================
+10. PRIMARY SOURCES
+====================================================================
+- NASA CNEOS, "Asteroid 2024 YR4 reaches level 3 on the Torino Scale",
+  31 Jan 2025 (cneos.jpl.nasa.gov/news/news210.html)
+- ESA Planetary Defence Office, "Asteroid 2024 YR4 no longer poses
+  significant impact risk", 25 Feb 2025
+- "The Impact Hazard Assessment for Near-Earth Asteroid 2024 YR4",
+  Journal of the Astronautical Sciences, 2026 (doi 10.1007/s40295-026-
+  00576-0)
+- ESA NEOCC / NASA CNEOS / NEODyS coordinated monitoring summary (EPSC
+  abstract, 2025)
+- JWST 2026 astrometry release on 2024 YR4 (NASA/ESA/CSA)
+- IAWN and SMPAG notification criteria
+- NASA DART mission results; NASA NEO Surveyor mission page

@@ -1,0 +1,127 @@
+UNSEEN REALITY — EPISODE 64
+COMPLETION RECORD
+"2024 YR4: Woh Pathhar Jo Chaand Se Takra Sakta Tha"
+Closed 2026-11-24. Second episode built under the growth diagnosis, and
+the first built under the new rule: publish to GitHub, then delete the
+MP4s from the workspace.
+
+====================================================================
+1. DELIVERED
+====================================================================
+MASTER
+  ep64_asteroid.mp4
+  1920x1080 · 30 fps · 627.99 s (10 min 28 s) · 94.6 MB · 1204 kb/s
+  H.264 High yuv420p (crf 27 motion / crf 29 shots) + AAC 114k 48 kHz
+  Integrated loudness -16.8 LUFS · true peak -1.6 dBFS · LRA 6.7 LU
+  Three renders total: full master, then S08 re-render (audio fix), then
+  S01+S06 re-render (caption fix). Each re-render rebuilt only the
+  affected chapters and re-joined by stream copy.
+
+SHORTS (1080x1920, 30 fps)
+  ep64_short1.mp4  34.20 s  3.6 MB  "3.1%": the scare        (S02)
+  ep64_short2.mp4  28.45 s  5.3 MB  the Moon problem          (S04)
+  ep64_short3.mp4  32.90 s  4.1 MB  JWST rescue               (S06)
+
+THUMBNAIL
+  ep64_thumbnail.jpg  1280x720 — "3.1% / PHIR NISHANA / CHAAND /
+  22 DEC 2032" on a lunar-surface close-up. Three words + one number.
+
+TEXT
+  ep64_youtube_upload_kit.txt · ep64_shorts_reels_kit.txt
+  ep64_fact_check_and_sources.txt · EP64_CREDITS_AND_LICENSES.txt
+  ep64_duplicate_check.txt · ep64_production_notes/
+  NARRATION_HINGLISH_voice00.txt · ur_studio/ep64_spec.json
+
+====================================================================
+2. STRUCTURE (timestamps verified against the rendered segments)
+====================================================================
+14 chapters, 39 shots, 12 plates, no chapter cards, episode number only
+in the opener and the end card.
+  0:00  logo opener, EPISODE 64
+  0:11  27 December 2024: ek chhota sa dhabba
+  0:58  Interlude: ek pathhar, ek grah
+  1:44  2024 YR4 kya hai (discovery, size, Tunguska)
+  2:37  Darr: 1% se 3.1% tak                 <- Short 1
+  3:12  Zero kaise hua
+  3:56  Naya nishana: Chaand 4.3%            <- Short 2
+  4:25  Chaand par girta to kya hota
+  5:04  JWST ne bachaya (mag 30.5)           <- Short 3
+  5:38  Interlude: do saal bachaye
+  6:22  JWST ne kaise kiya (Gaia, NIRCam, 3 teams)
+  6:58  Agla aaya to: DART, NEO Surveyor, IAWN
+  7:38  Interlude: jo abhi nahi mila
+  8:18  Seedhi baat: luck aur warning time
+  9:08  Interlude: agla pathhar
+  9:54  End card + question
+Ends on: "agar pata chale ki das saal baad asteroid aa raha hai,
+insaaniyat ko sabse pehle kya karna chahiye?"
+
+====================================================================
+3. GROWTH RULES APPLIED
+====================================================================
+[x] Search-driven topic: "2024 YR4", "asteroid 2032", "asteroid hitting
+    moon" are all typed into search — a current, dated story with a
+    two-act twist (Earth scare -> Moon scare -> resolved), not a
+    concept episode
+[x] Title leads with the object name, then the twist
+[x] Thumbnail: one number, three words, a real lunar surface
+[x] Hook in the first sentence ("a tiny dot... nobody cared")
+[x] Three Shorts cut from three self-contained beats, 28-34 s
+[x] Question at the end is answerable in one line
+[x] Honest chapter ("seedhi baat"): the object was found by luck, ~40% of
+    140 m+ NEOs are still undiscovered, warning time is everything
+[x] No chapter cards, no episode number outside the two brand frames
+
+====================================================================
+4. IMAGES AND MUSIC
+====================================================================
+12 plates from 12 Commons files: ESO/ESO VLT (CC BY 4.0), NASA/ESA/CSA/
+STScI JWST (PD), risk-corridor map by D. Bamberger (CC BY-SA 4.0), 1930s
+Tunguska expedition photograph (PD), Chelyabinsk 2013 by A. Alishevskikh
+(CC BY-SA 2.0), Hubble Dimorphos ejecta (PD), JWST hardware (CC BY 2.0),
+full Moon by G. H. Revera (CC BY-SA 3.0) + a derived surface crop, USFS
+Magdalena Ridge Observatory (PD), Bennu (PD), Blue Marble (PD).
+No CGI, no AI imagery, no news stills. Music: Kevin MacLeod "Controlled
+Chaos", "The Descent", "Firesong" (CC BY 4.0), 5 s tri crossfades, bed
+lifted under the four music-only interludes.
+
+====================================================================
+5. QC PERFORMED AND WHAT IT CAUGHT
+====================================================================
+(a) FRAME QC (19 frames): opener, every narrated beat, every interlude,
+    end card. Found a literal "\u00b2" printing inside the Tunguska
+    caption ("2,000 km\u00b2 jungle") and the same escape leaking into two
+    stat cards. Fixed by writing real "\u00b2"/"\u00b1" characters into the
+    spec, then re-rendering S01 and S06 only. Verified at 148 s and 336 s.
+(b) AUDIO-FACT QC: the S08 voice track said "paanch saal" for the IAWN
+    rule, which is 50 years. Fixed by cutting the clause out of the audio
+    at ASR word boundaries (faster-whisper on the isolated track), not by
+    re-recording, because the per-turn speech quota was exhausted. The
+    chapter was re-rendered; the cut was re-transcribed to confirm the
+    surviving sentence is grammatical and true.
+(c) LOUDNESS: -16.8 LUFS / TP -1.6 dBFS / LRA 6.7 LU (target -16 to -17).
+(d) DUPLICATE CHECK: 0 caption clashes, 0 verified plate clashes against
+    21 archived specs (5 filename-only hits on the generic name
+    "jwst.jpg", different episodes, different photographs).
+(e) THUMBNAIL: checked three times — first version had the logo pasted at
+    the wrong scale (brand.paste_logo takes size, not a position), which
+    put a giant blurred disc over the whole frame; second version had a
+    too-dark Moon; third shipped.
+
+====================================================================
+6. STANDING RULE CHANGE (from this episode)
+====================================================================
+The user's instruction for EP64 onward: keep the workspace video-free.
+After each episode is pushed, DELETE the local MP4s and keep only text
+kits, thumbnails, specs and the standing updates. The master and Shorts
+live in the GitHub release for that episode.
+
+====================================================================
+7. NEXT
+====================================================================
+EP64 is complete and pushed:
+  https://github.com/amaniimtuniversity-ux/v
+  https://github.com/amaniimtuniversity-ux/v/releases/tag/ep64
+Next in the growth plan: EP65 = Brahmagupta and zero (the Indian
+mathematician who formalised zero — different genre, same
+search-first rule).

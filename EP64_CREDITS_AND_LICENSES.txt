@@ -1,0 +1,117 @@
+UNSEEN REALITY — EPISODE 64
+IMAGE AND MUSIC CREDITS / LICENCES
+"2024 YR4: Woh Pathhar Jo Chaand Se Takra Sakta Tha"
+
+All visuals are real photographs or real telescope data. No CGI, no
+AI-generated imagery, no watermarked news stills. Every file below was
+pulled from Wikimedia Commons with its licence read from the file page
+before use; the Commons title is given so each licence can be re-checked.
+
+====================================================================
+PLATES USED ON SCREEN (12 plates from 12 source files)
+====================================================================
+1. yr4_vlt  (asteroid as a dot, circled, among stars)
+   File:Asteroid 2024 YR4 observed with ESO's Very Large Telescope (eso2505a).jpg
+   Credit: ESO / O. Hainaut            Licence: CC BY 4.0
+   Changes: cropped, colour/contrast, sharpened, scrim added.
+
+2. yr4_webb  (NIRCam + MIRI images of the asteroid)
+   File:Asteroid 2024 YR4 (NIRCam and MIRI) (01JQSF5C4CGVMCS3EV9YX6CQAR).png
+   Credit: NASA, ESA, CSA, STScI, Andy Rivkin (APL)
+   Licence: Public domain (per Commons file page)
+   Changes: cropped, sharpened, scrim.
+
+3. corridor  (risk-corridor map for 22 Dec 2032)
+   File:2024 YR4 risk corridor.png
+   Credit: Daniel Bamberger (Renerpho)  Licence: CC BY-SA 4.0
+   Changes: letterboxed on blurred backdrop, scrim, border added.
+
+4. tunguska  (Tunguska forest, 1930s expedition photograph)
+   File:Тунгус метеорит Топи Тунгуски до14сент1930 ВС1931.JPG
+   Credit: photographer not recorded in source ("Не указан")
+   Licence: Public domain (published before 1930 + PD-Russia)
+   Changes: cropped, colour/contrast, sharpened, scrim.
+
+5. chelyabinsk  (2013 meteor trail over Chelyabinsk)
+   File:2013 Chelyabinsk meteor trace.jpg
+   Credit: Alex Alishevskikh          Licence: CC BY-SA 2.0
+   Changes: cropped, sharpened, scrim.
+
+6. dart  (Hubble image of Dimorphos ejecta after DART)
+   File:Hubble view of Dimorphos ejecta (October 8).png
+   Credit: NASA / ESA / STScI / Hubble
+   Licence: Public domain
+   Changes: cropped, colour, sharpened, scrim.
+
+7. jwst  (JWST backplane/OTIS structure in the cleanroom)
+   File:James Webb Space Telescope spacecraft model (7585394146).jpg
+   Credit: NASA's James Webb Space Telescope (Goddard), via Flickr
+   Licence: CC BY 2.0
+   Changes: cropped to 16:9, brightness, scrim.
+
+8. moon  (full Moon)
+   File:FullMoon2010.jpg
+   Credit: Gregory H. Revera           Licence: CC BY-SA 3.0
+   Changes: cropped, contrast, sharpened, scrim.
+
+9. moonsurface  (derived: close crop of the lunar surface from plate 8)
+   Credit: Gregory H. Revera           Licence: CC BY-SA 3.0
+   Changes: derived crop, contrast, sharpening, scrim.
+   NOTE: this is a derivative of plate 8 and carries the same licence.
+
+10. mro  (observatory dome, used for "survey telescopes" and
+    "telescopes kept looking" beats — it is NOT presented as ATLAS)
+    File:Magdalena Ridge Observatory (55400432828).jpg
+    Credit: Cibola National Forest and Grasslands (USDA Forest Service)
+    Licence: Public domain (US Government work)
+    Changes: cropped, sharpened, scrim.
+
+11. bennu  (asteroid Bennu mosaic, used as the size/shape reference
+    for a 60 m and 140 m class object — named as Bennu in narration)
+    File:BennuAsteroid.jpg  (alt: Bennu mosaic OSIRIS-REx (square).png)
+    Credit: NASA / Goddard / University of Arizona
+    Licence: Public domain
+    Changes: cropped, sharpened, scrim.
+
+12. earth  (Blue Marble, Apollo 17)
+    File:The Blue Marble (remastered).jpg
+    Credit: NASA / Apollo 17 crew (Harrison Schmitt or Ron Evans)
+    Licence: Public domain
+    Changes: cropped, sharpened, scrim.
+
+SOURCES NOT USED (rejected before they reached a plate)
+- "Tunguska fallen trees.jpg" (CC0, Jojo V) — only 499 px wide, too soft
+  at 2800 px plate size.
+- "Kulik Leonid Alekseevich.jpg" (PD portrait, 378 px) — too small.
+- "Footprint of DART spacecraft ... Dimorphos.jpg" — superseded by the
+  Hubble ejecta frame, which reads better at full frame.
+
+====================================================================
+MUSIC
+====================================================================
+Three tracks by Kevin MacLeod (incompetech.com), licence CC BY 4.0:
+  "Controlled Chaos"  (352 s)  — opening and the scare
+  "The Descent"       (192 s)  — the drop to zero and the Moon
+  "Firesong"          (213 s)  — defence and closing
+Mixed as one bed with 5 s equal-power crossfades, base level -17.7 dB
+(0.13 linear) lifted to -13.3 dB (0.215) under the four music-only
+interludes, 1.6 s ramps. Music is ducked under narration.
+
+Attribution line (already in the video description):
+"Music: Kevin MacLeod (incompetech.com) — CC BY 4.0"
+
+====================================================================
+ATTRIBUTION TEXT FOR THE DESCRIPTION / PINNED COMMENT
+====================================================================
+Images: ESO/O. Hainaut (CC BY 4.0) · NASA/ESA/CSA/STScI & A. Rivkin
+(PD) · D. Bamberger (CC BY-SA 4.0) · A. Alishevskikh (CC BY-SA 2.0) ·
+NASA/ESA/STScI Hubble (PD) · NASA JWST/Goddard (CC BY 2.0) ·
+G. H. Revera (CC BY-SA 3.0) · USDA Forest Service (PD) · NASA/Goddard/
+Univ. of Arizona (PD) · NASA/Apollo 17 (PD) · Tunguska 1930s expedition
+photograph (PD). Music: Kevin MacLeod, CC BY 4.0.
+Share-alike note: plates 3 (corridor) and 5 (chelyabinsk) are CC BY-SA,
+and plates 8-9 (moon) are CC BY-SA 3.0; those individual frames remain
+under their licences. The rest of the video is the studio's own work.
+
+Checked: 2026-11-24. Every licence above was read from the Commons file
+page in this session (see .cache/ep64/meta.json).

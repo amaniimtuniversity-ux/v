@@ -1,0 +1,95 @@
+UNSEEN REALITY — EPISODE 64
+YOUTUBE UPLOAD KIT — "2024 YR4: Woh Pathhar Jo Chaand Se Takra Sakta Tha"
+
+====================================================================
+1. TITLE (choose one; A recommended)
+====================================================================
+A. 2024 YR4: Asteroid Jo Chaand Se Takra Sakta Tha | 3.1% Se Zero Tak
+B. Woh Asteroid Jisne Poori Duniya Ko Dara Diya — Phir Nishana Badal Liya
+C. Earth Bach Gaya, Chaand Khatre Mein: 2024 YR4 Ki Kahani
+
+Rule applied: searchable object name first (2024 YR4), then the promise.
+"2024 YR4" + "asteroid" + "Chaand" are all typed into search; the 3.1%
+and the zero give the curiosity gap in 12 words.
+
+====================================================================
+2. THUMBNAIL (already built: ep64_thumbnail.jpg)
+====================================================================
+Layout: full-moon photo right half, risk-corridor map small inset left,
+big text "3.1% → 0%" and "PHIR NISHANA: CHAAND".
+On-mobile test: at 168 px wide the two numbers still read. Three words +
+one number family, same as EP63 — the packaging that we are standardising.
+
+====================================================================
+3. DESCRIPTION (paste as-is)
+====================================================================
+24 December 2024 ko kisi ne ek chhota sa pathhar dekha. Do mahine baad
+duniya ki har badi telescope usi ko dekh rahi thi — kyunki uska Earth se
+takrao ka chance ab tak ka sabse bada tha: 3.1%.
+
+Phir woh chance zero ho gaya. Aur tab ek naya sawaal khada hua: agar
+yeh pathhar Earth ko miss karega, to uske raaste mein kaun hai? Jawab:
+Chaand. Aur uske liye chance tha 4.3%.
+
+Is video mein:
+00:00 Opening
+01:44 2024 YR4 kya hai
+02:37 Darr: 3.1% tak kaise pahunche
+03:12 Zero kaise hua
+03:56 Naya nishana: Chaand (4.3%)
+04:25 Chaand par girta to kya hota
+05:04 JWST ne bachaya (mag 30.5)
+05:38 Interlude
+06:22 JWST ne kaise kiya
+06:58 Agla aaya to hum kya karenge
+07:38 Interlude
+08:18 Seedhi baat: luck aur warning time
+09:08 Interlude
+09:54 End card
+
+Sources: NASA CNEOS, ESA Planetary Defence Office, IAWN notifications,
+Journal of the Astronautical Sciences (2026) hazard assessment paper,
+JWST 2026 astrometry release.
+Image credits: NASA, ESA/ESO, NASA/ESA/CSA/STScI, USFS, and public-domain
+archival photography — full list in the pinned comment and in the repo
+file EP64_CREDITS_AND_LICENSES.txt.
+
+Music: Kevin MacLeod (incompetech.com), CC BY 4.0.
+
+Aapka jawaab: agar pata chale ki das saal baad asteroid aa raha hai,
+insaaniyat ko sabse pehle kya karna chahiye? Comments mein likhiye.
+
+#2024YR4 #asteroid #NASA #JWST #planetarydefence #unseenreality
+#hindi #scienceinhindi
+
+====================================================================
+4. TAGS (comma separated, under 500 chars)
+====================================================================
+2024 YR4, asteroid 2024 YR4, asteroid hitting moon, 2024 YR4 moon
+impact, asteroid 2032, planetary defence, JWST asteroid, James Webb
+Space Telescope, NASA asteroid warning, IAWN, Torino scale, Tunguska
+1908, Chelyabinsk meteor, DART mission, NEO Surveyor, asteroid in hindi,
+science in hindi, unseen reality
+
+====================================================================
+5. PINNED COMMENT
+====================================================================
+Correction-friendly note: yeh video 24 November 2026 tak ke official data
+par bani hai. 22 December 2032 ko 2024 YR4 Chaand se 22,900 km door se
+guzrega (JWST, Feb 2026) — Chaand par takrao ruled out.
+Sawaal: 10 saal ka warning time milta to aap kya karte? 👇
+
+====================================================================
+6. SHORTS TO PUBLISH (see ep64_shorts_reels_kit.txt)
+====================================================================
+Short 1 — 3.1% (darr)            29 s
+Short 2 — Chaand ka khatra 4.3%  23 s
+Short 3 — JWST ne bachaya         28 s
+Publish: Day 1 Short 1 (2 h after master), Day 2 Short 2, Day 3 Short 3.
+
+====================================================================
+7. COMMUNITY / COMMENT PROMPTS
+====================================================================
+- "Aapke shehar ka naam likhiye agar 2032 ka corridor aapke upar se
+   guzarta tha" (corridor Asia tak aata tha — engagement hook)
+- Poll: "10 saal warning mile to: deflect / evacuate / study more?"

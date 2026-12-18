@@ -1,0 +1,73 @@
+UNSEEN REALITY — EPISODE 64
+SHORTS / REELS KIT — three vertical cuts, 1080x1920, 30 fps
+Pattern from EP63 kept: short, one question each (final cuts are 28-34 s
+because each opens with a 2.5 s title card and closes on a 4 s end card), one question per Short, cut
+straight from the master's narration audio (no separate recording).
+
+====================================================================
+SHORT 1 — ep64_short1.mp4 — 34.2 s  (chapter S02: the scare)
+====================================================================
+TITLE:
+  A. Ek Asteroid Jisne Poori Duniya Ko Dara Diya — 3.1%
+  B. 32 Mein Ek: Woh Raat Jab UN Ne Pehla Alert Bheja
+
+FIRST FRAME: "JANUARY 2025 · 1%"
+BEATS: har raat photo → orbit tight → chance 1% → Torino 3 → 3.1% →
+IAWN ka pehla official alert → duniya ki har telescope ek pathhar par
+CAPTION:
+January 2025. Har nayi photo orbit ko tight karti, aur chance badhta
+gaya — 1%, Torino 3, phir 3.1%: ek 32 mein ek. United Nations ke
+asteroid alert network ne apni history ka pehla official alert bheja.
+Poora episode channel par.
+HASHTAGS: #asteroid #2024YR4 #NASA #planetarydefence #shorts #unseenreality
+
+====================================================================
+SHORT 2 — ep64_short2.mp4 — 28.5 s  (chapter S04: the Moon)
+====================================================================
+TITLE:
+  A. Earth Bach Gaya — Par Chaand Ka Kya?
+  B. Asteroid Ka Naya Nishana: Chaand (4.3%)
+
+FIRST FRAME: "2032 · NAYA NISHANA"
+BEATS: Earth ka khatra khatam → orbit saaf → Chaand takrao 4.3% →
+Earth ke liye nahi, Chaand ke liye → number girta nahi
+CAPTION:
+Earth ka khatra khatam ho gaya. Phir pata chala ki usi raat asteroid
+Chaand se takra sakta hai — 4.3% chance. Aur yeh number girne ka naam
+nahi le raha tha, kyunki jo data Earth ko bachata hai woh Chaand ke
+liye kaam nahi karta.
+HASHTAGS: #asteroid #moon #2024YR4 #isro #nasa #shorts #unseenreality
+
+====================================================================
+SHORT 3 — ep64_short3.mp4 — 32.9 s  (chapter S06: JWST)
+====================================================================
+TITLE:
+  A. JWST Ne Asteroid Ka Raasta Badal Diya — Bina Chhue
+  B. Sabse Dim Asteroid Jo Kabhi Dekha Gaya
+
+FIRST FRAME: "MAG 30.5"
+BEATS: 18 Feb 2026 JWST ne dekha → magnitude 30.5, sabse dim →
++291 din data → 22,900 km se miss → takrao zero
+CAPTION:
+Magnitude 30.5 — aaj tak ka sabse dim asteroid jo kisi telescope ne
+pakda. James Webb ne ise do baar dekha, orbit ka data 291 din badhaya,
+aur jawaab aa gaya: 2032 mein yeh Chaand se 22,900 km door se guzrega.
+Takrao zero.
+HASHTAGS: #jwst #asteroid #nasa #space #shorts #unseenreality
+
+====================================================================
+POSTING PLAN
+====================================================================
+Day 1: Short 1, master ke 2 ghante baad.
+Day 2: Short 2 (Moon angle — Artemis audience bhi aayega).
+Day 3: Short 3 (JWST search demand).
+Pinned comment on each: master video link + the episode question
+("10 saal warning mile to kya karte?").
+
+====================================================================
+QC
+====================================================================
+- Vertical 1080x1920, caption lower third, stat card top, progress bar
+  bottom; checked at 6 s and 20 s of each Short.
+- Audio matches the master mix (-16.8 LUFS target), clean tail.
+- No human faces; no episode number in titles.

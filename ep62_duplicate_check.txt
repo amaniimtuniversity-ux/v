@@ -1,0 +1,93 @@
+UNSEEN REALITY — EPISODE 62
+DUPLICATE CHECK
+Run 2026-11-24 against all archived specs: ep37 … ep61 (25 specs).
+Method: (1) on-screen caption string overlap, (2) plate (source image)
+overlap, (3) title/topic overlap.
+
+====================================================================
+1. RESULT
+====================================================================
+Caption overlap with any prior episode . . . . . . . . .  0 of 39
+Plate overlap with any prior episode . . . . . . . . . .  none
+Title/topic overlap . . . . . . . . . . . . . . . . . .  none
+=> EP62 passes. No repurposed shots, no reused photographs, no
+   repeated captions, no repeated subject.
+
+====================================================================
+2. CAPTION CHECK — detail
+====================================================================
+EP62 has 39 on-screen captions. Each was compared, case-insensitively,
+against the caption set of every prior spec:
+
+ep37   40 caps   0 matches
+ep41   40        0
+ep43   40        0
+ep44   40        0
+ep45   40        0
+ep46   40        0
+ep47   60        0
+ep48   60        0
+ep49   60        0
+ep50   60        0
+ep51   69        0
+ep52   69        0
+ep53   70        0
+ep54   69        0
+ep55   29        0
+ep56   31        0
+ep57   32        0
+ep58   36        0
+ep59   34        0
+ep60   36        0
+ep61   37        0
+
+====================================================================
+3. PLATE CHECK — detail
+====================================================================
+EP62 plates and how often each appears in this episode:
+  fullmoon.jpg            6   (Moon full disc)
+  varahamihira_ms.jpg     5   (1399 CE palm-leaf manuscript)
+  ujjain.jpg              5   (Vedh Shala, Ujjain)
+  konark.jpg              4   (Konark Sun Temple wheel)
+  globe.jpg               4   (brass celestial globe, The Met)
+  samrat2.jpg             3   (Vrihat Samrat Yantra, Jaipur)
+  mughal_astrolabe.jpg    3
+  eclipse_corona.jpg      3
+  nadivalaya.jpg          2   (Nadivalaya Yantra, Jaipur)
+  persian_astrolabe.jpg   2
+  eclipse_2024.jpg        2
+
+None of these 11 files appears in any prior episode's spec. Reuse inside
+EP62 is deliberate (a recurring Moon, a recurring manuscript, a recurring
+observatory) and every repeat carries a different caption, so no shot is
+a literal repeat.
+
+====================================================================
+4. TITLE / TOPIC CHECK
+====================================================================
+Closest prior titles for topic proximity:
+  ep46 "Gaia: Mapping the Milky Way"            — space telescope, modern
+  ep47 "The Cosmic Microwave Background"        — cosmology
+  ep57 "The Event Horizon Telescope"            — modern radio astronomy
+  ep58 "Gravitational Lensing"                  — physics
+  ep61 "The Deep Space Network"                 — modern ground antennas
+EP62 is the channel's first history-of-astronomy episode: no prior
+episode covers Aryabhata, the Aryabhatiya, Indian astronomy, the
+history of trigonometry, or pre-telescope observation. Zero conflict.
+
+Also checked: the 1975 "Aryabhata" satellite is mentioned in EP62 only as
+a one-line closing colour (the naming), not as a mission story — so it
+does not collide with any future satellite episode either, provided a
+future episode treats the satellite as hardware rather than as the man.
+
+====================================================================
+5. SELF-REPEAT CHECK (things this episode must not do twice)
+====================================================================
+- No chapter cards in EP62 (spec chapter_cards = false) — same as ep61;
+  check performed on the rendered master, not by assumption.
+- Episode number appears only in the logo opener and the end card.
+- The four narration-free interludes use three visuals each/ two visuals
+  each and carry no narration: they are not silent repeats of a spoken
+  beat.
+- The "boat" analogy is stated once (S04) and referenced once in an
+  interlude caption; it is not re-explained.

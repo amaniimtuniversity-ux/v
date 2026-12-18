@@ -1,0 +1,134 @@
+UNSEEN REALITY — EPISODE 62
+COMPLETION RECORD
+"Aryabhata & the Ancient Indian Star Watchers"
+Closed 2026-11-24.
+
+====================================================================
+1. WHAT WAS DELIVERED
+====================================================================
+MASTER
+  ep62_aryabhata.mp4
+  1920x1080, 30 fps, 626.30 s (10 min 26 s), 115,754,443 B (115.8 MB)
+  H.264 (veryfast, crf 29) + AAC 112 kbps 48 kHz stereo, faststart
+  Integrated loudness  -16.7 LUFS   (target -16)
+  True peak             -1.7 dBFS   (limit -1.5)
+  Encoded once. No re-encode after the master pass; remux only.
+
+SHORTS (1080x1920, 30 fps)
+  ep62_short1.mp4   39.30 s   5.9 MB   <- chapter S00 (the hook)
+  ep62_short2.mp4   45.70 s  15.4 MB   <- chapter S04 (the rotation)
+  ep62_short3.mp4   44.40 s   5.0 MB   <- chapter S06 (the backlash)
+
+THUMBNAIL
+  ep62_thumbnail.jpg   1280x720, 180 KB
+  1399 CE manuscript band (left) | full Moon (right) | text column on scrim
+  Headline: "ARYABHATA SAID THE EARTH TURNS." + 23 h 56 m 4.1 s
+
+TEXT KITS
+  ep62_youtube_upload_kit.txt        title options, description, tags,
+                                     chapters, pinned comment, checklist
+  ep62_shorts_reels_kit.txt          3 titles each, captions, hashtags,
+                                     posting plan, QC notes
+  ep62_fact_check_and_sources.txt    every spoken claim + sources, plus
+                                     the myths deliberately excluded
+  EP62_CREDITS_AND_LICENSES.txt      11 images (author/licence/source),
+                                     2 music tracks, compliance check
+  ep62_duplicate_check.txt           vs ep37..ep61: 0 caption overlap,
+                                     0 plate overlap, 0 topic overlap
+  ep62_production_notes/NARRATION_HINGLISH_voice00.txt
+  UNSEEN_REALITY_STANDING_UPDATES.txt  EP62 block + 10 lessons appended
+
+====================================================================
+2. STRUCTURE (as rendered)
+====================================================================
+14 chapters, 39 shots, 11 plates, no chapter cards.
+  0:00  logo opener, EPISODE 62
+  0:11  499 CE: 121 verses                     (3 shots)
+  0:51  Before him — interlude: the star watchers (3 shots, no narration)
+  1:36  The star watchers                      (3)
+  2:19  The Aryabhatiya                        (3)
+  2:57  Pi, and the word "sine"                (3)
+  3:47  The Earth turns                        (3)
+  4:34  Eclipses are shadows                   (3)
+  5:15  The backlash                           (3)
+  6:01  Interlude: being right                 (2, no narration)
+  6:41  The road to Baghdad                    (3)
+  7:14  What he got wrong                      (3)
+  7:51  Interlude: no telescope                (2, no narration)
+  8:35  Why his name is on the Moon            (3)
+  9:10  Interlude: still turning               (2, no narration)
+  9:50  end card, EPISODE 62 + the closing question
+
+Ends on a question, as the format requires: "What do you believe that
+nobody around you accepts? Tell us below."
+
+====================================================================
+3. RULES CHECK
+====================================================================
+[x] 10+ minutes                      626 s = 10:26
+[x] Hinglish narration               yes (voice-00, 10 spoken beats)
+[x] English on-screen text           yes (39 captions + stat cards)
+[x] Logo opener and end card         yes
+[x] No on-screen credits             yes — credits live in the kit files
+                                         and the description only
+[x] Ends on a question               yes
+[x] Episode number only in opener    verified on frames at 0:04, 0:09,
+    and end card                     0:46, 2:00, 2:45, 3:20, 4:45, 5:00,
+                                     6:20, 7:50, 9:20, 10:00, 10:12, 10:22
+                                     — the number appears at 0:09 and
+                                     10:12/10:22 only
+[x] No chapter cards                 chapter_cards = false, confirmed
+[x] Plates composed 16:9 first       11 plates at 2800x1575 before render
+[x] No faces as subjects             no portraits; only distant, non-
+                                     identifiable visitors in the Jaipur
+                                     frame (Samrat Yantra)
+[x] One re-encode allowed, none used master was a stream copy after the
+                                     segment join
+[x] No episode number in Short titles confirmed
+[x] Never re-encode the master       confirmed
+
+====================================================================
+4. IMAGES AND MUSIC
+====================================================================
+11 images, all Wikimedia Commons: 1 CC0, 2 CC BY 2.0, 5 CC BY-SA 3.0,
+4 CC BY-SA 4.0 (see EP62_CREDITS_AND_LICENSES.txt for the exact split and
+author per plate). Music: "Lightless Dawn" + "Long Road Ahead",
+Kevin MacLeod, CC BY 4.0, A-B-A-B crossfade bed, level lifted in the four
+narration-free interludes, ducked under the voice.
+No public-domain NASA/ESA imagery this episode.
+
+====================================================================
+5. QC PERFORMED
+====================================================================
+- 12-frame contact sheet across the master: opener, title, mid-show
+  plates, interludes, end card — all clean, captions legible, no
+  letterboxing, no episode number outside the two brand frames.
+- 6-frame contact sheet across the three Shorts (6 s and 22 s each):
+  vertical framing correct, captions on the lower third, stat card and
+  kicker chip visible, no cropping of the subject.
+- ebur128 on the full master: -16.7 LUFS, TP -1.7 dBFS.
+- Thumbnail reviewed twice; first version rejected because the Moon was
+  re-squared from a 16:9 crop and read as an ellipse, and the headline
+  collided with it. Rebuilt from the raw square photograph.
+- Segment caches deleted after QC (seg_master, seg_short).
+
+====================================================================
+6. CARRIED FORWARD
+====================================================================
+- Build kit preserved at /home/user/ur_studio/kit_ep62/ (wm.py,
+  mkplates.py, mkspec.py, mkthumb.py, l1.txt, meta.json) because .cache/
+  is not snapshotted.
+- build_ep.py and motion.py now read MASTER_CRF / MOTION_CRF from the
+  environment; defaults unchanged so EP63 can still run without env vars.
+- Workspace housekeeping (same day): EP60's remaining files removed at
+  the user's instruction, EP62's regenerable scratch (.cache/ep62 raw,
+  plates, qc, music, ~146 MB) cleared. Workspace now 168 MB: 135 MB of
+  EP62 media + ~33 MB of archive (627 small files).
+- Open question for the user: say the word when you want the EP62 media
+  deleted, as with EP61 — not before.
+
+====================================================================
+7. STATUS
+====================================================================
+EPISODE 62 — COMPLETE. Ready to upload.
+Next episode slot: EP63 (topic not yet chosen).

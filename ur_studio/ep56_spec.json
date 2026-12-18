@@ -1,0 +1,481 @@
+{
+ "ep": 56,
+ "title": "Venera: Landing on Venus",
+ "tagline": "Ten minutes on the hottest surface in the solar system",
+ "cta": "Venus \u2014 a warning, or the next place we walk? Tell us below.",
+ "outro_sub": "Full credits and sources are in the description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep56",
+ "music": "/home/user/.cache/ep56/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 9.0,
+ "outro": 30.0,
+ "gap": 4.2,
+ "out": "/home/user/ep56_venera.mp4",
+ "short_prefix": "/home/user/ep56_short",
+ "short_chapters": [
+  "S00",
+  "S05",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "audio": "/home/user/.cache/ep56/audio/S00.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep56/img/ven7.jpg",
+     "caption": "15 December 1970. A titanium sphere hits the ground at 60 km/h.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "475 \u00b0C",
+      "90 atmospheres of pressure"
+     ],
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep56/img/ven13_pano.jpg",
+     "caption": "Inside, every minute is borrowed.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      120,
+      0,
+      1700,
+      446
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep56/img/venus_uv.jpg",
+     "caption": "The signal stops on impact. Everyone assumes it is over.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "audio": "/home/user/.cache/ep56/audio/S01.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep56/img/venus_globe.jpg",
+     "caption": "Venus: Earth\u2019s size, Earth\u2019s mass, Earth\u2019s twin.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep56/img/ven1.jpg",
+     "caption": "The first Soviet probes were built for a planet with oceans.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep56/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep56/img/ven9_spacecraft.jpg",
+     "caption": "October 1967. Venera 4 sends the first measurement from another planet.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep56/img/venus_uv.jpg",
+     "caption": "Carbon dioxide: 95 per cent. Oxygen: almost none.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      300,
+      200,
+      1758,
+      1900
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/home/user/.cache/ep56/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep56/img/ven9_lander.jpg",
+     "caption": "Lead melts at 327 \u00b0C. The surface is 464 \u00b0C.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "464 \u00b0C",
+      "hot enough to melt lead"
+     ],
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep56/img/ven7.jpg",
+     "caption": "So the lander is built like a pressure cooker.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      300,
+      300,
+      1620,
+      2260
+     ]
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "audio": "/home/user/.cache/ep56/audio/X1.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep56/img/ven9_pano.jpg",
+     "caption": "It was never a race to arrive. It was a race to stay.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep56/img/ven14_pano.jpg",
+     "caption": "Minutes, not years.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      150,
+      0,
+      2050,
+      465
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep56/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep56/img/ven7.jpg",
+     "caption": "17 August 1970. Four months to Venus, then thirty-five minutes down.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      200,
+      200,
+      1720,
+      2360
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep56/img/venus_globe.jpg",
+     "caption": "The parachute fails. The probe falls at 17 metres per second.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      200,
+      300,
+      2400,
+      2300
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep56/img/ven9_lander.jpg",
+     "caption": "It lands on its side. The antenna turns away from Earth.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      0,
+      300,
+      2600,
+      1950
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/home/user/.cache/ep56/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep56/img/ven9_pano.jpg",
+     "caption": "22 October 1975. The first photograph from another planet.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "1975",
+      "first image from another world"
+     ],
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep56/img/ven9_lander.jpg",
+     "caption": "Venera 9 and 10 land three days apart.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep56/img/ven14_pano.jpg",
+     "caption": "The dark ripples at the bottom are the lander\u2019s own ring.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      0,
+      0,
+      2200,
+      465
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep56/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep56/img/ven13_pano.jpg",
+     "caption": "1 March 1982. The first colour images from the surface.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep56/img/ven14_pano.jpg",
+     "caption": "Venera 13 survives 127 minutes. Nothing has beaten it since.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "127 min",
+      "the surface record, still"
+     ],
+     "dim": 0.95,
+     "crop": [
+      300,
+      0,
+      1900,
+      465
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep56/img/ven13_pano.jpg",
+     "caption": "5 March. Venera 14 lands. A lens cap falls in front of its soil instrument.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      700,
+      0,
+      2200,
+      446
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "audio": "/home/user/.cache/ep56/audio/S07.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep56/img/vega_balloon.jpg",
+     "caption": "1978. The cameras fail again. Both lens caps.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep56/img/vega_app.jpg",
+     "caption": "1985. Vega drops two balloons into the clouds.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep56/img/maxwell.jpg",
+     "caption": "Venera 15 and 16 map the north from orbit. No camera could do it.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      200,
+      200,
+      2400,
+      1900
+     ]
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "audio": "/home/user/.cache/ep56/audio/X2.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep56/img/maxwell.jpg",
+     "caption": "Forty-six hours in the clouds. Two days.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep56/img/venus_uv.jpg",
+     "caption": "Then the country that built all of this stopped existing.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/home/user/.cache/ep56/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep56/img/venus_globe.jpg",
+     "caption": "Mars landers last for years. On Venus the record is 127 minutes.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep56/img/ven9_spacecraft.jpg",
+     "caption": "Sixteen Veneras. Two Vegas. One impossible planet.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      200,
+      200,
+      2000,
+      2400
+     ]
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "audio": "/home/user/.cache/ep56/audio/X3.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep56/img/ven9_pano.jpg",
+     "caption": "The deuterium says it: Venus once had oceans.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      300,
+      0,
+      2000,
+      460
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep56/img/ven13_pano.jpg",
+     "caption": "Runaway greenhouse. It happened here.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "audio": "/home/user/.cache/ep56/audio/S09.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep56/img/venus_real.jpg",
+     "caption": "2032. DAVINCI drops a probe into that sky \u2014 the first descent since 1982.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2032",
+      "the next descent"
+     ],
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep56/img/venus_globe.jpg",
+     "caption": "Ninety atmospheres. 464 \u00b0C. Would a human ever stand there?",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      200,
+      600,
+      2400,
+      2600
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,299 @@
+{
+ "ep": 44,
+ "title": [
+  "CHINA'S TIANGONG",
+  "THE STATION THAT IGNORED THE WORLD"
+ ],
+ "tagline": "Status snapshot: 24 November 2026 \u2014 three modules, and a first foreign visitor due",
+ "cta": "Next topic? Tell us in the comments.",
+ "outro_sub": "Sources, image credits and music attribution are in the description.",
+ "music": ".cache/ep44_build/raw/music.mp3",
+ "workdir": "/home/user/.cache/ep44_build",
+ "out": "ep44_tiangong.mp4",
+ "short_prefix": "ep44_short",
+ "short_chapters": [
+  "S00",
+  "S04",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "num": "01",
+   "title": "The Station That Wasn't Invited",
+   "sub": "Excluded from the ISS by US law in 2011 \u2014 so China built its own",
+   "shots": [
+    {
+     "img": ".cache/ep44_build/raw/rear_view_of_tiangong_space_station.jpg",
+     "caption": "Tiangong's three-module cluster seen against space",
+     "credit": "China Manned Space Engineering Office, CC BY 4.0"
+    },
+    {
+     "img": ".cache/ep44_build/raw/launch_of_tianhe_core_module.jpg",
+     "caption": "Long March 5B carrying the Tianhe core module, 29 April 2021",
+     "credit": "China News Service, CC BY 4.0"
+    },
+    {
+     "img": ".cache/ep44_build/raw/tiangong_space_station_as_seen_from_m_b_.jpg",
+     "caption": "The completed station crossing the sky, imaged from Argentina",
+     "credit": "BugWarp, CC BY 4.0"
+    },
+    {
+     "img": ".cache/ep44_build/raw/the_chinese_tiangong_space_station_passe.jpg",
+     "caption": "Tiangong tracked through the constellation Cygnus from Earth",
+     "credit": "Giuseppe Donatiello, CC0"
+    },
+    {
+     "img": ".cache/ep44_build/raw/shenzhou_19_crew_at_the_launch_tower_01.jpg",
+     "caption": "Shenzhou-19 crew walking out to their rocket, 2024",
+     "credit": "China News Service, CC BY 4.0"
+    }
+   ],
+   "audio": ".cache/ep44_build/audio/S00.wav"
+  },
+  {
+   "id": "S01",
+   "num": "02",
+   "title": "Learning The Hard Way",
+   "sub": "Shenzhou-5, Tiangong-1 and Tiangong-2 were the rehearsal",
+   "shots": [
+    {
+     "img": ".cache/ep44_build/raw/shenzhou_5_walkout_yang_liwei.jpg",
+     "caption": "Yang Liwei before boarding Shenzhou-5, October 2003",
+     "credit": "China News Service, CC BY 3.0"
+    },
+    {
+     "img": ".cache/ep44_build/raw/shenzhou_5_view_from_orbit.jpg",
+     "caption": "Earth through Shenzhou-5's window, October 2003",
+     "credit": "China News Service, CC BY 3.0"
+    },
+    {
+     "img": ".cache/ep44_build/raw/shenzhou_9_crew.jpg",
+     "caption": "Shenzhou-9 crew, with China's first woman in space, 2012",
+     "credit": "Johnson Lau, Tksteven, CC BY-SA 3.0"
+    },
+    {
+     "img": ".cache/ep44_build/raw/interior_of_wentian.jpg",
+     "caption": "Crew at work inside a station laboratory module",
+     "credit": "China Manned Space Engineering Office, CC BY 4.0"
+    },
+    {
+     "img": ".cache/ep44_build/raw/shenzhou_11_landing_01.jpg",
+     "caption": "Recovery crews around a Shenzhou capsule after landing, 2016",
+     "credit": "China News Service, CC BY 3.0"
+    }
+   ],
+   "audio": ".cache/ep44_build/audio/S01.wav"
+  },
+  {
+   "id": "S02",
+   "num": "03",
+   "title": "Building The Palace",
+   "sub": "Tianhe in 2021, Wentian and Mengtian in 2022 \u2014 the T-shape closes",
+   "shots": [
+    {
+     "img": ".cache/ep44_build/raw/tianhe_before_launch_03.jpg",
+     "caption": "Tianhe core module in ground testing before launch",
+     "credit": "China News Service, CC BY 3.0",
+     "note": "Ground test / mockup \u2014 not in orbit."
+    },
+    {
+     "img": ".cache/ep44_build/raw/launch_of_tianhe_core_module.jpg",
+     "caption": "Tianhe leaves Wenchang on a Long March 5B, April 2021",
+     "credit": "China News Service, CC BY 4.0"
+    },
+    {
+     "img": ".cache/ep44_build/raw/tianhe_solar_array.jpg",
+     "caption": "Solar array deployment test for the core module",
+     "credit": "China Manned Space Engineering Office, CC BY 4.0",
+     "note": "Ground test / mockup \u2014 not in orbit."
+    },
+    {
+     "img": ".cache/ep44_build/raw/mengtian_launch.jpg",
+     "caption": "Long March 5B carrying the Mengtian module, 31 October 2022",
+     "credit": "Gmandian, CC0"
+    },
+    {
+     "img": ".cache/ep44_build/raw/rear_view_of_tiangong_space_station.jpg",
+     "caption": "The assembly closed: three modules in a T-shape",
+     "credit": "China Manned Space Engineering Office, CC BY 4.0"
+    }
+   ],
+   "audio": ".cache/ep44_build/audio/S02.wav"
+  },
+  {
+   "id": "S03",
+   "num": "04",
+   "title": "Three Modules, One Crew",
+   "sub": "Sixteen sunrises a day, recycled air, and 267 experiments",
+   "shots": [
+    {
+     "img": ".cache/ep44_build/raw/interior_of_wentian.jpg",
+     "caption": "Exercise is daily routine in microgravity",
+     "credit": "China Manned Space Engineering Office, CC BY 4.0"
+    },
+    {
+     "img": ".cache/ep44_build/raw/wentian_module_airlock_01.jpg",
+     "caption": "Inside the Wentian module airlock used for spacewalks",
+     "credit": "China News Service, CC BY 3.0"
+    },
+    {
+     "img": ".cache/ep44_build/raw/shenzhou_21_crew_2026_new_year_wishes_ab.jpg",
+     "caption": "The Shenzhou-21 crew aboard the station, January 2026",
+     "credit": "China News Service, CC BY 4.0"
+    },
+    {
+     "img": ".cache/ep44_build/raw/shenzhou_15_crew_portrait.jpg",
+     "caption": "Shenzhou-15 crew portrait, 2022",
+     "credit": "China News Service, CC BY 4.0"
+    },
+    {
+     "img": ".cache/ep44_build/raw/tianhe_core_module_interior_at_nmc_01.jpg",
+     "caption": "Core module control console, seen in a ground mockup",
+     "credit": "Shujianyang, CC0",
+     "note": "Ground test / mockup \u2014 not in orbit."
+    }
+   ],
+   "audio": ".cache/ep44_build/audio/S03.wav"
+  },
+  {
+   "id": "S04",
+   "num": "05",
+   "title": "The Cracked Window",
+   "sub": "November 2025: a debris strike, and a lifeboat launched in 20 days",
+   "shots": [
+    {
+     "img": ".cache/ep44_build/raw/shenzhou_21_crew_2026_new_year_wishes_ab.jpg",
+     "caption": "The Shenzhou-21 crew aboard, January 2026 \u2014 the crew left without a lifeboat",
+     "credit": "China News Service, CC BY 4.0"
+    },
+    {
+     "img": ".cache/ep44_build/raw/shenzhou_20_crew_landing_01.jpg",
+     "caption": "Shenzhou-20 crew after landing in Shenzhou-21, November 2025",
+     "credit": "China News Service, CC BY 3.0"
+    },
+    {
+     "img": ".cache/ep44_build/raw/shenzhou_5_view_from_orbit.jpg",
+     "caption": "The view that matters most: Earth from a docked capsule",
+     "credit": "China News Service, CC BY 3.0"
+    },
+    {
+     "img": ".cache/ep44_build/raw/shenzhou_13_spacewalk.jpg",
+     "caption": "Spacewalk outside Tiangong, 2021",
+     "credit": "China Manned Space Engineering Office, CC BY 4.0"
+    },
+    {
+     "img": ".cache/ep44_build/raw/shenzhou_15_spacewalk.jpg",
+     "caption": "Spacewalk with the station's robotic arm, 2023",
+     "credit": "China Manned Space Engineering Office, CC BY 4.0"
+    }
+   ],
+   "audio": ".cache/ep44_build/audio/S04.wav"
+  },
+  {
+   "id": "S05",
+   "num": "06",
+   "title": "Opening The Door",
+   "sub": "UN experiments in 2019 \u2014 and the first foreign astronaut in 2026",
+   "shots": [
+    {
+     "img": ".cache/ep44_build/raw/shenzhou_15_crew_portrait.jpg",
+     "caption": "Shenzhou-15 crew, 2022 \u2014 every crew so far has been Chinese",
+     "credit": "China News Service, CC BY 4.0"
+    },
+    {
+     "img": ".cache/ep44_build/raw/shenzhou_9_crew.jpg",
+     "caption": "Shenzhou-9 crew: international interest came later than crews",
+     "credit": "Johnson Lau, Tksteven, CC BY-SA 3.0"
+    },
+    {
+     "img": ".cache/ep44_build/raw/shenzhou_13_crew.jpg",
+     "caption": "Shenzhou-13 crew at a pre-flight press conference, 2021",
+     "credit": "China News Service, CC BY 4.0"
+    },
+    {
+     "img": ".cache/ep44_build/raw/the_chinese_tiangong_space_station_passe.jpg",
+     "caption": "Tiangong seen from the ground, waiting for visitors",
+     "credit": "Giuseppe Donatiello, CC0"
+    },
+    {
+     "img": ".cache/ep44_build/raw/tiangong_mockup_at_zhal_01.jpg",
+     "caption": "Full-size station mockup in a ground test hall",
+     "credit": "Shujianyang, CC0",
+     "note": "Ground test / mockup \u2014 not in orbit."
+    }
+   ],
+   "audio": ".cache/ep44_build/audio/S05.wav"
+  },
+  {
+   "id": "S06",
+   "num": "07",
+   "title": "Bigger, Longer, Further",
+   "sub": "A cross-shaped expansion, the Xuntian telescope, and Mengzhou",
+   "shots": [
+    {
+     "img": ".cache/ep44_build/raw/mengtian_launch.jpg",
+     "caption": "A second laboratory module heads for orbit, 2022",
+     "credit": "Gmandian, CC0"
+    },
+    {
+     "img": ".cache/ep44_build/raw/rear_view_of_tiangong_space_station.jpg",
+     "caption": "Where the expansion module will attach: the forward port",
+     "credit": "China Manned Space Engineering Office, CC BY 4.0"
+    },
+    {
+     "img": ".cache/ep44_build/raw/tianhe_core_module_mockup_at_cstm_01.jpg",
+     "caption": "Core module mockup on display in a science museum",
+     "credit": "Shujianyang, CC BY-SA 4.0",
+     "note": "Ground test / mockup \u2014 not in orbit."
+    },
+    {
+     "img": ".cache/ep44_build/raw/tiangong_mockup_at_zhal_01.jpg",
+     "caption": "Station layout mockup used for ground testing",
+     "credit": "Shujianyang, CC0",
+     "note": "Ground test / mockup \u2014 not in orbit."
+    },
+    {
+     "img": ".cache/ep44_build/raw/shenzhou_15_spacewalk.jpg",
+     "caption": "Maintenance outside the station \u2014 work a telescope cannot do alone",
+     "credit": "China Manned Space Engineering Office, CC BY 4.0"
+    }
+   ],
+   "audio": ".cache/ep44_build/audio/S06.wav"
+  },
+  {
+   "id": "S07",
+   "num": "08",
+   "title": "Two Stations, One Sky",
+   "sub": "The ISS retires around 2030 \u2014 Tiangong keeps flying",
+   "shots": [
+    {
+     "img": ".cache/ep44_build/raw/tiangong_space_station_as_seen_from_m_b_.jpg",
+     "caption": "The station crossing a night sky, November 2024",
+     "credit": "BugWarp, CC BY 4.0"
+    },
+    {
+     "img": ".cache/ep44_build/raw/the_chinese_tiangong_space_station_passe.jpg",
+     "caption": "A streak of light, and a station at the end of it",
+     "credit": "Giuseppe Donatiello, CC0"
+    },
+    {
+     "img": ".cache/ep44_build/raw/shenzhou_21_crew_2026_new_year_wishes_ab.jpg",
+     "caption": "The crew aboard as another year turns, January 2026",
+     "credit": "China News Service, CC BY 4.0"
+    },
+    {
+     "img": ".cache/ep44_build/raw/shenzhou_11_landing_01.jpg",
+     "caption": "Every crew comes down somewhere in the steppe",
+     "credit": "China News Service, CC BY 3.0"
+    },
+    {
+     "img": ".cache/ep44_build/raw/rear_view_of_tiangong_space_station.jpg",
+     "caption": "Tiangong, built without the ISS and flying without it",
+     "credit": "China Manned Space Engineering Office, CC BY 4.0"
+    }
+   ],
+   "audio": ".cache/ep44_build/audio/S07.wav"
+  }
+ ]
+}

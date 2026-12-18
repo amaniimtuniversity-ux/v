@@ -1,0 +1,741 @@
+{
+ "ep": 51,
+ "title": "ʻOumuamua: The First Interstellar Visitor",
+ "tagline": "A rock from another star — and nine years of argument",
+ "cta": "Which interstellar visitor should we chase next? Tell us in the comments.",
+ "outro_sub": "Image credits, sources and music attribution are in the description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep51",
+ "music": "/home/user/.cache/ep51/music/m.mp3",
+ "music_vol": 0.2,
+ "lead": 7.0,
+ "outro": 20.0,
+ "gap": 3.5,
+ "out": "/home/user/.cache/ep51_src.mp4",
+ "short_prefix": "/home/user/.cache/ep51_short",
+ "short_chapters": [
+  "S00",
+  "S03",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "audio": "/home/user/.cache/ep51/audio/S00.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/panstarrs.jpg",
+     "caption": "19 October 2017. A survey telescope in Hawaii found a moving speck.",
+     "credit": "Pan-STARRS, Haleakalā — photo Ekrem Canli (CC BY-SA 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "1I",
+      "the first known interstellar object"
+     ],
+     "dim": 0.8
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/oumu_wht.jpg",
+     "caption": "This is everything we ever saw of it: a point of light.",
+     "credit": "ʻOumuamua — A. Fitzsimmons et al. / William Herschel Telescope",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/oumu_hst.jpg",
+     "caption": "Hubble tracked it against the stars as it left.",
+     "credit": "ʻOumuamua — NASA / ESA / Hubble (composite, CC BY 2.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.96
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/gemini.jpg",
+     "caption": "Gemini North measured a path that did not close.",
+     "credit": "Gemini North, Mauna Kea — NOIRLab / NSF / AURA (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.82
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/vlt.jpg",
+     "caption": "Every large telescope on Earth turned toward it.",
+     "credit": "VLT platform at night — ESO (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/hubble.jpg",
+     "caption": "And then it was gone. We had weeks, not years.",
+     "credit": "Hubble over Earth — NASA",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.86
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "audio": "/home/user/.cache/ep51/audio/S01.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/oumu_hst.jpg",
+     "caption": "Its brightness rose and fell tenfold every 7.3 hours.",
+     "credit": "ʻOumuamua — NASA / ESA / Hubble (composite, CC BY 2.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.96
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/oumu_wht.jpg",
+     "caption": "So it was long and narrow — and tumbling.",
+     "credit": "ʻOumuamua — A. Fitzsimmons et al. / William Herschel Telescope",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/oumu_hst.jpg",
+     "caption": "The most elongated object ever observed: up to 400 m long, ten times longer than wide.",
+     "credit": "ʻOumuamua — NASA / ESA / Hubble (composite, CC BY 2.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.96
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/oumu_hst.jpg",
+     "caption": "Reddish surface, baked by cosmic radiation.",
+     "credit": "ʻOumuamua — NASA / ESA / Hubble (composite, CC BY 2.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.96
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/spitzer.jpg",
+     "caption": "Spitzer stared at it for thirty hours and found no heat from gas.",
+     "credit": "Spitzer Space Telescope — NASA / JPL-Caltech",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.8
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/oumu_wht.jpg",
+     "caption": "No coma. No tail. Nothing around it at all.",
+     "credit": "ʻOumuamua — A. Fitzsimmons et al. / William Herschel Telescope",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep51/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/gemini.jpg",
+     "caption": "How do we know it came from another star? From its orbit.",
+     "credit": "Gemini North, Mauna Kea — NOIRLab / NSF / AURA (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.82
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/oumu_hst.jpg",
+     "caption": "Every solar system body is bound to the Sun.",
+     "credit": "ʻOumuamua — NASA / ESA / Hubble (composite, CC BY 2.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.96
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/oumu_wht.jpg",
+     "caption": "Its path was not closed — a hyperbola, not a loop.",
+     "credit": "ʻOumuamua — A. Fitzsimmons et al. / William Herschel Telescope",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "e = 1.2",
+      "more than an open orbit needs"
+     ],
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/vlt.jpg",
+     "caption": "It arrived with 26 km/s to spare.",
+     "credit": "VLT platform at night — ESO (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/hubble.jpg",
+     "caption": "The Sun bent its path, but could not hold it.",
+     "credit": "Hubble over Earth — NASA",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.86
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/panstarrs.jpg",
+     "caption": "It was never coming back.",
+     "credit": "Pan-STARRS, Haleakalā — photo Ekrem Canli (CC BY-SA 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.8
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "audio": "/home/user/.cache/ep51/audio/X1.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/rubin_night.jpg",
+     "caption": "The night sky looks empty. It is not.",
+     "credit": "Vera C. Rubin Observatory — NOIRLab / NSF / AURA (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.88
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/hubble.jpg",
+     "caption": "Every point of light is a place.",
+     "credit": "Hubble over Earth — NASA",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.86
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/vlt.jpg",
+     "caption": "And sometimes, one of them is moving.",
+     "credit": "VLT platform at night — ESO (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/home/user/.cache/ep51/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/oumu_hst.jpg",
+     "caption": "Then came the measurement that changed everything.",
+     "credit": "ʻOumuamua — NASA / ESA / Hubble (composite, CC BY 2.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.96
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/gemini.jpg",
+     "caption": "Its position was slightly off the predicted path.",
+     "credit": "Gemini North, Mauna Kea — NOIRLab / NSF / AURA (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "4.9 µm/s²",
+      "the unexplained push"
+     ],
+     "dim": 0.82
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/spitzer.jpg",
+     "caption": "Exactly the drift a comet gets when gas leaves it — in the wrong direction for us.",
+     "credit": "Spitzer Space Telescope — NASA / JPL-Caltech",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.8
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/oumu_wht.jpg",
+     "caption": "But there was no gas. Spitzer put hard limits on CO and CO₂.",
+     "credit": "ʻOumuamua — A. Fitzsimmons et al. / William Herschel Telescope",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/hubble.jpg",
+     "caption": "It was pushed like a comet and silent like a rock.",
+     "credit": "Hubble over Earth — NASA",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.86
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/vlt.jpg",
+     "caption": "One tiny shove turned a 100-metre object into the biggest argument in astronomy.",
+     "credit": "VLT platform at night — ESO (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep51/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/oumu_wht.jpg",
+     "caption": "So what did the pushing?",
+     "credit": "ʻOumuamua — A. Fitzsimmons et al. / William Herschel Telescope",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/spitzer.jpg",
+     "caption": "Gas we could not see, in very small amounts?",
+     "credit": "Spitzer Space Telescope — NASA / JPL-Caltech",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.8
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/ir_fleet.jpg",
+     "caption": "A hydrogen iceberg — light enough for sunlight alone to move it?",
+     "credit": "NASA's infrared observatories — NASA / JPL-Caltech",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.86
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/oumu_hst.jpg",
+     "caption": "A nitrogen iceberg? A thin, fragile sheet?",
+     "credit": "ʻOumuamua — NASA / ESA / Hubble (composite, CC BY 2.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.96
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/hubble.jpg",
+     "caption": "Or a lightsail — the idea that made headlines in 2018.",
+     "credit": "Hubble over Earth — NASA",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.86
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/vlt.jpg",
+     "caption": "No radio signal. No artificial signature. And natural answers that work.",
+     "credit": "VLT platform at night — ESO (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/home/user/.cache/ep51/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/borisov_gal.jpg",
+     "caption": "Two years later: 2I/Borisov, found by an amateur astronomer.",
+     "credit": "2I/Borisov and a distant galaxy — NASA / ESA / D. Jewitt (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/borisov.jpg",
+     "caption": "It looked like a comet, because it was one.",
+     "credit": "2I/Borisov — NASA / ESA / D. Jewitt (UCLA)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/borisov_gal.jpg",
+     "caption": "Hubble found carbon monoxide — material from a very cold place.",
+     "credit": "2I/Borisov and a distant galaxy — NASA / ESA / D. Jewitt (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/gemini.jpg",
+     "caption": "Oumuamua was not the rule. It was the exception.",
+     "credit": "Gemini North, Mauna Kea — NOIRLab / NSF / AURA (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.82
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/rubin_night.jpg",
+     "caption": "So why had we never seen one before?",
+     "credit": "Vera C. Rubin Observatory — NOIRLab / NSF / AURA (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.88
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/panstarrs.jpg",
+     "caption": "Because until 2017, nobody was looking for them.",
+     "credit": "Pan-STARRS, Haleakalā — photo Ekrem Canli (CC BY-SA 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.8
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "audio": "/home/user/.cache/ep51/audio/X2.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/vlt.jpg",
+     "caption": "Between the stars, there is debris.",
+     "credit": "VLT platform at night — ESO (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/rubin_snow.jpg",
+     "caption": "Rock, ice and dust, thrown out of systems we will never see.",
+     "credit": "Rubin Observatory — NOIRLab / NSF / AURA / C. Corco (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.84
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/oumu_hst.jpg",
+     "caption": "In 2017, one piece of it came close enough to notice.",
+     "credit": "ʻOumuamua — NASA / ESA / Hubble (composite, CC BY 2.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.96
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep51/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/atlas_hst.jpg",
+     "caption": "1 July 2025: the third visitor, 3I/ATLAS.",
+     "credit": "3I/ATLAS — NASA / ESA / STScI / D. Jewitt (UCLA)",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "e = 6.14",
+      "the most hyperbolic orbit yet"
+     ],
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/atlas_heic.jpg",
+     "caption": "It arrived at 58 km/s, retrograde, almost in the plane of the planets.",
+     "credit": "3I/ATLAS — NASA / ESA / D. Jewitt (UCLA) (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/atlas_hst.jpg",
+     "caption": "Closest to the Sun on 29 October 2025, inside the orbit of Mars.",
+     "credit": "3I/ATLAS — NASA / ESA / STScI / D. Jewitt (UCLA)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/spitzer.jpg",
+     "caption": "JWST found a coma rich in carbon dioxide — seven times more than water.",
+     "credit": "Spitzer Space Telescope — NASA / JPL-Caltech",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.8
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/atlas_heic.jpg",
+     "caption": "Methane, water ice, iron, nickel, cyanide: every telescope, one object.",
+     "credit": "3I/ATLAS — NASA / ESA / D. Jewitt (UCLA) (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/vlt.jpg",
+     "caption": "This time we did not miss anything.",
+     "credit": "VLT platform at night — ESO (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "audio": "/home/user/.cache/ep51/audio/S07.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/atlas_heic.jpg",
+     "caption": "And in 2026 the data gave an answer nobody expected.",
+     "credit": "3I/ATLAS — NASA / ESA / D. Jewitt (UCLA) (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/atlas_hst.jpg",
+     "caption": "Its water carries 30 times more deuterium than any solar system comet.",
+     "credit": "3I/ATLAS — NASA / ESA / STScI / D. Jewitt (UCLA)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/atlas_hst.jpg",
+     "caption": "Its carbon is unusually poor in carbon-13.",
+     "credit": "3I/ATLAS — NASA / ESA / STScI / D. Jewitt (UCLA)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/ir_fleet.jpg",
+     "caption": "Both point to one thing: it formed cold, and it formed early.",
+     "credit": "NASA's infrared observatories — NASA / JPL-Caltech",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "10-12 Gyr",
+      "its likely age"
+     ],
+     "dim": 0.86
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/atlas_heic.jpg",
+     "caption": "Older than the Sun — from the galaxy’s first era of star formation.",
+     "credit": "3I/ATLAS — NASA / ESA / D. Jewitt (UCLA) (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/spitzer.jpg",
+     "caption": "A nucleus 2.2 km across, darker than charcoal.",
+     "credit": "Spitzer Space Telescope — NASA / JPL-Caltech",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.8
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "audio": "/home/user/.cache/ep51/audio/X3.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/rubin_snow.jpg",
+     "caption": "Three visitors in eight years.",
+     "credit": "Rubin Observatory — NOIRLab / NSF / AURA / C. Corco (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.84
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/hubble.jpg",
+     "caption": "A sample, not an accident.",
+     "credit": "Hubble over Earth — NASA",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.86
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/vlt.jpg",
+     "caption": "And the next one is already on its way.",
+     "credit": "VLT platform at night — ESO (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/home/user/.cache/ep51/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/rubin_night.jpg",
+     "caption": "So what comes next?",
+     "credit": "Vera C. Rubin Observatory — NOIRLab / NSF / AURA (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "~15",
+      "interstellar objects Rubin should find in a decade"
+     ],
+     "dim": 0.88
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/rubin_snow.jpg",
+     "caption": "Rubin Observatory began its ten-year survey in 2026.",
+     "credit": "Rubin Observatory — NOIRLab / NSF / AURA / C. Corco (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.84
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/hubble.jpg",
+     "caption": "Europe’s Comet Interceptor launches in 2029 — to fly past a target found only weeks before.",
+     "credit": "Hubble over Earth — NASA",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.86
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/vlt.jpg",
+     "caption": "The ELT will read the chemistry of objects far fainter than 3I/ATLAS.",
+     "credit": "VLT platform at night — ESO (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/gemini.jpg",
+     "caption": "Everything we know about Oumuamua came from a distance.",
+     "credit": "Gemini North, Mauna Kea — NOIRLab / NSF / AURA (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.82
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/atlas_hst.jpg",
+     "caption": "Next time, we will be standing next to one.",
+     "credit": "3I/ATLAS — NASA / ESA / STScI / D. Jewitt (UCLA)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "audio": "/home/user/.cache/ep51/audio/S09.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/oumu_wht.jpg",
+     "caption": "So what did Oumuamua leave us?",
+     "credit": "ʻOumuamua — A. Fitzsimmons et al. / William Herschel Telescope",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/rubin_night.jpg",
+     "caption": "A door. Planets form, break up, and their debris drifts between the stars.",
+     "credit": "Vera C. Rubin Observatory — NOIRLab / NSF / AURA (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.88
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/vlt.jpg",
+     "caption": "Oumuamua was the first piece of that debris we caught.",
+     "credit": "VLT platform at night — ESO (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/hubble.jpg",
+     "caption": "It showed us how small our window really is.",
+     "credit": "Hubble over Earth — NASA",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.86
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/oumu_hst.jpg",
+     "caption": "And it asked a question that is still open: what pushed it?",
+     "credit": "ʻOumuamua — NASA / ESA / Hubble (composite, CC BY 2.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.96
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep51/img/gemini.jpg",
+     "caption": "Which interstellar visitor should we chase next? Tell us below.",
+     "credit": "Gemini North, Mauna Kea — NOIRLab / NSF / AURA (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.82
+    }
+   ]
+  }
+ ]
+}

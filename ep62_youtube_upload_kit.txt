@@ -1,0 +1,166 @@
+UNSEEN REALITY — EPISODE 62
+YOUTUBE UPLOAD KIT
+"Aryabhata & the Ancient Indian Star Watchers"
+Master file: ep62_aryabhata.mp4 — 1920x1080, 30 fps, 10 min 26 s, H.264/AAC
+Thumbnail:  ep62_thumbnail.jpg — 1280x720
+
+====================================================================
+1. TITLE (choose one — all under 70 characters)
+====================================================================
+A.  Aryabhata Said the Earth Turns. India Said No for 900 Years.
+B.  He Was Right in 499 CE. Nobody Believed Him.
+C.  Aryabhata & the Ancient Indian Star Watchers | Unseen Reality
+D.  The 1,500-Year-Old Sentence That Cost India a Millennium
+
+Recommended: A. It is a claim, it is true, and the "900 years" figure
+points at Brahmagupta (628 CE) and the later commentaries without
+overstating.
+
+====================================================================
+2. DESCRIPTION (paste as-is)
+====================================================================
+In 499 CE, in Kusumapura, a twenty-three-year-old named Aryabhata wrote
+121 verses. No telescope. No mechanical clock. Just observation,
+arithmetic, and the shadow of a stick.
+
+In verse 121 of that book — the Aryabhatiya — he says something that his
+own tradition would spend the next thousand years refusing: the Earth
+turns on its own axis. He does not just assert it. He computes the
+sidereal day as 23 hours, 56 minutes, 4.1 seconds. The modern value is
+23:56:4.09.
+
+This is the story of what he inherited (the Vedanga Jyotisha and its 27
+nakshatras), what he built (a 24-value sine table, and pi as 62,832 over
+20,000 — 3.1416), what he explained (eclipses as shadows, not demons),
+and what happened to him next: Brahmagupta named him about sixty times in
+a chapter of refutations, an argument about objects flying off a spinning
+Earth won the day, a commentator changed one word to make the heresy
+disappear, and the Arabic world read him a century before his own country
+did again.
+
+And one honest section about everything he got wrong.
+
+Then the question, which is for you: what do you believe that nobody
+around you believes?
+
+—
+CHAPTERS
+0:00 Opening
+0:11 499 CE: 121 verses
+0:51 Before him: the star watchers
+1:36 The star watchers
+2:19 The Aryabhatiya
+2:57 Pi, and the word "sine"
+3:47 The Earth turns
+4:34 Eclipses are shadows
+5:15 The backlash
+6:01 Interlude: being right
+6:41 The road to Baghdad
+7:14 What he got wrong
+7:51 Interlude: no telescope
+8:35 Why his name is on the Moon
+9:10 Interlude: still turning
+
+—
+SOURCES
+Aryabhatiya, English translation by Walter Eugene Clark (1930, public
+domain): https://archive.org/details/thearyabhatiya00aryauoft
+Britannica, Aryabhata: https://www.britannica.com/biography/Aryabhata
+Kim Plofker, Mathematics in India (Princeton UP, 2009)
+Glen Van Brummelen, The Mathematics of the Heavens and the Earth
+(Princeton UP, 2009)
+
+IMAGE CREDITS
+Mughal-period astrolabe — Rohini, CC BY-SA 3.0
+Persian astrolabe — Jacopo188, CC BY-SA 3.0
+Full Moon — Gregory H. Revera, CC BY-SA 3.0
+Total solar eclipse 2017 — Bernd Thaller, CC BY 2.0
+Solar eclipse 2024 — Jim Vajda, CC BY 2.0
+Konark Sun Temple wheel — Joydeep, CC BY-SA 4.0
+Nadivalaya Yantra, Jaipur — Jakub Hałun, CC BY-SA 4.0
+Vrihat Samrat Yantra, Jaipur — Sujay25, CC BY-SA 3.0
+Vedh Shala, Ujjain — Bernard Gagnon, CC BY-SA 3.0
+1399 CE Sanskrit manuscript — Ms Sarah Welch, CC BY-SA 4.0
+Brass celestial globe, The Met — James Wilson, CC0
+All images cropped and adapted for this video; each remains under the
+licence shown. Full links are in the pinned comment.
+
+MUSIC
+"Lightless Dawn" and "Long Road Ahead" — Kevin MacLeod (incompetech.com),
+licensed CC BY 4.0.
+
+—
+UNSEEN REALITY. One sky, told properly, in Hinglish.
+New episode every week.
+
+====================================================================
+3. TAGS (comma-separated, copy all)
+====================================================================
+aryabhata, aryabhatiya, ancient indian astronomy, history of science,
+indian mathematics, sine table, pi 3.1416, earth rotation, sidereal day,
+brahmagupta, vedanga jyotisha, nakshatra, jantar mantar, konark sun
+temple, zero and pi, history of trigonometry, hindustan, hinglish
+documentary, unseen reality, science history india, 499 ce, eclipse
+explained, rahu ketu eclipse, arabic astronomy translation, al biruni,
+jya sinus etymology
+
+====================================================================
+4. THUMBNAIL
+====================================================================
+File: ep62_thumbnail.jpg (1280x720)
+Text: ARYABHATA   /   499 CE   /   "THE EARTH TURNS"
+Visual: the 1399 CE palm-leaf manuscript strip on the left, the full Moon
+on the right, cyan rule across the middle, channel mark bottom-right.
+A/B note: if this thumbnail underperforms, swap the Moon for the brass
+celestial globe and keep the text identical — one variable at a time.
+
+====================================================================
+5. PINNED COMMENT
+====================================================================
+Sources and credits, since we never put them on screen:
+
+The Aryabhatiya in English (Walter Eugene Clark, 1930 — free):
+https://archive.org/details/thearyabhatiya00aryauoft
+
+The two numbers worth checking yourself:
+• Sidereal day from Aryabhata's own rotation count: 1,582,237,500 turns
+  per yuga over 1,577,917,500 days = 86,164.1 s = 23:56:4.1. Modern:
+  86,164.0905 s.
+• Pi: 62,832 / 20,000 = 3.1416. He calls it "asanna" — approaching.
+
+Two things we deliberately did NOT claim: that he invented zero, and that
+his Earth circumference was "99.8% accurate". The second one needs a
+yojana length chosen after the fact; there is no agreed value.
+
+Image credits: Mughal astrolabe (Rohini, CC BY-SA 3.0), Persian astrolabe
+(Jacopo188, CC BY-SA 3.0), Full Moon (Gregory H. Revera, CC BY-SA 3.0),
+eclipse 2017 (Bernd Thaller, CC BY 2.0), eclipse 2024 (Jim Vajda,
+CC BY 2.0), Konark wheel (Joydeep, CC BY-SA 4.0), Nadivalaya Yantra
+(Jakub Hałun, CC BY-SA 4.0), Vrihat Samrat Yantra (Sujay25, CC BY-SA 3.0),
+Vedh Shala Ujjain (Bernard Gagnon, CC BY-SA 3.0), 1399 CE manuscript
+(Ms Sarah Welch, CC BY-SA 4.0), celestial globe (James Wilson, CC0).
+Music: Kevin MacLeod, CC BY 4.0.
+
+So — what do you believe that nobody around you accepts?
+
+====================================================================
+6. UPLOAD CHECKLIST
+====================================================================
+[ ] File: ep62_aryabhata.mp4 (1080p30, 10:26) — do not re-encode
+[ ] Thumbnail: ep62_thumbnail.jpg
+[ ] Title: option A
+[ ] Description: section 2 above, with chapters
+[ ] Tags: section 3
+[ ] Category: Education
+[ ] Language: Hindi (audio) — "Hinglish"; captions not auto-added
+[ ] Audience: not made for kids
+[ ] Altered content disclosure: no (no synthetic voice/imagery of real
+    people — narration is our own voice; images are credited photographs)
+[ ] End screen: subscribe + EP63 slot (leave the last 12 s clear — the
+    end card already ends on the question)
+[ ] Cards: none (no mid-video links)
+[ ] Playlist: "History of Astronomy" (create if it does not exist)
+[ ] Pinned comment: section 5
+[ ] Community post: the 23:56:4.1 vs 23:56:4.09 line, posted 2 h after
+    upload, linking the video
+[ ] Shorts: upload ep62_short1/2/3.mp4 the same day (see the Shorts kit)

@@ -1,0 +1,108 @@
+UNSEEN REALITY — EPISODE 62
+SHORTS / REELS KIT
+Three vertical cuts, 1080x1920, 30 fps, from ep62_aryabhata.mp4.
+No episode number in any Short title (channel rule).
+The number does appear inside each Short's own logo opener and end card,
+which is allowed — those are the brand frames, not the title.
+
+====================================================================
+SHORT 1 — ep62_short1.mp4 — 39.3 s, 5.9 MB
+Source chapter: S00 (the hook)
+====================================================================
+TITLE (pick one, ≤ 60 chars):
+  A. He Said the Earth Turns — in 499 CE
+  B. 499 CE: 121 Verses, No Telescope, No Clock
+  C. The Sentence That Took 900 Years to Land
+
+HOOK FRAME (0-3 s): palm-leaf manuscript + "499 CE. A hundred and
+twenty-one verses. No telescope."
+ON-SCREEN BEATS: 499 CE / 121 verses, four sections → "And one of them
+says the Earth turns." → "A commentator later changed a single word to
+erase it."
+
+CAPTION / DESCRIPTION:
+In 499 CE Aryabhata wrote 121 verses in Kusumapura. No telescope, no
+clock. One of those verses says the Earth turns — and his own tradition
+spent centuries refusing it. Full episode on the channel.
+
+HASHTAGS: #unseenreality #aryabhata #historyofscience #ancientindia
+#astronomy #hindustory #shorts
+
+PINNED COMMENT: The two numbers: 23 h 56 m 4.1 s (his sidereal day,
+modern 4.09 s) and 62,832/20,000 = 3.1416. Sources pinned on the main
+video.
+
+====================================================================
+SHORT 2 — ep62_short2.mp4 — 45.7 s, 15.4 MB
+Source chapter: S04 (the rotation)
+====================================================================
+TITLE (pick one):
+  A. A Boat, a River, and a Spinning Earth
+  B. He Calculated the Day to 23:56:4.1 — in 499 CE
+  C. 1,582,237,500 Rotations
+
+HOOK FRAME (0-3 s): Ujjain observatory + "A man in a boat sees the shore
+move backwards."
+ON-SCREEN BEATS: 1,582,237,500 rotations per yuga (stat card) → "A day:
+23 h 56 m 4.1 s. Modern value: 23:56:4.09."
+
+CAPTION / DESCRIPTION:
+Aryabhata explained the moving sky with a boat on a river: you move, the
+shore seems to run backwards. Then he did the arithmetic — 1,582,237,500
+turns in a yuga — and got a day of 23:56:4.1. Modern: 23:56:4.09.
+
+HASHTAGS: #unseenreality #aryabhata #earthrotation #physics #astronomy
+#maths #shorts
+
+WHY THIS ONE MAY OUTPERFORM: it is a 45-second, single-idea, verifiable
+number. Pin a comment with the division worked out.
+
+====================================================================
+SHORT 3 — ep62_short3.mp4 — 44.4 s, 5.0 MB
+Source chapter: S06 (the backlash)
+====================================================================
+TITLE (pick one):
+  A. He Was Right. India Ignored Him for 900 Years.
+  B. The Astronomer Who Argued Against a Spinning Earth
+  C. They Changed One Word to Erase the Truth
+
+HOOK FRAME (0-3 s): Mughal astrolabe + "628 CE: Brahmagupta attacked
+him, sixty times over."
+ON-SCREEN BEATS: "His argument: a spinning Earth would throw things
+off." → "A later commentator changed one word. The rotation vanished."
+
+CAPTION / DESCRIPTION:
+Being right is not the same as being heard. Brahmagupta — a great
+mathematician himself — argued that a spinning Earth would fling things
+off it, and the tradition went with him for centuries. Full story on the
+channel.
+
+HASHTAGS: #unseenreality #historyofscience #aryabhata #brahmagupta
+#ancientindia #ideas #shorts
+
+====================================================================
+POSTING PLAN
+====================================================================
+Day 1 (upload day): Short 1, 2 h after the main video. Pinned comment on
+the Short links the main video.
+Day 2: Short 2 (the strongest, verifiable one — give it a clear day).
+Day 3: Short 3.
+Do not post all three within an hour; they compete for the same audience.
+
+Cross-posting: same files to Reels and (where available) TikTok. Reels
+prefers 9:16 without letterboxing — these are native 1080x1920, so no
+re-crop needed. Do not add extra text bands for Reels; the captions are
+already bottom-third safe.
+
+====================================================================
+QC NOTES ON THESE THREE
+====================================================================
+- Vertical framing verified at 6 s and 22 s in each Short: photo fills
+  the frame, caption sits on the lower third, kicker chip top-left,
+  stat card top area, progress bar bottom. No letterboxing.
+- Short 1's caption lands on the bright manuscript page — legible, but if
+  you re-cut it, dim `dim` to 0.88 for that shot.
+- Short 3 contains two distant visitors at the base of the Samrat Yantra.
+  Faces are not identifiable at 1080p; no blur applied.
+- Audio is the same mix as the master (I = -16.7 LUFS), no music-only
+  tail, so the loop point is clean.

@@ -1,0 +1,469 @@
+{
+ "ep": 62,
+ "title": "Aryabhata & the Ancient Indian Star Watchers",
+ "tagline": "499 CE: 121 verses, and a spinning Earth",
+ "cta": "What do you believe that nobody around you accepts? Tell us below.",
+ "outro_sub": "Full credits and sources are in the description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep62",
+ "music": "/home/user/.cache/ep62/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 36.0,
+ "gap": 5.5,
+ "out": "/home/user/ep62_aryabhata.mp4",
+ "short_prefix": "/home/user/ep62_short",
+ "short_chapters": [
+  "S00",
+  "S04",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "audio": "/home/user/.cache/ep62/audio/S00.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/varahamihira_ms.jpg",
+     "caption": "499 CE. A hundred and twenty-one verses. No telescope.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "499 CE",
+      "121 verses, four sections"
+     ],
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/fullmoon.jpg",
+     "caption": "And one of them says the Earth turns.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/samrat2.jpg",
+     "caption": "A commentator later changed a single word to erase it.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "audio": "/home/user/.cache/ep62/audio/X1.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/fullmoon.jpg",
+     "caption": "Before him, the sky was a moving roof.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/nadivalaya.jpg",
+     "caption": "The instruments were a stick, a shadow, and water.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/konark.jpg",
+     "caption": "Time, carved into stone.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "audio": "/home/user/.cache/ep62/audio/S01.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/konark.jpg",
+     "caption": "Twenty-seven nakshatras: the Moon\u2019s stations.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/ujjain.jpg",
+     "caption": "Vedanga Jyotisha: a five-year cycle of months.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/nadivalaya.jpg",
+     "caption": "A shadow measured the year.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep62/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/varahamihira_ms.jpg",
+     "caption": "The Aryabhatiya: 121 verses, four sections.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/globe.jpg",
+     "caption": "Written to be memorised, then explained for centuries.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/mughal_astrolabe.jpg",
+     "caption": "Letters as numbers: every syllable a digit.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/home/user/.cache/ep62/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/globe.jpg",
+     "caption": "Pi: 62,832 over 20,000. He called it \u201capproaching\u201d.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "3.1416",
+      "written as an approximation"
+     ],
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/samrat2.jpg",
+     "caption": "A sine table every 3.75 degrees, radius 3,438.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/persian_astrolabe.jpg",
+     "caption": "jya \u2192 jiba \u2192 jaib \u2192 sinus \u2192 sine.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep62/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/ujjain.jpg",
+     "caption": "A man in a boat sees the shore move backwards.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/konark.jpg",
+     "caption": "1,582,237,500 rotations in a yuga.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "1,582,237,500",
+      "Earth turns per yuga"
+     ],
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/fullmoon.jpg",
+     "caption": "A day: 23 h 56 m 4.1 s. Modern value: 23:56:4.09.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/home/user/.cache/ep62/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/eclipse_corona.jpg",
+     "caption": "Eclipse: a shadow, not a demon.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/eclipse_2024.jpg",
+     "caption": "The Moon\u2019s shadow on Earth. The Earth\u2019s shadow on the Moon.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/fullmoon.jpg",
+     "caption": "And the Moon shines by reflected sunlight.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep62/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/mughal_astrolabe.jpg",
+     "caption": "628 CE: Brahmagupta attacked him, sixty times over.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/samrat2.jpg",
+     "caption": "His argument: a spinning Earth would throw things off.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/varahamihira_ms.jpg",
+     "caption": "A later commentator changed one word. The rotation vanished.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "audio": "/home/user/.cache/ep62/audio/X2.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/ujjain.jpg",
+     "caption": "Being right is not the same as being heard.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/eclipse_corona.jpg",
+     "caption": "An idea waits for a better argument.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "audio": "/home/user/.cache/ep62/audio/S07.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/persian_astrolabe.jpg",
+     "caption": "c. 820 CE: the Zij al-Arjabhar, in Arabic.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/globe.jpg",
+     "caption": "al-Biruni: his followers say the Earth rotates.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/mughal_astrolabe.jpg",
+     "caption": "The word for half-chord arrives in Latin as sinus.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/home/user/.cache/ep62/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/fullmoon.jpg",
+     "caption": "None of this was modern science.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/ujjain.jpg",
+     "caption": "Geocentric. Epicycles. Yugas of millions of years.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/varahamihira_ms.jpg",
+     "caption": "But the numbers were good to minutes.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "audio": "/home/user/.cache/ep62/audio/X3.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/eclipse_2024.jpg",
+     "caption": "No telescope. No clock. No computer.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/konark.jpg",
+     "caption": "Observation, arithmetic, correction.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "audio": "/home/user/.cache/ep62/audio/S09.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/fullmoon.jpg",
+     "caption": "A crater on the Moon is named Aryabhata.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/globe.jpg",
+     "caption": "1975: India\u2019s first satellite carried his name.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/varahamihira_ms.jpg",
+     "caption": "So: whose idea is nobody listening to now?",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "audio": "/home/user/.cache/ep62/audio/X4.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/eclipse_corona.jpg",
+     "caption": "Two thousand years ago, one line.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep62/plate/ujjain.jpg",
+     "caption": "Still turning.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,332 @@
+{
+ "ep": 45,
+ "title": [
+  "DART",
+  "DEFENDING EARTH FROM ASTEROIDS"
+ ],
+ "tagline": "Status snapshot: 24 November 2026 \u2014 Hera is on station at Didymos",
+ "cta": "Next topic? Tell us in the comments.",
+ "outro_sub": "Sources, image credits and music attribution are in the description.",
+ "music": ".cache/ep45_build/raw/music.mp3",
+ "workdir": "/home/user/.cache/ep45_build",
+ "out": "ep45_dart.mp4",
+ "short_prefix": "ep45_short",
+ "short_chapters": [
+  "S00",
+  "S03",
+  "S05"
+ ],
+ "motion": true,
+ "chapters": [
+  {
+   "id": "S00",
+   "num": "01",
+   "title": "The Day Earth Practiced",
+   "sub": "26 September 2022 \u2014 a spacecraft hit an asteroid on purpose",
+   "shots": [
+    {
+     "img": ".cache/ep45_build/raw/dart_launch.jpg",
+     "caption": "DART lifts off on a Falcon 9, 24 November 2021",
+     "credit": "NASA"
+    },
+    {
+     "img": ".cache/ep45_build/raw/dimorphos_highres.jpg",
+     "caption": "Dimorphos on final approach, September 2022",
+     "credit": "NASA / Johns Hopkins APL"
+    },
+    {
+     "img": ".cache/ep45_build/raw/dimorphos_3sec.jpg",
+     "caption": "The last full frame, seconds before impact",
+     "credit": "NASA / Johns Hopkins APL",
+     "stat": [
+      "23:14 UTC",
+      "impact time, 26 September 2022"
+     ]
+    },
+    {
+     "img": ".cache/ep45_build/raw/liciacube_ejecta.jpg",
+     "caption": "The ejecta plume, minutes after the impact",
+     "credit": "NASA / ASI (Italian Space Agency)"
+    },
+    {
+     "img": ".cache/ep45_build/raw/hubble_tail.jpg",
+     "caption": "Hubble sees the debris trail leaving the system, October 2022",
+     "credit": "NASA / ESA / STScI / Jian-Yang Li"
+    }
+   ],
+   "audio": ".cache/ep45_build/audio/S00.wav"
+  },
+  {
+   "id": "S01",
+   "num": "02",
+   "title": "Hitting A Moving Rock",
+   "sub": "No joystick, no do-over: 6.1 km per second on autopilot",
+   "shots": [
+    {
+     "img": ".cache/ep45_build/raw/dart_prelaunch.jpg",
+     "caption": "DART on the pad at Vandenberg, November 2021",
+     "credit": "NASA"
+    },
+    {
+     "img": ".cache/ep45_build/raw/dart_fairing.jpg",
+     "caption": "The spacecraft inside its payload fairing",
+     "credit": "NASA / Johns Hopkins APL / Ed Whitman"
+    },
+    {
+     "img": ".cache/ep45_build/raw/dart_team1.jpg",
+     "caption": "The mission team as the signal arrives, 26 September 2022",
+     "credit": "NASA / Johns Hopkins APL"
+    },
+    {
+     "img": ".cache/ep45_build/raw/liciacube_hw.jpg",
+     "caption": "LICIACube being integrated with DART before launch",
+     "credit": "NASA / Johns Hopkins APL / Ed Whitman"
+    },
+    {
+     "img": ".cache/ep45_build/raw/dimorphos_highres.jpg",
+     "caption": "The target, resolved only minutes before arrival",
+     "credit": "NASA / Johns Hopkins APL",
+     "stat": [
+      "6.1 km/s",
+      "closing speed at impact"
+     ]
+    }
+   ],
+   "audio": ".cache/ep45_build/audio/S01.wav"
+  },
+  {
+   "id": "S02",
+   "num": "03",
+   "title": "The Target Nobody Had Visited",
+   "sub": "Didymos, 780 m, and its moonlet Dimorphos, 151 m",
+   "shots": [
+    {
+     "img": ".cache/ep45_build/raw/dimorphos_highres.jpg",
+     "caption": "Didymos and its moonlet from DART, September 2022",
+     "credit": "NASA / Johns Hopkins APL"
+    },
+    {
+     "img": ".cache/ep45_build/raw/dimorphos_3sec.jpg",
+     "caption": "Dimorphos up close: boulders, not bedrock",
+     "credit": "NASA / Johns Hopkins APL"
+    },
+    {
+     "img": ".cache/ep45_build/raw/dimorphos_highres.jpg",
+     "caption": "A 151-metre rubble pile, orbiting every 11h 55m",
+     "credit": "NASA / Johns Hopkins APL",
+     "crop": [
+      160,
+      220,
+      960,
+      860
+     ]
+    },
+    {
+     "img": ".cache/ep45_build/raw/hubble_tail.jpg",
+     "caption": "The pair, surveyed from Earth before the impact",
+     "credit": "NASA / ESA / STScI / Jian-Yang Li"
+    },
+    {
+     "img": ".cache/ep45_build/raw/dimorphos_3sec.jpg",
+     "caption": "Dimorphos in full, stacked from DART frames",
+     "credit": "NASA / Johns Hopkins APL",
+     "stat": [
+      "151 m",
+      "Dimorphos diameter"
+     ]
+    }
+   ],
+   "audio": ".cache/ep45_build/audio/S02.wav"
+  },
+  {
+   "id": "S03",
+   "num": "04",
+   "title": "Impact Night",
+   "sub": "Three seconds of footage, then a plume visible from Earth",
+   "shots": [
+    {
+     "img": ".cache/ep45_build/raw/dimorphos_3sec.jpg",
+     "caption": "Impact minus three seconds",
+     "credit": "NASA / Johns Hopkins APL"
+    },
+    {
+     "img": ".cache/ep45_build/raw/liciacube_ejecta.jpg",
+     "caption": "LICIACube watches the plume expand from the side",
+     "credit": "NASA / ASI (Italian Space Agency)",
+     "stat": [
+      "3 s",
+      "last frame before impact"
+     ]
+    },
+    {
+     "img": ".cache/ep45_build/raw/hubble_tail.jpg",
+     "caption": "A dust tail stretching thousands of kilometres",
+     "credit": "NASA / ESA / STScI / Jian-Yang Li"
+    },
+    {
+     "img": ".cache/ep45_build/raw/dart_team1.jpg",
+     "caption": "The team that had to wait for the data to arrive",
+     "credit": "NASA / Johns Hopkins APL"
+    },
+    {
+     "img": ".cache/ep45_build/raw/dimorphos_highres.jpg",
+     "caption": "The body that took the hit",
+     "credit": "NASA / Johns Hopkins APL"
+    }
+   ],
+   "audio": ".cache/ep45_build/audio/S03.wav"
+  },
+  {
+   "id": "S04",
+   "num": "05",
+   "title": "The 33 Minutes",
+   "sub": "The orbit shortened far more than a spacecraft alone could do",
+   "shots": [
+    {
+     "img": ".cache/ep45_build/raw/hubble_tail.jpg",
+     "caption": "Debris carries momentum away; the asteroid recoils",
+     "credit": "NASA / ESA / STScI / Jian-Yang Li"
+    },
+    {
+     "img": ".cache/ep45_build/raw/liciacube_ejecta.jpg",
+     "caption": "About ten million kilograms of material left the asteroid",
+     "credit": "NASA / ASI (Italian Space Agency)"
+    },
+    {
+     "img": ".cache/ep45_build/raw/dimorphos_highres.jpg",
+     "caption": "Same asteroid, new orbit \u2014 measured by telescope, not by camera",
+     "credit": "NASA / Johns Hopkins APL"
+    },
+    {
+     "img": ".cache/ep45_build/raw/dimorphos_3sec.jpg",
+     "caption": "Didymos, the anchor the moonlet orbits",
+     "credit": "NASA / Johns Hopkins APL"
+    },
+    {
+     "img": ".cache/ep45_build/raw/dimorphos_3sec.jpg",
+     "caption": "The change: 2.7 millimetres per second, and 33 minutes",
+     "credit": "NASA / Johns Hopkins APL",
+     "stat": [
+      "33 min",
+      "11h 55m down to 11h 22m"
+     ]
+    }
+   ],
+   "audio": ".cache/ep45_build/audio/S04.wav"
+  },
+  {
+   "id": "S05",
+   "num": "06",
+   "title": "Hera Goes Back",
+   "sub": "November 2026 \u2014 Europe reaches the crash site",
+   "shots": [
+    {
+     "img": ".cache/ep45_build/raw/hera_closeup.jpg",
+     "caption": "Hera sees Didymos as a separate body, November 2026",
+     "credit": "ESA",
+     "stat": [
+      "4 Nov 2026",
+      "Hera arrives at Didymos"
+     ]
+    },
+    {
+     "img": ".cache/ep45_build/raw/dimorphos_3sec.jpg",
+     "caption": "The side that was hit, before the impact",
+     "credit": "NASA / Johns Hopkins APL"
+    },
+    {
+     "img": ".cache/ep45_build/raw/dimorphos_highres.jpg",
+     "caption": "The whole body, from DART frames",
+     "credit": "NASA / Johns Hopkins APL"
+    },
+    {
+     "img": ".cache/ep45_build/raw/hera_closeup.jpg",
+     "caption": "A stadium-sized scar, and a moonlet that now tumbles",
+     "credit": "ESA"
+    },
+    {
+     "img": ".cache/ep45_build/raw/hubble_tail.jpg",
+     "caption": "Hundreds of boulders still drifting 7 to 10 km out",
+     "credit": "NASA / ESA / STScI / Jian-Yang Li"
+    }
+   ],
+   "audio": ".cache/ep45_build/audio/S05.wav"
+  },
+  {
+   "id": "S06",
+   "num": "07",
+   "title": "Why Seconds Matter",
+   "sub": "A deflection needs years of warning, not days",
+   "shots": [
+    {
+     "img": ".cache/ep45_build/raw/dart_launch.jpg",
+     "caption": "Every planetary defence mission begins with a launch window",
+     "credit": "NASA"
+    },
+    {
+     "img": ".cache/ep45_build/raw/dimorphos_highres.jpg",
+     "caption": "Small bodies, huge consequences \u2014 this one harmed nobody",
+     "credit": "NASA / Johns Hopkins APL"
+    },
+    {
+     "img": ".cache/ep45_build/raw/hubble_tail.jpg",
+     "caption": "First we have to find them: surveys, then deflection",
+     "credit": "NASA / ESA / STScI / Jian-Yang Li",
+     "stat": [
+      "2029",
+      "Apophis passes 32,000 km above Earth"
+     ]
+    },
+    {
+     "img": ".cache/ep45_build/raw/dart_team1.jpg",
+     "caption": "Warning time is the whole game",
+     "credit": "NASA / Johns Hopkins APL"
+    },
+    {
+     "img": ".cache/ep45_build/raw/dimorphos_3sec.jpg",
+     "caption": "A nudge, delivered years early, moves the impact point",
+     "credit": "NASA / Johns Hopkins APL"
+    }
+   ],
+   "audio": ".cache/ep45_build/audio/S06.wav"
+  },
+  {
+   "id": "S07",
+   "num": "08",
+   "title": "The Next Impact Test",
+   "sub": "Hera in 2027, NEO Surveyor, Ramses, and another impactor",
+   "shots": [
+    {
+     "img": ".cache/ep45_build/raw/hera_closeup.jpg",
+     "caption": "Hera will fly closer through 2027",
+     "credit": "ESA",
+     "stat": [
+      "2027",
+      "Hera close campaign; NEO Surveyor launches"
+     ]
+    },
+    {
+     "img": ".cache/ep45_build/raw/dart_launch.jpg",
+     "caption": "A repeatable technique needs repeat tests",
+     "credit": "NASA"
+    },
+    {
+     "img": ".cache/ep45_build/raw/liciacube_ejecta.jpg",
+     "caption": "Each impact answers one question and asks three more",
+     "credit": "NASA / ASI (Italian Space Agency)"
+    },
+    {
+     "img": ".cache/ep45_build/raw/dimorphos_highres.jpg",
+     "caption": "Didymos system: the first crime scene in planetary defence",
+     "credit": "NASA / Johns Hopkins APL"
+    },
+    {
+     "img": ".cache/ep45_build/raw/dimorphos_highres.jpg",
+     "caption": "The rock that proved we can move one",
+     "credit": "NASA / Johns Hopkins APL"
+    }
+   ],
+   "audio": ".cache/ep45_build/audio/S07.wav"
+  }
+ ]
+}

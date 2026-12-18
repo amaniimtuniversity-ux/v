@@ -1,0 +1,293 @@
+{
+ "ep": 43,
+ "title": [
+  "THE ISS: 25 YEARS",
+  "OF HUMANS IN SPACE"
+ ],
+ "tagline": "Status snapshot: November 2026 \u2014 a quarter century of continuous presence",
+ "cta": "Next topic? Tell us in the comments.",
+ "outro_sub": "Sources, image credits and music attribution are in the description.",
+ "music": ".cache/ep43_build/raw/music.mp3",
+ "workdir": "/home/user/.cache/ep43_build",
+ "out": "ep43_iss_25_years.mp4",
+ "short_prefix": "ep43_short",
+ "short_chapters": [
+  "S00",
+  "S02",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "num": "01",
+   "title": "A Home In Orbit",
+   "sub": "Continuous human presence since 2 November 2000",
+   "audio": ".cache/ep43_build/audio/S00.wav",
+   "shots": [
+    {
+     "img": ".cache/ep43_build/raw/iss01-389-023.jpg",
+     "caption": "Space station during the Expedition One flyaround, 2001",
+     "credit": "NASA/JSC"
+    },
+    {
+     "img": ".cache/ep43_build/raw/s114e7246.jpg",
+     "caption": "Station survey from the STS-114 flyaround, 2005",
+     "credit": "NASA/JSC"
+    },
+    {
+     "img": ".cache/ep43_build/raw/iss038e013587.jpg",
+     "caption": "Cupola windows with Earth below, 2013",
+     "credit": "NASA/JSC"
+    },
+    {
+     "img": ".cache/ep43_build/raw/iss072e661496.jpg",
+     "caption": "Expedition 72 crew portrait in the Harmony module, 2025",
+     "credit": "NASA/JSC"
+    },
+    {
+     "img": ".cache/ep43_build/raw/iss064e024075.jpg",
+     "caption": "Aurora and airglow seen from orbit, 2021",
+     "credit": "NASA/JSC"
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "num": "02",
+   "title": "How It Was Built",
+   "sub": "Zarya, Unity, Zvezda \u2014 then two decades of assembly",
+   "audio": ".cache/ep43_build/audio/S01.wav",
+   "shots": [
+    {
+     "img": ".cache/ep43_build/raw/sts088-359-029.jpg",
+     "caption": "Crew inside the Zarya module during STS-88, 1998",
+     "credit": "NASA/JSC"
+    },
+    {
+     "img": ".cache/ep43_build/raw/sts088-353-008.jpg",
+     "caption": "Spacewalk view of the Zarya module, December 1998",
+     "credit": "NASA/JSC"
+    },
+    {
+     "img": ".cache/ep43_build/raw/iss042e078481.jpg",
+     "caption": "Exterior view of the Cupola windows, 2014",
+     "credit": "NASA/JSC"
+    },
+    {
+     "img": ".cache/ep43_build/raw/iss01-389-023.jpg",
+     "caption": "Station during the Expedition One flyaround, 2001",
+     "credit": "NASA/JSC"
+    },
+    {
+     "img": ".cache/ep43_build/raw/s114e7246.jpg",
+     "caption": "Station survey from the STS-114 flyaround, 2005",
+     "credit": "NASA/JSC"
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "num": "03",
+   "title": "Expedition 1",
+   "sub": "31 October \u2013 2 November 2000, Baikonur to orbit",
+   "audio": ".cache/ep43_build/audio/S02.wav",
+   "shots": [
+    {
+     "img": ".cache/ep43_build/raw/iss001-s-002.jpg",
+     "caption": "Expedition One crew portrait, 2000",
+     "credit": "NASA/JSC"
+    },
+    {
+     "img": ".cache/ep43_build/raw/sts088-359-029.jpg",
+     "caption": "Crew at work inside the Zarya module, 1998",
+     "credit": "NASA/JSC"
+    },
+    {
+     "img": ".cache/ep43_build/raw/iss01-389-023.jpg",
+     "caption": "Station photographed during the Expedition One flyaround",
+     "credit": "NASA/JSC"
+    },
+    {
+     "img": ".cache/ep43_build/raw/iss071e364425.jpg",
+     "caption": "Noctilucent clouds above the horizon, 2024",
+     "credit": "NASA/JSC"
+    },
+    {
+     "img": ".cache/ep43_build/raw/iss064e024075.jpg",
+     "caption": "Aurora and airglow seen from orbit, 2021",
+     "credit": "NASA/JSC"
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "num": "04",
+   "title": "Life And Science On Board",
+   "sub": "Sixteen sunrises a day, recycled air and water",
+   "audio": ".cache/ep43_build/audio/S03.wav",
+   "shots": [
+    {
+     "img": ".cache/ep43_build/raw/iss038e013587.jpg",
+     "caption": "Cupola windows with Earth below, 2013",
+     "credit": "NASA/JSC"
+    },
+    {
+     "img": ".cache/ep43_build/raw/iss067e253397.jpg",
+     "caption": "Astronaut photographing samples for a space physics experiment, 2022",
+     "credit": "NASA/JSC"
+    },
+    {
+     "img": ".cache/ep43_build/raw/iss023e030740.jpg",
+     "caption": "Experiment work in the Columbus laboratory, 2010",
+     "credit": "NASA/JSC"
+    },
+    {
+     "img": ".cache/ep43_build/raw/iss072e661496.jpg",
+     "caption": "Crew portrait inside the Harmony module, 2025",
+     "credit": "NASA/JSC"
+    },
+    {
+     "img": ".cache/ep43_build/raw/iss071e364425.jpg",
+     "caption": "Noctilucent clouds and the horizon at night, 2024",
+     "credit": "NASA/JSC"
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "num": "05",
+   "title": "Spacewalks And Robots",
+   "sub": "More than 270 spacewalks in 25 years",
+   "audio": ".cache/ep43_build/audio/S04.wav",
+   "shots": [
+    {
+     "img": ".cache/ep43_build/raw/iss072e487421.jpg",
+     "caption": "Astronaut Suni Williams on a spacewalk, January 2025",
+     "credit": "NASA/JSC"
+    },
+    {
+     "img": ".cache/ep43_build/raw/iss075e0068475.jpg",
+     "caption": "ESA astronaut Sophie Adenot tethered outside the station, 2026",
+     "credit": "NASA/JSC"
+    },
+    {
+     "img": ".cache/ep43_build/raw/iss074e0788297.jpg",
+     "caption": "Astronaut Chris Williams working outside the station, 2026",
+     "credit": "NASA/JSC"
+    },
+    {
+     "img": ".cache/ep43_build/raw/iss071e361950.jpg",
+     "caption": "Canadarm2 above the Mozambique Channel, 2024",
+     "credit": "NASA/JSC"
+    },
+    {
+     "img": ".cache/ep43_build/raw/iss058e005961.jpg",
+     "caption": "Canadarm2 and Dextre with a Cygnus cargo ship, 2019",
+     "credit": "NASA/JSC"
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "num": "06",
+   "title": "People, Records And Traffic",
+   "sub": "290 visitors from 26 countries \u2014 and counting",
+   "audio": ".cache/ep43_build/audio/S05.wav",
+   "shots": [
+    {
+     "img": ".cache/ep43_build/raw/iss073e0252488.jpg",
+     "caption": "Peggy Whitson on Axiom Mission 4, 2025",
+     "credit": "NASA/JSC"
+    },
+    {
+     "img": ".cache/ep43_build/raw/iss001-s-002.jpg",
+     "caption": "Expedition One crew portrait, 2000",
+     "credit": "NASA/JSC"
+    },
+    {
+     "img": ".cache/ep43_build/raw/iss074e0825704.jpg",
+     "caption": "Two Soyuz crew ships docked to the station, 2026",
+     "credit": "NASA/JSC"
+    },
+    {
+     "img": ".cache/ep43_build/raw/iss071e264174.jpg",
+     "caption": "Dragon Endeavour with the Milky Way behind it, 2024",
+     "credit": "NASA/JSC"
+    },
+    {
+     "img": ".cache/ep43_build/raw/iss075e0279527.jpg",
+     "caption": "Progress 97 cargo ship docked, November 2026",
+     "credit": "NASA/JSC"
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "num": "07",
+   "title": "The Deorbit Plan",
+   "sub": "A controlled end, planned for 2030\u20132031",
+   "audio": ".cache/ep43_build/audio/S06.wav",
+   "shots": [
+    {
+     "img": ".cache/ep43_build/raw/sts111-373-018.jpg",
+     "caption": "Station silhouetted against Earth's limb, 2002",
+     "credit": "NASA/JSC"
+    },
+    {
+     "img": ".cache/ep43_build/raw/s114e7246.jpg",
+     "caption": "Station survey from the STS-114 flyaround, 2005",
+     "credit": "NASA/JSC"
+    },
+    {
+     "img": ".cache/ep43_build/raw/iss071e364425.jpg",
+     "caption": "The atmosphere's thin band above the horizon, 2024",
+     "credit": "NASA/JSC"
+    },
+    {
+     "img": ".cache/ep43_build/raw/iss064e024075.jpg",
+     "caption": "Ocean and airglow seen from orbit, 2021",
+     "credit": "NASA/JSC"
+    },
+    {
+     "img": ".cache/ep43_build/raw/iss074e0825704.jpg",
+     "caption": "Soyuz spacecraft docked to the station, 2026",
+     "credit": "NASA/JSC"
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "num": "08",
+   "title": "What Comes Next",
+   "sub": "Commercial stations, and the risk of a gap",
+   "audio": ".cache/ep43_build/audio/S07.wav",
+   "shots": [
+    {
+     "img": ".cache/ep43_build/raw/iss071e264174.jpg",
+     "caption": "Dragon Endeavour with the Milky Way behind it, 2024",
+     "credit": "NASA/JSC"
+    },
+    {
+     "img": ".cache/ep43_build/raw/iss072e661496.jpg",
+     "caption": "Crew portrait inside the Harmony module, 2025",
+     "credit": "NASA/JSC"
+    },
+    {
+     "img": ".cache/ep43_build/raw/iss038e013587.jpg",
+     "caption": "Cupola windows with Earth below, 2013",
+     "credit": "NASA/JSC"
+    },
+    {
+     "img": ".cache/ep43_build/raw/iss071e361950.jpg",
+     "caption": "Canadarm2 above the Mozambique Channel, 2024",
+     "credit": "NASA/JSC"
+    },
+    {
+     "img": ".cache/ep43_build/raw/iss01-389-023.jpg",
+     "caption": "The station during the Expedition One flyaround, 2001",
+     "credit": "NASA/JSC"
+    }
+   ]
+  }
+ ]
+}

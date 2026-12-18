@@ -1,0 +1,574 @@
+{
+ "ep": 59,
+ "title": "Lagrange Points: The Cosmic Parking Spots",
+ "tagline": "Five places where gravity almost balances",
+ "cta": "If a place has to be held in place, is it a place at all? Tell us below.",
+ "outro_sub": "Full credits and sources are in the description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep59",
+ "music": "/home/user/.cache/ep59/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 10.0,
+ "outro": 32.0,
+ "gap": 4.5,
+ "out": "/home/user/ep59_lagrange.mp4",
+ "short_prefix": "/home/user/ep59_short",
+ "short_chapters": [
+  "S00",
+  "S03",
+  "S05"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "audio": "/home/user/.cache/ep59/audio/S00.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/isee3_test.jpg",
+     "caption": "1978. A spacecraft parks where there is nothing at all.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "1978",
+      "ISEE-3, the first"
+     ],
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/earth_epic.jpg",
+     "caption": "No ground beneath it. No planet nearby. Just a balance of forces.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/isee3_test.jpg",
+     "caption": "It is called a parking spot. It is nothing of the kind.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      300,
+      700,
+      1900,
+      2300
+     ]
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "audio": "/home/user/.cache/ep59/audio/X1.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/cme.jpg",
+     "caption": "One and a half million kilometres sunward, the sky never sets.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      200,
+      200,
+      2000,
+      2000
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/isee3_test.jpg",
+     "caption": "Standing still in a moving system is the whole trick.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      0,
+      300,
+      2204,
+      2400
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "audio": "/home/user/.cache/ep59/audio/S01.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/cme2.jpg",
+     "caption": "Two masses, one dance. Add a third, tiny object \u2014 where can it rest?",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/earth_epic.jpg",
+     "caption": "Five places answer that question. Euler found three.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      400,
+      400,
+      1800,
+      1800
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/dscovr.jpg",
+     "caption": "Lagrange found the other two, in 1772. On paper.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "1772",
+      "five points, no spacecraft"
+     ],
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep59/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/cme2.jpg",
+     "caption": "L1 sits between us and the Sun. L2 sits behind us.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      150,
+      60,
+      1950,
+      1560
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/earth_epic.jpg",
+     "caption": "L4 and L5 ride sixty degrees ahead and behind, on our own orbit.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      100,
+      100,
+      1500,
+      1500
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/cme.jpg",
+     "caption": "L1, L2 and L3 are saddles: stable enough to use, never stable enough to trust.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      350,
+      350,
+      1850,
+      1850
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/home/user/.cache/ep59/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/cme.jpg",
+     "caption": "From L1 the Sun is watched every minute of every day.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      500,
+      500,
+      1700,
+      1700
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/aditya.jpg",
+     "caption": "Aditya-L1 has been holding a halo orbit there since January 2024.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Aditya-L1",
+      "halo orbit, 1.5 million km"
+     ],
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/dscovr.jpg",
+     "caption": "And a solar storm is seen 30 to 60 minutes before it reaches us.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      200,
+      600,
+      2000,
+      2200
+     ]
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "audio": "/home/user/.cache/ep59/audio/X2.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/jwst_clean.jpg",
+     "caption": "Behind the Earth, the sky is quiet.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/jwst_seg.jpg",
+     "caption": "One shield, one direction of heat, and infrared astronomy becomes possible.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      100,
+      100,
+      2100,
+      1400
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep59/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/euclid.jpg",
+     "caption": "L2 has held the coldest telescopes we have built.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/jwst_clean.jpg",
+     "caption": "Planck, Herschel, Gaia, Euclid \u2014 and one more.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      600,
+      300,
+      2200,
+      1600
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/jwst_seg.jpg",
+     "caption": "The James Webb Space Telescope orbits L2 today.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/home/user/.cache/ep59/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/jwst_clean.jpg",
+     "caption": "Not on the point itself: a halo orbit, about 800,000 km across.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      200,
+      100,
+      2400,
+      1800
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/euclid.jpg",
+     "caption": "Two to three metres per second of thrust a year keeps it there.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      150,
+      600,
+      1450,
+      1900
+     ]
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "audio": "/home/user/.cache/ep59/audio/X3.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/cme2.jpg",
+     "caption": "Sixty degrees ahead of us, a second balance waits.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      200,
+      120,
+      1900,
+      1500
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/earth_epic.jpg",
+     "caption": "Jupiter keeps thousands of asteroids in exactly those two slots.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      550,
+      550,
+      1650,
+      1650
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep59/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/earth_epic.jpg",
+     "caption": "L4 and L5 are the stable ones. Things collect there.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      700,
+      700,
+      1500,
+      1500
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/cme.jpg",
+     "caption": "Lucy reaches the Trojans from 2027. Vigil will watch the Sun from L5.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      300,
+      300,
+      1900,
+      1900
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "audio": "/home/user/.cache/ep59/audio/S07.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/cme2.jpg",
+     "caption": "L3 hides directly behind the Sun \u2014 unreachable, unusable, unmourned.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      300,
+      200,
+      1800,
+      1450
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/earth_epic.jpg",
+     "caption": "The counter-Earth living there is science fiction. Physics never allowed it.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      200,
+      200,
+      1800,
+      1800
+     ]
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "audio": "/home/user/.cache/ep59/audio/X4.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/aditya.jpg",
+     "caption": "Everything parked out there has to keep correcting itself.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      0,
+      300,
+      1468,
+      1900
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/dscovr.jpg",
+     "caption": "Nothing in this episode is truly standing still.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      200,
+      400,
+      2100,
+      2400
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/home/user/.cache/ep59/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/isee3_test.jpg",
+     "caption": "ISEE-3 left L1 in 1982, and flew past the Moon to do it.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      0,
+      0,
+      2204,
+      1650
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/aditya.jpg",
+     "caption": "Every libration mission carries fuel for the decades it hopes to live.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      200,
+      500,
+      1400,
+      1700
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "audio": "/home/user/.cache/ep59/audio/S09.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/jwst.jpg",
+     "caption": "The places are geometry. The staying is work.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/earth_epic.jpg",
+     "caption": "Which of the two are we actually looking at?",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      150,
+      150,
+      1900,
+      1900
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep59/img/aditya.jpg",
+     "caption": "Same sky. Different question.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      100,
+      400,
+      1400,
+      1800
+     ]
+    }
+   ]
+  }
+ ]
+}

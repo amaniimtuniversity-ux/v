@@ -1,0 +1,623 @@
+{
+ "ep": 47,
+ "title": "The Cosmic Microwave Background: The Big Bang’s Afterglow",
+ "tagline": "The oldest light in the universe, and what it still tells us",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep47_build",
+ "music": ".cache/ep47_build/music/bed_640.mp3",
+ "out": "ep47_cmb.mp4",
+ "short_prefix": "ep47_short",
+ "short_chapters": [
+  "S01",
+  "S05",
+  "S06"
+ ],
+ "cta": "Which mystery should we chase next? Tell us in the comments.",
+ "outro_sub": "Image credits, sources and music attribution are in the description.",
+ "chapters": [
+  {
+   "id": "S00",
+   "num": "00",
+   "title": "S00",
+   "sub": "",
+   "audio": ".cache/ep47_build/audio/S00.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/planck_allsky.jpg",
+     "caption": "A signal that reaches every point on Earth, every second of the day.",
+     "credit": "ESA / NASA / JPL-Caltech / Planck Collaboration",
+     "note": "All-sky map from real observations — false colour, not an illustration."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/horn_inside.jpg",
+     "caption": "It is microwave light — invisible, and older than the stars.",
+     "credit": "Jonathan Schilling · CC BY-SA 4.0",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/planck_cmb2.jpg",
+     "caption": "13.8 billion years old: the heat of a universe that was once too hot to clear.",
+     "credit": "ESA and the Planck Collaboration",
+     "note": "All-sky map from real observations — false colour, not an illustration."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/deepfield.jpg",
+     "caption": "Every galaxy here grew out of tiny differences in that light.",
+     "credit": "NASA / STScI",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/planck_cmb.jpg",
+     "caption": "This is the Cosmic Microwave Background: the afterglow of the Big Bang.",
+     "credit": "ESA and the Planck Collaboration",
+     "note": "All-sky map from real observations — false colour, not an illustration.",
+     "stat": [
+      "2.725 K",
+      "Temperature of the afterglow today"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "num": "01",
+   "title": "S01",
+   "sub": "",
+   "audio": ".cache/ep47_build/audio/S01.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/horn.jpg",
+     "caption": "Holmdel, New Jersey, 1964: a 20-foot horn antenna built for satellite work.",
+     "credit": "Erik Dunham · CC BY-SA 3.0",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.6
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/horn_bell.jpg",
+     "caption": "Penzias and Wilson kept hearing a faint extra hiss in every direction.",
+     "credit": "Fabioj · CC BY-SA 3.0",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.6
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/horn_full.jpg",
+     "caption": "They cleaned the antenna, cleared the birds out — the hiss stayed.",
+     "credit": "Erik Dunham · CC BY-SA 3.0",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.5
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/planck_cmb.jpg",
+     "caption": "About 3.5 kelvin of noise, arriving equally from all of the sky.",
+     "credit": "ESA and the Planck Collaboration",
+     "note": "All-sky map from real observations — false colour, not an illustration."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/boomerang.jpg",
+     "caption": "Meanwhile Princeton was building a detector for exactly this — one phone call joined the two teams.",
+     "credit": "NASA / NSF balloon campaign",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.6,
+     "stat": [
+      "1978",
+      "Nobel Prize in Physics: Penzias and Wilson"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "num": "02",
+   "title": "S02",
+   "sub": "",
+   "audio": ".cache/ep47_build/audio/S02.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/planck_cmb.jpg",
+     "caption": "1948: Gamow, Alpher and Herman predicted that the young universe would leave light behind.",
+     "credit": "ESA and the Planck Collaboration",
+     "note": "All-sky map from real observations — false colour, not an illustration."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/alma.jpg",
+     "caption": "For the first 380,000 years the universe was a hot, opaque plasma.",
+     "credit": "ESO / B. Tafreshi (twanight.org)",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/planck_allsky.jpg",
+     "caption": "Free electrons scattered light in every direction — the fog had no edge.",
+     "credit": "ESA / NASA / JPL-Caltech / Planck Collaboration",
+     "note": "All-sky map from real observations — false colour, not an illustration."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/deepfield.jpg",
+     "caption": "Then the gas cooled to about 3,000 K, electrons joined nuclei, and light escaped.",
+     "credit": "NASA / STScI",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/planck_cmb2.jpg",
+     "caption": "That light has been stretched by expansion ever since: 3,000 K became 2.725 K.",
+     "credit": "ESA and the Planck Collaboration",
+     "note": "All-sky map from real observations — false colour, not an illustration.",
+     "stat": [
+      "380,000 yrs",
+      "When the universe first became transparent"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "num": "03",
+   "title": "S03",
+   "sub": "",
+   "audio": ".cache/ep47_build/audio/S03.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/planck_cmb.jpg",
+     "caption": "The spectrum is a near-perfect blackbody — the best ever measured in nature.",
+     "credit": "ESA and the Planck Collaboration",
+     "note": "All-sky map from real observations — false colour, not an illustration."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/cobe_map.jpg",
+     "caption": "COBE measured it from orbit in 1989, and in 1992 found something inside it.",
+     "credit": "NASA / COBE DMR team",
+     "note": "All-sky map from real observations — false colour, not an illustration.",
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/planck_cmb2.jpg",
+     "caption": "Tiny hot and cold patches: differences of about one part in 100,000.",
+     "credit": "ESA and the Planck Collaboration",
+     "note": "All-sky map from real observations — false colour, not an illustration."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/deepfield.jpg",
+     "caption": "Those patches are the seeds every galaxy grew from.",
+     "credit": "NASA / STScI",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/planck_cmb.jpg",
+     "caption": "That discovery earned the 2006 Nobel Prize for Mather and Smoot.",
+     "credit": "ESA and the Planck Collaboration",
+     "note": "All-sky map from real observations — false colour, not an illustration.",
+     "stat": [
+      "1 in 100,000",
+      "Size of the temperature ripples COBE found"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "num": "04",
+   "title": "S04",
+   "sub": "",
+   "audio": ".cache/ep47_build/audio/S04.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/wmap_pad.jpg",
+     "caption": "WMAP launched in 2001; Planck followed in 2009 and scanned nine frequency bands.",
+     "credit": "NASA / WMAP Science Team",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.65
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/planck_model.jpg",
+     "caption": "Planck had to separate the afterglow from our own galaxy’s dust and gas.",
+     "credit": "Mike Peel · CC BY-SA 4.0",
+     "note": "Photograph of the engineering model — not flight hardware.",
+     "dim": 0.4
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/planck_allsky.jpg",
+     "caption": "At microwave wavelengths the Milky Way is the brightest thing in the sky.",
+     "credit": "ESA / NASA / JPL-Caltech / Planck Collaboration",
+     "note": "All-sky map from real observations — false colour, not an illustration."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/planck_cmb2.jpg",
+     "caption": "Remove the foreground and the oldest map in existence is left behind.",
+     "credit": "ESA and the Planck Collaboration",
+     "note": "All-sky map from real observations — false colour, not an illustration."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/planck_cmb.jpg",
+     "caption": "Its peaks encode the universe: 4.9% matter, 26.8% dark matter, 68.3% dark energy.",
+     "credit": "ESA and the Planck Collaboration",
+     "note": "All-sky map from real observations — false colour, not an illustration.",
+     "stat": [
+      "13.8 bn yrs",
+      "Age of the universe from the same data"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "num": "05",
+   "title": "S05",
+   "sub": "",
+   "audio": ".cache/ep47_build/audio/S05.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/planck_cmb2.jpg",
+     "caption": "The afterglow is also slightly polarised — and that carries another message.",
+     "credit": "ESA and the Planck Collaboration",
+     "note": "All-sky map from real observations — false colour, not an illustration."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/spt_night.jpg",
+     "caption": "E-modes come from density waves; B-modes would come from gravitational waves.",
+     "credit": "U.S. Antarctic Program",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/spt.jpg",
+     "caption": "In 2014 BICEP2 reported B-modes — and the signal turned out to be dust.",
+     "credit": "Amble · CC BY-SA 3.0",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.68
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/planck_allsky.jpg",
+     "caption": "Ever since, every CMB result has to prove it is not dust.",
+     "credit": "ESA / NASA / JPL-Caltech / Planck Collaboration",
+     "note": "All-sky map from real observations — false colour, not an illustration."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/spt.jpg",
+     "caption": "Current limit: the tensor-to-scalar ratio r is below 0.036.",
+     "credit": "Amble · CC BY-SA 3.0",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.68,
+     "stat": [
+      "r < 0.036",
+      "BICEP / Keck limit on primordial B-modes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "num": "06",
+   "title": "S06",
+   "sub": "",
+   "audio": ".cache/ep47_build/audio/S06.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/planck_cmb.jpg",
+     "caption": "The CMB says the universe expands at 67.4 km/s per megaparsec.",
+     "credit": "ESA and the Planck Collaboration",
+     "note": "All-sky map from real observations — false colour, not an illustration."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/alma.jpg",
+     "caption": "Nearby galaxies say about 73. The two numbers refuse to agree.",
+     "credit": "ESO / B. Tafreshi (twanight.org)",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/act.jpg",
+     "caption": "ACT now gives 68.2; the South Pole Telescope gives 66.7.",
+     "credit": "Ahincks · CC BY 2.5",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/planck_allsky.jpg",
+     "caption": "The early universe agrees with itself — and disagrees with the local one.",
+     "credit": "ESA / NASA / JPL-Caltech / Planck Collaboration",
+     "note": "All-sky map from real observations — false colour, not an illustration."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/planck_cmb2.jpg",
+     "caption": "And the polarisation angle looks rotated by about 0.3°.",
+     "credit": "ESA and the Planck Collaboration",
+     "note": "All-sky map from real observations — false colour, not an illustration.",
+     "stat": [
+      "~0.3°",
+      "Hints of cosmic birefringence — not yet a discovery"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "num": "07",
+   "title": "S07",
+   "sub": "",
+   "audio": ".cache/ep47_build/audio/S07.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/simons_array.jpg",
+     "caption": "The Simons Observatory in Chile is now fully online, with ~98,000 detectors.",
+     "credit": "Mark Devlin · CC BY-SA 4.0",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.52
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/alma.jpg",
+     "caption": "From the same desert, a few months of data already beat Planck’s maps.",
+     "credit": "ESO / B. Tafreshi (twanight.org)",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/spt.jpg",
+     "caption": "At the South Pole, BICEP Array will join the SPT-3G receiver around 2029.",
+     "credit": "Amble · CC BY-SA 3.0",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.68
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/planck_model.jpg",
+     "caption": "Japan’s LiteBIRD satellite is aimed at a launch in the 2036 timeframe.",
+     "credit": "Mike Peel · CC BY-SA 4.0",
+     "note": "Photograph of the engineering model — not flight hardware.",
+     "dim": 0.4
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/planck_cmb.jpg",
+     "caption": "Meanwhile the US ended support for CMB-S4 in July 2025.",
+     "credit": "ESA and the Planck Collaboration",
+     "note": "All-sky map from real observations — false colour, not an illustration.",
+     "stat": [
+      "~98,000",
+      "Detectors running at the Simons Observatory"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "num": "09",
+   "title": "S09",
+   "sub": "",
+   "audio": ".cache/ep47_build/audio/S09.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/planck_cmb2.jpg",
+     "caption": "The map is also a ruler: the sound horizon, about 140 megaparsecs across.",
+     "credit": "ESA and the Planck Collaboration",
+     "note": "All-sky map from real observations — false colour, not an illustration."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/deepfield.jpg",
+     "caption": "That same scale is frozen into how galaxies cluster today — baryon acoustic oscillations.",
+     "credit": "NASA / STScI",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/alma.jpg",
+     "caption": "Surveys like DESI use it to probe dark energy, with the CMB as the calibration.",
+     "credit": "ESO / B. Tafreshi (twanight.org)",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/planck_cmb.jpg",
+     "caption": "The peaks also count the neutrino families: exactly three, and their masses are tiny.",
+     "credit": "ESA and the Planck Collaboration",
+     "note": "All-sky map from real observations — false colour, not an illustration."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/planck_allsky.jpg",
+     "caption": "Helium and deuterium abundances agree with the CMB — one consistent universe.",
+     "credit": "ESA / NASA / JPL-Caltech / Planck Collaboration",
+     "note": "All-sky map from real observations — false colour, not an illustration.",
+     "stat": [
+      "3",
+      "Neutrino families required by the CMB"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "num": "10",
+   "title": "S10",
+   "sub": "",
+   "audio": ".cache/ep47_build/audio/S10.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/planck_cmb.jpg",
+     "caption": "Every one of these maps is public: the Planck archive is free to anyone.",
+     "credit": "ESA and the Planck Collaboration",
+     "note": "All-sky map from real observations — false colour, not an illustration."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/alma.jpg",
+     "caption": "The data is nine frequency maps of the whole sky, released in full in 2018.",
+     "credit": "ESO / B. Tafreshi (twanight.org)",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/planck_cmb2.jpg",
+     "caption": "Students re-analyse it on laptops; the famous picture is a data product.",
+     "credit": "ESA and the Planck Collaboration",
+     "note": "All-sky map from real observations — false colour, not an illustration."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/horn.jpg",
+     "caption": "Six decades after a hiss in a horn antenna, the same signal still sets the standard.",
+     "credit": "Erik Dunham · CC BY-SA 3.0",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.6
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/deepfield.jpg",
+     "caption": "The oldest light is also the most useful one we have.",
+     "credit": "NASA / STScI",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.95,
+     "stat": [
+      "2018",
+      "Planck’s final data release — open to everyone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "num": "11",
+   "title": "S11",
+   "sub": "",
+   "audio": ".cache/ep47_build/audio/S11.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/deepfield.jpg",
+     "caption": "The CMB stops at 380,000 years — after that, darkness.",
+     "credit": "NASA / STScI",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/planck_allsky.jpg",
+     "caption": "No stars, no galaxies for the next hundred million years: the cosmic dark ages.",
+     "credit": "ESA / NASA / JPL-Caltech / Planck Collaboration",
+     "note": "All-sky map from real observations — false colour, not an illustration."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/alma.jpg",
+     "caption": "That era can only be read in the 21 cm line of neutral hydrogen.",
+     "credit": "ESO / B. Tafreshi (twanight.org)",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/spt_night.jpg",
+     "caption": "EDGES, HERA, LOFAR and SKA-Low are all hunting that signal now.",
+     "credit": "U.S. Antarctic Program",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/planck_cmb2.jpg",
+     "caption": "No confirmed detection yet — the dark ages are still dark.",
+     "credit": "ESA and the Planck Collaboration",
+     "note": "All-sky map from real observations — false colour, not an illustration.",
+     "stat": [
+      "~100 M yrs",
+      "Length of the cosmic dark ages"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "num": "08",
+   "title": "S08",
+   "sub": "",
+   "audio": ".cache/ep47_build/audio/S08.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/planck_cmb2.jpg",
+     "caption": "So what is the CMB? It is a photograph — the oldest one of our universe.",
+     "credit": "ESA and the Planck Collaboration",
+     "note": "All-sky map from real observations — false colour, not an illustration."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/planck_cmb.jpg",
+     "caption": "No stars, no galaxies: only slightly warmer and slightly cooler patches.",
+     "credit": "ESA and the Planck Collaboration",
+     "note": "All-sky map from real observations — false colour, not an illustration."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/deepfield.jpg",
+     "caption": "Out of that difference came galaxies, stars, planets and people.",
+     "credit": "NASA / STScI",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/alma.jpg",
+     "caption": "That light passes through you, billions of times every second.",
+     "credit": "ESO / B. Tafreshi (twanight.org)",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep47_build/raw/planck_allsky.jpg",
+     "caption": "Catch the B-modes and we will see the first fraction of a second.",
+     "credit": "ESA / NASA / JPL-Caltech / Planck Collaboration",
+     "note": "All-sky map from real observations — false colour, not an illustration."
+    }
+   ]
+  }
+ ]
+}

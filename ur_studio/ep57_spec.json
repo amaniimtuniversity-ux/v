@@ -1,0 +1,493 @@
+{
+ "ep": 57,
+ "title": "The Event Horizon Telescope: Photographing a Black Hole",
+ "tagline": "10 April 2019 \u2014 the first picture of a shadow",
+ "cta": "If you can never see it directly, what does seeing it mean? Tell us below.",
+ "outro_sub": "Full credits and sources are in the description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep57",
+ "music": "/home/user/.cache/ep57/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 10.0,
+ "outro": 32.0,
+ "gap": 4.5,
+ "out": "/home/user/ep57_eht.mp4",
+ "short_prefix": "/home/user/ep57_short",
+ "short_chapters": [
+  "S00",
+  "S05",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "audio": "/home/user/.cache/ep57/audio/S00.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep57/img/m87.jpg",
+     "caption": "10 April 2019. The first image of a black hole.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "42 \u00b5as",
+      "a tennis ball on the Moon"
+     ],
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep57/img/duo_pol.jpg",
+     "caption": "Two black holes. Fifty-five million light-years, and twenty-seven thousand.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep57/img/m87.jpg",
+     "caption": "The dark centre is not the black hole. It is its shadow.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      700,
+      700,
+      2100,
+      2100
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "audio": "/home/user/.cache/ep57/audio/S01.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep57/img/m87.jpg",
+     "caption": "Nothing that falls in ever comes back out. Not even light.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      900,
+      900,
+      1900,
+      1900
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep57/img/cenA.jpg",
+     "caption": "So what you photograph is the gas falling in, not the hole itself.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "audio": "/home/user/.cache/ep57/audio/X1.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep57/img/m87_pol.jpg",
+     "caption": "April 2017. Five nights. Then two years of silence.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep57/img/sgra.jpg",
+     "caption": "Two black holes were waiting in that data.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep57/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep57/img/alma2.jpg",
+     "caption": "To resolve it, you would need a dish as wide as the Earth.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep57/img/lmt.jpg",
+     "caption": "So the Earth was turned into a telescope instead.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/home/user/.cache/ep57/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep57/img/spt.jpg",
+     "caption": "Eight stations. Chile, Spain, Hawaii, Arizona, Mexico, the South Pole.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep57/img/apex.jpg",
+     "caption": "Each one recording the same signal, stamped by an atomic clock.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep57/img/alma2.jpg",
+     "caption": "The dishes never connect. Only the data does.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      300,
+      200,
+      2500,
+      1854
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep57/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep57/img/apex.jpg",
+     "caption": "Weather, snow, and a South Pole winter that held the data for six months.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      0,
+      300,
+      2800,
+      1559
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep57/img/lmt.jpg",
+     "caption": "The hard drives were flown out by hand.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      200,
+      300,
+      1900,
+      2500
+     ]
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "audio": "/home/user/.cache/ep57/audio/X2.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep57/img/3c279.jpg",
+     "caption": "Nine years after the first image, the maps keep getting sharper.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep57/img/sgra_pol.jpg",
+     "caption": "2024. Sgr A* in polarised light.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      400,
+      400,
+      2400,
+      2400
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/home/user/.cache/ep57/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep57/img/m87.jpg",
+     "caption": "6.5 billion suns, at 55 million light-years.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "6.5 billion",
+      "solar masses"
+     ],
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep57/img/m87.jpg",
+     "caption": "The ring is brighter at the bottom: that gas is coming towards us.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      800,
+      800,
+      2000,
+      2000
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep57/img/primo.jpg",
+     "caption": "And its size is exactly what general relativity predicted.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      0,
+      40,
+      2200,
+      600
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep57/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep57/img/sgra.jpg",
+     "caption": "12 May 2022. Our own black hole, 27,000 light-years away.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep57/img/sgra_pol.jpg",
+     "caption": "Four million suns. And gas that changes every minute.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "audio": "/home/user/.cache/ep57/audio/X3.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep57/img/duo_pol.jpg",
+     "caption": "The next step is not a sharper photograph.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep57/img/sgra.jpg",
+     "caption": "It is a movie.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      300,
+      300,
+      1900,
+      1900
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "audio": "/home/user/.cache/ep57/audio/S07.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep57/img/m87_pol.jpg",
+     "caption": "2021. Polarised light reveals the magnetic field around the ring.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep57/img/cenA.jpg",
+     "caption": "That field is what launches the jet.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      200,
+      500,
+      1200,
+      1900
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/home/user/.cache/ep57/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep57/img/lmt.jpg",
+     "caption": "2024: observations at 345 GHz. Nineteen microarcseconds.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep57/img/alma2.jpg",
+     "caption": "Fifty per cent sharper than the image that started it all.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      600,
+      400,
+      2600,
+      1854
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep57/img/primo.jpg",
+     "caption": "2026: eighteen observations of M87*, image in months, not years.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      1100,
+      0,
+      2200,
+      628
+     ]
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "audio": "/home/user/.cache/ep57/audio/X4.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep57/img/cenA.jpg",
+     "caption": "Light bending around a shadow, used as a lens.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep57/img/m87_pol.jpg",
+     "caption": "A telescope made of the planet itself.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      400,
+      400,
+      2400,
+      2400
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "audio": "/home/user/.cache/ep57/audio/S09.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep57/img/m87.jpg",
+     "caption": "The black hole itself will never appear in any photograph.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      500,
+      500,
+      2300,
+      2300
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep57/img/sgra_pol.jpg",
+     "caption": "Only the edge where light gives up.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      500,
+      500,
+      2300,
+      2300
+     ]
+    }
+   ]
+  }
+ ]
+}

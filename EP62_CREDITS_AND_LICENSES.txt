@@ -1,0 +1,146 @@
+UNSEEN REALITY — EPISODE 62
+"ARYABHATA & THE ANCIENT INDIAN STAR WATCHERS"
+CREDITS AND LICENCES
+Prepared 2026-11-24. Not shown on screen (channel rule: no on-screen credits).
+This file, and the equivalent text in the video description, satisfies the
+attribution requirements of the licences below.
+
+====================================================================
+1. IMAGES — eleven sources, each cropped, colour-graded and re-composed
+   into a 16:9 plate, then animated. All are derivatives of the files
+   named; the derivative keeps the licence of its source.
+====================================================================
+
+[A] Astrolabe from the Mughal period in India
+    Author:  Rohini
+    Licence: CC BY-SA 3.0
+    Source:  https://commons.wikimedia.org/wiki/File:Astrolabe_from_the_Mughal_period_in_India.JPG
+    Changes: cropped to 16:9, resized to 2800x1575, animated push-in.
+
+[B] Persian astrolabe
+    Author:  Jacopo188
+    Licence: CC BY-SA 3.0
+    Source:  https://commons.wikimedia.org/wiki/File:Persian_astrolabe.jpg
+    Changes: cropped to 16:9, resized to 2800x1575, animated push-in.
+
+[C] Full Moon (FullMoon2010)
+    Author:  Gregory H. Revera
+    Licence: CC BY-SA 3.0
+    Source:  https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg
+    Changes: cropped, resized, animated.
+
+[D] Total Solar Eclipse 2017 — Corona and Earthlight
+    Author:  Bernd Thaller (Graz, Austria)
+    Licence: CC BY 2.0
+    Source:  https://commons.wikimedia.org/wiki/File:Total_Solar_Eclipse_2017_-_Corona_and_Earthlight_(36450742744).jpg
+    Changes: cropped, resized, animated.
+
+[E] 2024 Solar Eclipse Corona
+    Author:  Jim Vajda (Oxford, Ohio, USA)
+    Licence: CC BY 2.0
+    Source:  https://commons.wikimedia.org/wiki/File:2024_Solar_Eclipse_Corona_(53640206947).jpg
+    Changes: cropped, resized, animated.
+
+[F] Wheel engraved in the 13th-century Konark Sun Temple, Orissa
+    Author:  Joydeep
+    Licence: CC BY-SA 4.0
+    Source:  https://commons.wikimedia.org/wiki/File:Wheel_engraved_in_the_13th_century_built_Konark_Sun_Temple_in_Orissa,_India.jpg
+    Changes: cropped, resized, animated.
+
+[G] Nadivalaya Yantra, Jantar Mantar, Jaipur
+    Author:  Jakub Hałun
+    Licence: CC BY-SA 4.0
+    Source:  https://commons.wikimedia.org/wiki/File:Nadivalaya_Yantra,_Jantar_Mantar,_Jaipur,_20191218_0925_9021.jpg
+    Changes: cropped, resized, animated.
+
+[H] Vrihat Samrat Yantra, Jantar Mantar, Jaipur
+    Author:  Sujay25
+    Licence: CC BY-SA 3.0
+    Source:  https://commons.wikimedia.org/wiki/File:Vrihat_samrat_yantra,_JantarMantar,_Jaipur,_Rajasthan.jpg
+    Changes: cropped (right-hand visitors excluded from the plate),
+             resized, animated.
+
+[I] Vedh Shala, Ujjain
+    Author:  Bernard Gagnon
+    Licence: CC BY-SA 3.0
+    Source:  https://commons.wikimedia.org/wiki/File:Vedh_Shala,_Ujjain_02.jpg
+    Changes: cropped to the gnomon and observatory, resized, animated.
+
+[J] Varahamihira's Brihajjataka — Sanskrit, Nepalaksara script, manuscript
+    copied in 1399 CE, Kathmandu
+    Author:  Ms Sarah Welch
+    Licence: CC BY-SA 4.0
+    Source:  https://commons.wikimedia.org/wiki/File:Varahamihira's_Brihajjataka,_Sanskrit,_Nepalaksara_script,_manuscript_copied_in_1399_CE,_Kathmandu.jpg
+    Changes: cropped to a vertical stack, resized, animated.
+    NOTE: this is a manuscript of a different text (Varahamihira's
+    Brihajjataka), used as a visual stand-in for the palm-leaf manuscript
+    tradition. It is never captioned as the Aryabhatiya.
+
+[K] Celestial globe (brass), The Metropolitan Museum of Art, object 171944
+    Author:  James Wilson (photograph); object out of copyright
+    Licence: CC0 1.0 (public domain dedication)
+    Source:  https://commons.wikimedia.org/wiki/File:Celestial_Globe_MET_171944.jpg
+    Changes: background cleaned, cropped, resized, animated.
+
+Not used in the final cut: BnF "SanjufiniZij1.jpg" (too small to fill a
+1080p frame) — downloaded during research only, not present in the episode.
+
+====================================================================
+2. MUSIC
+====================================================================
+"Lightless Dawn" — Kevin MacLeod (incompetech.com)
+"Long Road Ahead"  — Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0
+http://creativecommons.org/licenses/by/4.0/
+
+Both tracks are cut, crossfaded (5-second equal-power) and looped in an
+A-B-A-B pattern under the narration, with the level lifted slightly in the
+four narration-free interludes and ducked under the voice.
+
+Attribution line for the description:
+"Music: 'Lightless Dawn' and 'Long Road Ahead' by Kevin MacLeod
+(incompetech.com), licensed CC BY 4.0."
+
+====================================================================
+3. NARRATION AND SCRIPT
+====================================================================
+Written and voiced for this channel. Hinglish narration, English on-screen
+text. Sanskrit/Prakrit terms are transliterated without diacritics on
+screen (Aryabhata, Aryabhatiya, yuga, jya) to stay legible at 1080p.
+
+====================================================================
+4. LICENCE COMPLIANCE CHECK
+====================================================================
+- Attribution for every CC BY / CC BY-SA image given with author, licence
+  and source link: yes (this file + video description).
+- Share-alike: the video is not a "remix" that relicenses the images into
+  a new standalone work, but because the plates are adaptations, the video
+  description states that the adapted stills remain under their source
+  licences and names each one. No claim of ownership is made over them.
+- CC0 item (celestial globe): credited anyway, as good practice.
+- No NASA/ESA public-domain content this episode (unlike EP61) — nothing
+  to credit under that heading.
+- No on-screen credits anywhere in the video (channel rule): confirmed.
+- Music attribution appears in the description and in the pinned comment.
+
+====================================================================
+5. QUICK COPY BLOCK (paste into the YouTube description)
+====================================================================
+IMAGE CREDITS
+Mughal-period astrolabe — Rohini, CC BY-SA 3.0
+Persian astrolabe — Jacopo188, CC BY-SA 3.0
+Full Moon — Gregory H. Revera, CC BY-SA 3.0
+Total solar eclipse 2017 — Bernd Thaller, CC BY 2.0
+Solar eclipse 2024 — Jim Vajda, CC BY 2.0
+Konark Sun Temple wheel — Joydeep, CC BY-SA 4.0
+Nadivalaya Yantra, Jaipur — Jakub Hałun, CC BY-SA 4.0
+Vrihat Samrat Yantra, Jaipur — Sujay25, CC BY-SA 3.0
+Vedh Shala, Ujjain — Bernard Gagnon, CC BY-SA 3.0
+1399 CE Sanskrit manuscript — Ms Sarah Welch, CC BY-SA 4.0
+Brass celestial globe, The Met — James Wilson, CC0
+All images cropped and adapted for this video; each remains under the
+licence shown. Full links are in the pinned comment.
+
+MUSIC
+"Lightless Dawn", "Long Road Ahead" — Kevin MacLeod (incompetech.com),
+CC BY 4.0.

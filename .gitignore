@@ -1,0 +1,9 @@
+# working caches — never commit
+.cache/
+seg_master/
+seg_short/
+*.tmp
+.DS_Store
+# large derivations that can be rebuilt from the master
+*_720p.mp4
+*_mirror*.mp4

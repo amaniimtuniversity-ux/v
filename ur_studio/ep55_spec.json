@@ -1,0 +1,517 @@
+{
+ "ep": 55,
+ "title": "The N1: The Rocket That Never Worked",
+ "tagline": "3 July 1969 \u2014 the largest non-nuclear blast in history",
+ "cta": "Thirty engines \u2014 thinking ahead, or a warning? Tell us below.",
+ "outro_sub": "Full credits and sources are in the description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep55",
+ "music": "/home/user/.cache/ep55/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 9.0,
+ "outro": 30.0,
+ "gap": 4.2,
+ "out": "/home/user/ep55_n1.mp4",
+ "short_prefix": "/home/user/ep55_short",
+ "short_chapters": [
+  "S00",
+  "S04",
+  "S07"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "audio": "/home/user/.cache/ep55/audio/S00.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep55/img/n1_kh8.jpg",
+     "caption": "3 July 1969. Baikonur. A 105-metre rocket lifts off.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "105 m",
+      "the tallest rocket ever to fly"
+     ],
+     "dim": 0.95,
+     "crop": [
+      0,
+      182,
+      1974,
+      1460
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep55/img/n1_mockup.jpg",
+     "caption": "Thirty seconds later it is falling back onto the pad.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep55/img/pad110.jpg",
+     "caption": "The pad is gone. The largest non-nuclear blast on record.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      300,
+      300,
+      1900,
+      1500
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "audio": "/home/user/.cache/ep55/audio/S01.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep55/img/n1_kh8.jpg",
+     "caption": "Seventeen metres across. No rocket had ever been built this wide.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      520,
+      560,
+      1300,
+      1340
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep55/img/n1_mockup.jpg",
+     "caption": "Thirty engines on the first stage. Saturn V had five.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "30 engines",
+      "vs 5 on Saturn V"
+     ],
+     "dim": 0.95,
+     "crop": [
+      0,
+      150,
+      1343,
+      1700
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep55/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep55/img/nk33.jpg",
+     "caption": "One small engine instead of one huge one.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      0,
+      900,
+      1602,
+      2400
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep55/img/n1_kh8.jpg",
+     "caption": "A hundred pipes, and one controller for all of them.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      120,
+      150,
+      1750,
+      1250
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/home/user/.cache/ep55/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep55/img/pad110.jpg",
+     "caption": "The pad was built. The test stand never was.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep55/img/n1_mockup.jpg",
+     "caption": "So every launch was also an experiment.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      200,
+      600,
+      1343,
+      2000
+     ]
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "audio": "/home/user/.cache/ep55/audio/X1.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep55/img/n1_kh8.jpg",
+     "caption": "Four attempts. Four failures.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      0,
+      182,
+      1974,
+      1460
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep55/img/nk33.jpg",
+     "caption": "None of them carried a crew.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      100,
+      700,
+      1550,
+      2100
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep55/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep55/img/n1_kh8.jpg",
+     "caption": "21 February 1969. Sixty-nine seconds, then the engines cut.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      120,
+      150,
+      1750,
+      1250
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep55/img/baik2.jpg",
+     "caption": "3 July 1969. The rocket falls back onto the pad.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep55/img/pad110.jpg",
+     "caption": "27 June 1971. Thirty-nine seconds. 23 November 1972. A hundred and seven.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      300,
+      300,
+      1900,
+      1500
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/home/user/.cache/ep55/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep55/img/nk33.jpg",
+     "caption": "Pogo. Engine reliability. No full system test.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      0,
+      900,
+      1602,
+      2400
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep55/img/baikonur.jpg",
+     "caption": "What should have failed on the ground failed in the air.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      200,
+      300,
+      2400,
+      1550
+     ]
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "audio": "/home/user/.cache/ep55/audio/X2.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep55/img/n1_mockup.jpg",
+     "caption": "A rocket the Soviet Union never admitted existed.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      0,
+      150,
+      1343,
+      1700
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep55/img/baik2.jpg",
+     "caption": "No launch reports. No photographs. No name.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      400,
+      500,
+      2200,
+      1400
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep55/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep55/img/n1_kh8.jpg",
+     "caption": "Four launches. Not one word in the news.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      0,
+      182,
+      1974,
+      1460
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep55/img/baik2.jpg",
+     "caption": "The launch table became a warehouse. The rest was scrapped.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      0,
+      600,
+      1600,
+      1468
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "audio": "/home/user/.cache/ep55/audio/S07.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep55/img/nk33.jpg",
+     "caption": "A hundred and fifty engines sat in storage for thirty years.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      100,
+      700,
+      1550,
+      2100
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep55/img/antares_launch.jpg",
+     "caption": "In 2013 they flew again, under an American rocket.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep55/img/antares_fail.jpg",
+     "caption": "In 2014 one failed. The defect was from the nineteen-sixties.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      400,
+      300,
+      2200,
+      1650
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/home/user/.cache/ep55/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep55/img/antares_launch.jpg",
+     "caption": "Falcon 9: nine engines. Falcon Heavy: twenty-seven.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      300,
+      200,
+      2300,
+      1600
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep55/img/nk33.jpg",
+     "caption": "Starship: thirty-three. The idea was never the problem.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "33 engines",
+      "on Starship\u2019s first stage"
+     ],
+     "dim": 0.95,
+     "crop": [
+      0,
+      900,
+      1602,
+      2400
+     ]
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "audio": "/home/user/.cache/ep55/audio/X3.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep55/img/n1_kh8.jpg",
+     "caption": "Its engines flew until February 2025.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      120,
+      150,
+      1750,
+      1250
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep55/img/baikonur.jpg",
+     "caption": "Fifty-six years after the rocket they were built for.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      200,
+      300,
+      2400,
+      1550
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "audio": "/home/user/.cache/ep55/audio/S09.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep55/img/baikonur.jpg",
+     "caption": "Nobody remembers the rocket that never reached the Moon.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep55/img/n1_mockup.jpg",
+     "caption": "Thirty engines: a step ahead, or a warning?",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      200,
+      600,
+      1343,
+      2000
+     ]
+    }
+   ]
+  }
+ ]
+}

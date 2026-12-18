@@ -1,0 +1,769 @@
+{
+ "ep": 54,
+ "title": "Yuri Gagarin: The First Human in Space",
+ "tagline": "12 April 1961 — 108 minutes that changed everything",
+ "cta": "What is left to be first at? Tell us in the comments.",
+ "outro_sub": "Full credits and sources are in the description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep54",
+ "music": "/home/user/.cache/ep54/music/Fluidscape.mp3",
+ "music_vol": 0.13,
+ "duck": true,
+ "lead": 8.0,
+ "outro": 24.0,
+ "gap": 3.5,
+ "out": "/home/user/.cache/ep54/ep54_src.mp4",
+ "short_prefix": "/home/user/.cache/ep54/ep54_short",
+ "short_chapters": [
+  "S00",
+  "S03",
+  "S05"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "audio": "/home/user/.cache/ep54/audio/S00.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/gag_portrait.jpg",
+     "caption": "12 April 1961. A 27-year-old sits inside a sealed sphere.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "108 min",
+      "one orbit of the Earth"
+     ],
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/vostok_rocket.jpg",
+     "caption": "Nobody had ever done this before.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/gagstart.jpg",
+     "caption": "09:07 Moscow time. The rocket leaves the pad.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/vostok_cap.jpg",
+     "caption": "One word on the radio: “Poekhali.” Let’s go.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/baikonur.jpg",
+     "caption": "108 minutes later he was the first human in space.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/gag_helsinki.jpg",
+     "caption": "And the true story was hidden for thirty years.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "audio": "/home/user/.cache/ep54/audio/S01.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/belka.jpg",
+     "caption": "Before a human, they sent dogs.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "1960",
+      "Belka and Strelka, 17 orbits"
+     ],
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/vostok_rep.jpg",
+     "caption": "Belka and Strelka came back alive.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/cosmo1963.jpg",
+     "caption": "Then a dummy called Ivan Ivanovich — shaped like a man.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/gag_portrait.jpg",
+     "caption": "One question had to be answered first:",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/vostok_cap.jpg",
+     "caption": "Can a human survive out there at all?",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/gag_helsinki.jpg",
+     "caption": "They were not sure. They chose him anyway.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "audio": "/home/user/.cache/ep54/audio/X1.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/baikonur.jpg",
+     "caption": "A pad in Kazakhstan.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/vostok_rocket.jpg",
+     "caption": "A rocket built for war.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/gagstart.jpg",
+     "caption": "And one passenger.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep54/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/gagstart.jpg",
+     "caption": "A bus, a suit, a lift. Then the capsule.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/vostok_cap.jpg",
+     "caption": "Vostok 1: a sphere, and no room to stand.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "4.7 t",
+      "the whole spacecraft"
+     ],
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/vostok_rocket.jpg",
+     "caption": "09:07. Liftoff.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/baikonur.jpg",
+     "caption": "Nineteen minutes later he was in orbit.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/gag_portrait.jpg",
+     "caption": "89 minutes per lap. 28,000 km/h.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "89 min",
+      "one orbit"
+     ],
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/gag_helsinki.jpg",
+     "caption": "“I see Earth. It is beautiful.”",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/home/user/.cache/ep54/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/vostok_cap.jpg",
+     "caption": "Here is what almost nobody knows.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/vostok_rep.jpg",
+     "caption": "Gagarin was not flying the ship.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/vostok_cap.jpg",
+     "caption": "The whole mission was automatic.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "0",
+      "controls in his hands"
+     ],
+     "dim": 0.95,
+     "crop": [
+      90,
+      130,
+      1713,
+      2210
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/gag_portrait.jpg",
+     "caption": "His manual controls were locked.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/vostok_rep.jpg",
+     "caption": "The code to unlock them was in a sealed envelope.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/cosmo1963.jpg",
+     "caption": "The engineers did not trust a human in zero gravity.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep54/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/vostok_cap.jpg",
+     "caption": "Then something went wrong.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/vostok_rep.jpg",
+     "caption": "The two halves of the ship never separated.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/vostok_rocket.jpg",
+     "caption": "The capsule began to spin — a broken kite falling.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/baikonur.jpg",
+     "caption": "400 km up, with no way to stop it.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/gag_portrait.jpg",
+     "caption": "At the last moment the joint burned through and let go.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "8–10 g",
+      "what his body had to take"
+     ],
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/vostok_cap.jpg",
+     "caption": "Then silence. He was coming down over Saratov.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "audio": "/home/user/.cache/ep54/audio/X2.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/vostok_cap.jpg",
+     "caption": "A sphere, falling.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/gag_portrait.jpg",
+     "caption": "A man, inside it.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/gag_helsinki.jpg",
+     "caption": "And seven kilometres to go.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/home/user/.cache/ep54/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/gag_helsinki.jpg",
+     "caption": "He did not land inside the capsule.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/gag_portrait.jpg",
+     "caption": "At seven kilometres he ejected, and came down by parachute.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "7 km",
+      "the height he left the ship"
+     ],
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/vostok_cap.jpg",
+     "caption": "The capsule landed separately, nearby.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/cosmo1963.jpg",
+     "caption": "Moscow told the world he rode it all the way down.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/baikonur.jpg",
+     "caption": "The rules said a record only counts if the pilot lands with the ship.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/vostok_rep.jpg",
+     "caption": "So the lie was written, and he was told to keep it.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep54/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/shepard.jpg",
+     "caption": "America had no answer ready.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/freedom7.jpg",
+     "caption": "Alan Shepard flew nineteen days later — for fifteen minutes.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/shepard.jpg",
+     "caption": "No orbit. No full lap of the planet.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/gag_portrait.jpg",
+     "caption": "Then Kennedy set a deadline the whole country had to meet.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "25 May 1961",
+      "“before this decade is out”"
+     ],
+     "dim": 0.95,
+     "crop": [
+      110,
+      74,
+      2090,
+      1418
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/vostok_rocket.jpg",
+     "caption": "One 108-minute flight — answered with the Moon.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/gag_helsinki.jpg",
+     "caption": "That is how much one orbit was worth.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "audio": "/home/user/.cache/ep54/audio/X3.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/shepard.jpg",
+     "caption": "Fifteen minutes.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/freedom7.jpg",
+     "caption": "Against 108.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/cosmo1963.jpg",
+     "caption": "And a decade of catching up.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "audio": "/home/user/.cache/ep54/audio/S07.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/gag_helsinki.jpg",
+     "caption": "He came home to a world that had changed.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/cosmo1963.jpg",
+     "caption": "Thirty countries in two years. Millions of people.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/gag_portrait.jpg",
+     "caption": "And then: never again.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/vostok_rep.jpg",
+     "caption": "He was too valuable to risk flying.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/baikonur.jpg",
+     "caption": "A hero kept on the ground.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/gagstart.jpg",
+     "caption": "27 March 1968. A routine training flight ends in a field.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "1968",
+      "a MiG-15UTI crash"
+     ],
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/home/user/.cache/ep54/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/gag_portrait.jpg",
+     "caption": "April 2026: sixty-five years later.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/gagstart.jpg",
+     "caption": "In every Russian time zone, screens showed “Poekhali” at 09:07.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/cosmo1963.jpg",
+     "caption": "And “We have landed” at 10:53 — the exact 108 minutes.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "700+",
+      "people have flown since"
+     ],
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/vostok_rocket.jpg",
+     "caption": "12 April is now the International Day of Human Space Flight.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/shepard.jpg",
+     "caption": "And on 12 April 1981 — twenty years later — the first Shuttle flew.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "12.04",
+      "a date history chose twice"
+     ],
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/gag_helsinki.jpg",
+     "caption": "One man. One capsule. One lap.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "audio": "/home/user/.cache/ep54/audio/S09.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/gag_portrait.jpg",
+     "caption": "He discovered nothing. He set no record that was already possible.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/gag_helsinki.jpg",
+     "caption": "He looked out of a window and said the Earth was beautiful.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/vostok_cap.jpg",
+     "caption": "But he proved the one thing no machine could prove.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/baikonur.jpg",
+     "caption": "That a human can go there — and come back.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/vostok_rocket.jpg",
+     "caption": "Since then: space stations, Moon landings, tourists, Mars plans.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep54/img/gag_portrait.jpg",
+     "caption": "So what is still un-done? What is left to be first at?",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  }
+ ]
+}

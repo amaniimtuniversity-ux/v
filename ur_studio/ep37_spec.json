@@ -1,0 +1,293 @@
+{
+ "ep": 37,
+ "title": [
+  "ISRO'S SCRAMJET",
+  "AIR-BREATHING ROCKETS"
+ ],
+ "tagline": "Why five seconds mattered",
+ "cta": "Next topic? Tell us in the comments.",
+ "outro_sub": "Sources, image credits and music attribution are in the description.",
+ "music": ".cache/ep37_build/raw/music.mp3",
+ "workdir": "/home/user/.cache/ep37_build",
+ "out": "ep37_isro_scramjet.mp4",
+ "short_prefix": "ep37_short",
+ "short_chapters": [
+  "S00",
+  "S03",
+  "S05"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "num": "01",
+   "title": "The Air-Breathing Idea",
+   "sub": "Oxygen from the atmosphere, not from a tank",
+   "audio": ".cache/ep37_build/audio/S00.wav",
+   "shots": [
+    {
+     "img": ".cache/ep37_build/raw/i03.jpg",
+     "caption": "Scramjet technology demonstrator on its launcher \u2014 ISRO",
+     "credit": "DOS/ISRO"
+    },
+    {
+     "img": ".cache/ep37_build/raw/n00.jpg",
+     "caption": "X-43A under NASA's B-52 wing \u2014 historical comparison, NOT ISRO",
+     "credit": "NASA/Tony Landis"
+    },
+    {
+     "img": ".cache/ep37_build/raw/i05.jpg",
+     "caption": "ATV lift-off, August 2016 \u2014 ISRO scramjet campaign",
+     "credit": "DOS/ISRO"
+    },
+    {
+     "img": ".cache/ep37_build/raw/n02.jpg",
+     "caption": "NASA B-52 carrying the X-43A, 2004 \u2014 historical comparison",
+     "credit": "NASA/Carla Thomas"
+    },
+    {
+     "img": ".cache/ep37_build/raw/i06.jpg",
+     "caption": "ATV lift-off, August 2016 \u2014 ISRO scramjet campaign",
+     "credit": "DOS/ISRO"
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "num": "02",
+   "title": "Rockets, Fuel & Oxygen",
+   "sub": "Oxidiser is heavy; atmospheric oxygen is not carried",
+   "audio": ".cache/ep37_build/audio/S01.wav",
+   "shots": [
+    {
+     "img": ".cache/ep37_build/raw/i07.jpg",
+     "caption": "ATV lift-off, August 2016 \u2014 ISRO scramjet campaign",
+     "credit": "DOS/ISRO"
+    },
+    {
+     "img": ".cache/ep37_build/raw/i03.jpg",
+     "caption": "Scramjet technology demonstrator on its launcher \u2014 ISRO",
+     "credit": "DOS/ISRO"
+    },
+    {
+     "img": ".cache/ep37_build/raw/n03.jpg",
+     "caption": "NASA B-52 in flight with the X-43A \u2014 historical comparison, NOT ISRO",
+     "credit": "NASA/Carla Thomas"
+    },
+    {
+     "img": ".cache/ep37_build/raw/i08.jpg",
+     "caption": "ATV lift-off, August 2016 \u2014 ISRO scramjet campaign",
+     "credit": "DOS/ISRO"
+    },
+    {
+     "img": ".cache/ep37_build/raw/i04.jpg",
+     "caption": "RH-560 sounding rocket lift-off, 22 July 2024 \u2014 ISRO",
+     "credit": "DOS/ISRO"
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "num": "03",
+   "title": "Ramjet vs Scramjet",
+   "sub": "Where the combustion happens is the difference",
+   "audio": ".cache/ep37_build/audio/S02.wav",
+   "shots": [
+    {
+     "img": ".cache/ep37_build/raw/n07.jpg",
+     "caption": "NASA B-52 with the X-43A, January 2004 \u2014 NOT ISRO",
+     "credit": "NASA/Tom Tschida"
+    },
+    {
+     "img": ".cache/ep37_build/raw/n06.jpg",
+     "caption": "X-43A with NASA ground crew \u2014 historical comparison",
+     "credit": "NASA/Tony Landis"
+    },
+    {
+     "img": ".cache/ep37_build/raw/n02.jpg",
+     "caption": "NASA B-52 carrying the X-43A, 2004 \u2014 historical comparison",
+     "credit": "NASA/Carla Thomas"
+    },
+    {
+     "img": ".cache/ep37_build/raw/i04.jpg",
+     "caption": "RH-560 sounding rocket lift-off, 22 July 2024 \u2014 ISRO",
+     "credit": "DOS/ISRO"
+    },
+    {
+     "img": ".cache/ep37_build/raw/i05.jpg",
+     "caption": "ATV lift-off, 2016 scramjet flight experiment \u2014 ISRO",
+     "credit": "DOS/ISRO"
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "num": "04",
+   "title": "ISRO: The 2016 Flight",
+   "sub": "28 August 2016, Sriharikota",
+   "audio": ".cache/ep37_build/audio/S03.wav",
+   "shots": [
+    {
+     "img": ".cache/ep37_build/raw/i05.jpg",
+     "caption": "ATV lift-off, 2016 scramjet flight experiment \u2014 ISRO",
+     "credit": "DOS/ISRO"
+    },
+    {
+     "img": ".cache/ep37_build/raw/i06.jpg",
+     "caption": "ATV lift-off, 2016 scramjet flight experiment \u2014 ISRO",
+     "credit": "DOS/ISRO"
+    },
+    {
+     "img": ".cache/ep37_build/raw/i07.jpg",
+     "caption": "ATV lift-off, 2016 scramjet flight experiment \u2014 ISRO",
+     "credit": "DOS/ISRO"
+    },
+    {
+     "img": ".cache/ep37_build/raw/i08.jpg",
+     "caption": "ATV lift-off, 2016 scramjet flight experiment \u2014 ISRO",
+     "credit": "DOS/ISRO"
+    },
+    {
+     "img": ".cache/ep37_build/raw/i03.jpg",
+     "caption": "Scramjet technology demonstrator on its launcher \u2014 ISRO",
+     "credit": "DOS/ISRO"
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "num": "05",
+   "title": "Why Five Seconds Matter",
+   "sub": "Supersonic ignition and flame holding",
+   "audio": ".cache/ep37_build/audio/S04.wav",
+   "shots": [
+    {
+     "img": ".cache/ep37_build/raw/i04.jpg",
+     "caption": "RH-560 sounding rocket lift-off, 22 July 2024 \u2014 ISRO",
+     "credit": "DOS/ISRO"
+    },
+    {
+     "img": ".cache/ep37_build/raw/i06.jpg",
+     "caption": "ATV lift-off, 2016 scramjet flight experiment \u2014 ISRO",
+     "credit": "DOS/ISRO"
+    },
+    {
+     "img": ".cache/ep37_build/raw/i03.jpg",
+     "caption": "Scramjet technology demonstrator on its launcher \u2014 ISRO",
+     "credit": "DOS/ISRO"
+    },
+    {
+     "img": ".cache/ep37_build/raw/n06.jpg",
+     "caption": "X-43A with NASA ground crew \u2014 historical comparison",
+     "credit": "NASA/Tony Landis"
+    },
+    {
+     "img": ".cache/ep37_build/raw/i07.jpg",
+     "caption": "ATV lift-off, 2016 scramjet flight experiment \u2014 ISRO",
+     "credit": "DOS/ISRO"
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "num": "06",
+   "title": "The July 2024 Experiment",
+   "sub": "RH-560 sounding rocket, 22 July 2024",
+   "audio": ".cache/ep37_build/audio/S05.wav",
+   "shots": [
+    {
+     "img": ".cache/ep37_build/raw/i04.jpg",
+     "caption": "RH-560 sounding rocket lift-off, 22 July 2024 \u2014 ISRO",
+     "credit": "DOS/ISRO"
+    },
+    {
+     "img": ".cache/ep37_build/raw/i06.jpg",
+     "caption": "ATV lift-off, 2016 scramjet flight experiment \u2014 ISRO",
+     "credit": "DOS/ISRO"
+    },
+    {
+     "img": ".cache/ep37_build/raw/i07.jpg",
+     "caption": "ATV lift-off, 2016 scramjet flight experiment \u2014 ISRO",
+     "credit": "DOS/ISRO"
+    },
+    {
+     "img": ".cache/ep37_build/raw/i08.jpg",
+     "caption": "ATV lift-off, 2016 scramjet flight experiment \u2014 ISRO",
+     "credit": "DOS/ISRO"
+    },
+    {
+     "img": ".cache/ep37_build/raw/i05.jpg",
+     "caption": "ATV lift-off, 2016 scramjet flight experiment \u2014 ISRO",
+     "credit": "DOS/ISRO"
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "num": "07",
+   "title": "The Road To A Practical System",
+   "sub": "Repeatability, materials and integration",
+   "audio": ".cache/ep37_build/audio/S06.wav",
+   "shots": [
+    {
+     "img": ".cache/ep37_build/raw/n00.jpg",
+     "caption": "X-43A under NASA's B-52 wing \u2014 historical comparison, NOT ISRO",
+     "credit": "NASA/Tony Landis"
+    },
+    {
+     "img": ".cache/ep37_build/raw/n07.jpg",
+     "caption": "NASA B-52 with the X-43A, January 2004 \u2014 NOT ISRO",
+     "credit": "NASA/Tom Tschida"
+    },
+    {
+     "img": ".cache/ep37_build/raw/n06.jpg",
+     "caption": "X-43A with NASA ground crew \u2014 historical comparison",
+     "credit": "NASA/Tony Landis"
+    },
+    {
+     "img": ".cache/ep37_build/raw/i03.jpg",
+     "caption": "Scramjet technology demonstrator on its launcher \u2014 ISRO",
+     "credit": "DOS/ISRO"
+    },
+    {
+     "img": ".cache/ep37_build/raw/i05.jpg",
+     "caption": "ATV lift-off, 2016 scramjet flight experiment \u2014 ISRO",
+     "credit": "DOS/ISRO"
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "num": "08",
+   "title": "Promise Without The Hype",
+   "sub": "Two flights, no readiness claim",
+   "audio": ".cache/ep37_build/audio/S07.wav",
+   "shots": [
+    {
+     "img": ".cache/ep37_build/raw/i08.jpg",
+     "caption": "ATV lift-off, 2016 scramjet flight experiment \u2014 ISRO",
+     "credit": "DOS/ISRO"
+    },
+    {
+     "img": ".cache/ep37_build/raw/i07.jpg",
+     "caption": "ATV lift-off, 2016 scramjet flight experiment \u2014 ISRO",
+     "credit": "DOS/ISRO"
+    },
+    {
+     "img": ".cache/ep37_build/raw/n02.jpg",
+     "caption": "NASA B-52 carrying the X-43A, 2004 \u2014 historical comparison",
+     "credit": "NASA/Carla Thomas"
+    },
+    {
+     "img": ".cache/ep37_build/raw/i04.jpg",
+     "caption": "RH-560 sounding rocket lift-off, 22 July 2024 \u2014 ISRO",
+     "credit": "DOS/ISRO"
+    },
+    {
+     "img": ".cache/ep37_build/raw/i05.jpg",
+     "caption": "ATV lift-off, 2016 scramjet flight experiment \u2014 ISRO",
+     "credit": "DOS/ISRO"
+    }
+   ]
+  }
+ ]
+}

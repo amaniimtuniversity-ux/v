@@ -1,0 +1,637 @@
+{
+ "ep": 50,
+ "title": "Saturn's Hexagon: The Six-Sided Storm",
+ "tagline": "A storm that has not moved in forty-five years",
+ "cta": "Which planetary mystery should we uncover next? Tell us in the comments.",
+ "outro_sub": "Image credits, sources and music attribution are in the description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/tmp/ep50",
+ "music": "/tmp/ep50/music/m.mp3",
+ "out": "/tmp/ep50_src.mp4",
+ "short_prefix": "/tmp/ep50_short",
+ "short_chapters": [
+  "S01",
+  "S08",
+  "S05"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "audio": "/tmp/ep50/audio/S00.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_hail.jpg",
+     "caption": "A six-sided storm at Saturn’s north pole. It should not be there.",
+     "credit": "Hail the hexagon — NASA / JPL-Caltech / SSI / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "30,000 km",
+      "across — two Earths"
+     ],
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_ir.jpg",
+     "caption": "Six equal sides, six corners, in the clouds of a gas giant.",
+     "credit": "Saturn north pole, infrared — NASA / JPL-Caltech / Cassini VIMS",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/saturn_hst.jpg",
+     "caption": "Saturn: a planet with no solid surface anywhere.",
+     "credit": "Saturn — NASA / ESA / Hubble",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.86
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_outline.jpg",
+     "caption": "And this shape has not moved since 1980.",
+     "credit": "North polar hexagon — NASA / JPL / Voyager",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_colour.jpg",
+     "caption": "Two poles. Two polygons. And one of them is new.",
+     "credit": "Colour change, 2012 to 2016 — NASA / JPL-Caltech / SSI",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/rings.jpg",
+     "caption": "This is where we begin.",
+     "credit": "Rings and shadow — NASA / JPL-Caltech / SSI / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.92
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "audio": "/tmp/ep50/audio/S01.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/cassini_launch.jpg",
+     "caption": "Two Voyager spacecraft passed Saturn in 1980 and 1981.",
+     "credit": "Cassini orbiter and Huygens probe — NASA / JPL",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.8
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_limb.jpg",
+     "caption": "The cameras found something nobody expected at the pole.",
+     "credit": "Hexagon on the limb — NASA / JPL-Caltech / SSI / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_outline.jpg",
+     "caption": "A hexagon — and at first it was dismissed as noise.",
+     "credit": "North polar hexagon — NASA / JPL / Voyager",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/wavy_jet.jpg",
+     "caption": "1988: Godfrey showed it is real, and tied it to a jet at 76° north.",
+     "credit": "The wavy polar jet — NASA / JPL-Caltech / SSI / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_rings.jpg",
+     "caption": "Its corners travel with the planet, yet the shape stays put.",
+     "credit": "Polar hexagon and rings — NASA / JPL-Caltech / SSI",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_hail.jpg",
+     "caption": "A storm that has not moved in forty years.",
+     "credit": "Hail the hexagon — NASA / JPL-Caltech / SSI / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.9
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "audio": "/tmp/ep50/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/saturn_crescent.jpg",
+     "caption": "Cassini arrived in 2004, seventeen years after launch.",
+     "credit": "Saturn crescent — NASA / JPL-Caltech / SSI / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.96
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/rings.jpg",
+     "caption": "Saturn’s year is 29.5 Earth years — the north was in darkness.",
+     "credit": "Rings and shadow — NASA / JPL-Caltech / SSI / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_ir.jpg",
+     "caption": "Infrared saw it anyway, in the polar night.",
+     "credit": "Saturn north pole, infrared — NASA / JPL-Caltech / Cassini VIMS",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_false.jpg",
+     "caption": "The same six sides, glowing in thermal light.",
+     "credit": "Hexagon, false colour — NASA / JPL-Caltech / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hurricane.jpg",
+     "caption": "And at the very centre: a hurricane.",
+     "credit": "Polar cyclone — NASA / JPL-Caltech / SSI / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "2,000 km",
+      "the diameter of its eye"
+     ],
+     "dim": 0.86
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_blue.jpg",
+     "caption": "The shape was one thing. The storm inside it was another.",
+     "credit": "North pole in sunlight — NASA / JPL-Caltech / SSI / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.86
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/tmp/ep50/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_red.jpg",
+     "caption": "Not a cloud, not a wall: a jet stream.",
+     "credit": "Hexagon in infrared — NASA / JPL-Caltech / Cassini VIMS",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/wavy_jet.jpg",
+     "caption": "A fast eastward current, meandering into six lobes.",
+     "credit": "The wavy polar jet — NASA / JPL-Caltech / SSI / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "~400 km/h",
+      "peak wind speed"
+     ],
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_ir.jpg",
+     "caption": "The meander is a Rossby wave — the same physics as Earth weather.",
+     "credit": "Saturn north pole, infrared — NASA / JPL-Caltech / Cassini VIMS",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_outline.jpg",
+     "caption": "Its crests are so consistent that they hold six corners.",
+     "credit": "North polar hexagon — NASA / JPL / Voyager",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_hail.jpg",
+     "caption": "Every cloud inside it is new. The pattern is not.",
+     "credit": "Hail the hexagon — NASA / JPL-Caltech / SSI / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/rings.jpg",
+     "caption": "A current, not an object.",
+     "credit": "Rings and shadow — NASA / JPL-Caltech / SSI / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.92
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/tmp/ep50/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hurricane.jpg",
+     "caption": "The eye is clear, and it is huge.",
+     "credit": "Polar cyclone — NASA / JPL-Caltech / SSI / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.86
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_ir.jpg",
+     "caption": "Around it, a wall of cloud spinning at hurricane speed.",
+     "credit": "Saturn north pole, infrared — NASA / JPL-Caltech / Cassini VIMS",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_false.jpg",
+     "caption": "Even in false colour, it reads like a terrestrial storm.",
+     "credit": "Hexagon, false colour — NASA / JPL-Caltech / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_blue.jpg",
+     "caption": "Except there is no ground under it — only gas.",
+     "credit": "North pole in sunlight — NASA / JPL-Caltech / SSI / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.86
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_rings.jpg",
+     "caption": "Cassini watched it for years.",
+     "credit": "Polar hexagon and rings — NASA / JPL-Caltech / SSI",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_hail.jpg",
+     "caption": "A hurricane at the centre of a hexagon.",
+     "credit": "Hail the hexagon — NASA / JPL-Caltech / SSI / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.9
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/tmp/ep50/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_limb.jpg",
+     "caption": "So how does a fluid make a polygon?",
+     "credit": "Hexagon on the limb — NASA / JPL-Caltech / SSI / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/rings.jpg",
+     "caption": "Take a tank, fill it with water, and spin it.",
+     "credit": "Rings and shadow — NASA / JPL-Caltech / SSI / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_false.jpg",
+     "caption": "Drive the inner and outer rings at different speeds.",
+     "credit": "Hexagon, false colour — NASA / JPL-Caltech / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_ir.jpg",
+     "caption": "The circular boundary breaks — and a polygon appears.",
+     "credit": "Saturn north pole, infrared — NASA / JPL-Caltech / Cassini VIMS",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_outline.jpg",
+     "caption": "Five sides, six sides, seven sides: it depends on the spin.",
+     "credit": "North polar hexagon — NASA / JPL / Voyager",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_hail.jpg",
+     "caption": "No mountain. No solid thing. Just rotation and shear.",
+     "credit": "Hail the hexagon — NASA / JPL-Caltech / SSI / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.9
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/tmp/ep50/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_blue.jpg",
+     "caption": "And it is not confined to one layer.",
+     "credit": "North pole in sunlight — NASA / JPL-Caltech / SSI / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.86
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_solstice.jpg",
+     "caption": "Cassini’s infrared data found the same boundary high above.",
+     "credit": "Hexagon at solstice — NASA / JPL-Caltech / Cassini VIMS",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_ir.jpg",
+     "caption": "Three hundred kilometres above the clouds, in the stratosphere.",
+     "credit": "Saturn north pole, infrared — NASA / JPL-Caltech / Cassini VIMS",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_false.jpg",
+     "caption": "Three altitude ranges, three decades of pressure, one pattern.",
+     "credit": "Hexagon, false colour — NASA / JPL-Caltech / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/wavy_jet.jpg",
+     "caption": "Cassini’s last orbits confirmed it in ultraviolet light.",
+     "credit": "The wavy polar jet — NASA / JPL-Caltech / SSI / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_limb.jpg",
+     "caption": "A structure that spans the atmosphere, not a line painted on it.",
+     "credit": "Hexagon on the limb — NASA / JPL-Caltech / SSI / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "audio": "/tmp/ep50/audio/S07.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_colour.jpg",
+     "caption": "Winter hid it in darkness; it looked blue-grey.",
+     "credit": "Colour change, 2012 to 2016 — NASA / JPL-Caltech / SSI",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_blue.jpg",
+     "caption": "Then the Sun rose over the pole.",
+     "credit": "North pole in sunlight — NASA / JPL-Caltech / SSI / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "7 years",
+      "one Saturn season"
+     ],
+     "dim": 0.86
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_solstice.jpg",
+     "caption": "By 2016 the whole region had turned golden.",
+     "credit": "Hexagon at solstice — NASA / JPL-Caltech / Cassini VIMS",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_ir.jpg",
+     "caption": "Same shape. Same winds. Different light.",
+     "credit": "Saturn north pole, infrared — NASA / JPL-Caltech / Cassini VIMS",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_hail.jpg",
+     "caption": "A season on Saturn lasts longer than a decade of ours.",
+     "credit": "Hail the hexagon — NASA / JPL-Caltech / SSI / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/rings.jpg",
+     "caption": "We watched one season of a slow-motion world.",
+     "credit": "Rings and shadow — NASA / JPL-Caltech / SSI / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.92
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/tmp/ep50/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/saturn_hst.jpg",
+     "caption": "This year, Hubble looked at the other pole.",
+     "credit": "Saturn — NASA / ESA / Hubble",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.86
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_false.jpg",
+     "caption": "And found a ten-sided storm: a decagon.",
+     "credit": "Hexagon, false colour — NASA / JPL-Caltech / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "10",
+      "sides — a decagon"
+     ],
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_outline.jpg",
+     "caption": "Sixty degrees south, riding a jet of 116 m/s.",
+     "credit": "North polar hexagon — NASA / JPL / Voyager",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/wavy_jet.jpg",
+     "caption": "Unlike the hexagon, this one is new — it formed between 2023 and 2025.",
+     "credit": "The wavy polar jet — NASA / JPL-Caltech / SSI / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_ir.jpg",
+     "caption": "A second experiment, running in parallel.",
+     "credit": "Saturn north pole, infrared — NASA / JPL-Caltech / Cassini VIMS",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_hail.jpg",
+     "caption": "Two poles, two polygons, one planet.",
+     "credit": "Hail the hexagon — NASA / JPL-Caltech / SSI / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.9
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "audio": "/tmp/ep50/audio/S09.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/juno_pole.jpg",
+     "caption": "Jupiter’s pole has eight cyclones and no hexagon.",
+     "credit": "Jupiter's north pole — NASA / JPL-Caltech / SwRI / MSSS / Juno",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.96
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/juno_cyclones.jpg",
+     "caption": "Every giant planet runs its own polar experiment.",
+     "credit": "Jupiter's cyclones — NASA / JPL-Caltech / SwRI / MSSS / Juno",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.96
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/saturn_rings_bw.jpg",
+     "caption": "Saturn is a laboratory thirty thousand kilometres wide.",
+     "credit": "Saturn and rings — NASA / JPL-Caltech / SSI / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_limb.jpg",
+     "caption": "What we reproduce in a tank, it does on its own.",
+     "credit": "Hexagon on the limb — NASA / JPL-Caltech / SSI / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/hex_hail.jpg",
+     "caption": "And we still cannot predict what shape it will choose next.",
+     "credit": "Hail the hexagon — NASA / JPL-Caltech / SSI / Cassini",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep50/img/saturn_hst.jpg",
+     "caption": "Which planetary mystery should we take on next? Tell us below.",
+     "credit": "Saturn — NASA / ESA / Hubble",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.86
+    }
+   ]
+  }
+ ],
+ "gap": 2.5,
+ "lead": 6.0
+}

@@ -1,0 +1,478 @@
+Standing user update for Episode36 onward:
+All authored on-screen text English; only narration Hinglish, selected voice-00.
+User flagged endcard screenshot uploads/image-7.png: show endcard properly, otherwise omit it. Do not retain empty WATCH ANOTHER / NEXT DISCOVERY boxes without usable linked content. Preferred implementation: clean full-frame outro with logo and readable English call to comment suggesting the next video topic; keep text inside safe margins. No player controls baked into video. Do not reuse screenshot as artwork.
+User explicitly permits asking viewers in comments which topic the next video should cover.
+Episode36 chosen topic: India's Space Sector Revolution: IN-SPACe & The Private Space Boom. Fresh versus Episodes1–35; distinguish policy/authorization/business ecosystem from Episode27 SpaceX and Episode26 spaceflight history.
+User approved deleting Episode35 main MP4 and three Shorts via storage36=yes; preserve thumbnail, kits, credits, sources and notes.
+
+Episode 38 COMPLETE — Saturn V engineering/Apollo/Skylab, 24 Nov 2026. Main ep38_saturn_v.mp4 and ep38_short1–3.mp4 retained. Add Saturn V to completed-topic duplicate registry. Music used: Lost Frontier (USUAN1300039) and Dark Fog (USUAN1300031), Kevin MacLeod, CC BY 3.0; never reuse in later episodes. Clean comment-prompt outro, selected voice-00 Hinglish narration and English screen text retained. Ep37 main+3Shorts deleted with explicit user approval; supports safe.
+
+Episode38 REBUILT at user request after accidental deletion. Retain new ep38_saturn_v.mp4 and3Shorts. Episode39 Space Shuttle ON HOLD, not completed. Ask permission again before deleting restored Episode38 videos. Narration text and compressed speech backups now preserved in ep38_production_notes.
+
+Episode39 COMPLETE: The Space Shuttle: America's Reusable Spaceplane. Add dedicated Shuttle topic to completed duplicate registry. User reconfirmed backup then explicitly authorized deletion of restored Episode38 main+3Shorts; executed, all supports/audio backups safe. Retain ep39_space_shuttle.mp4 and ep39_short1–3.mp4. New music exclusions: Atlantean Twilight USUAN1100322 / Evening Fall(Harp)USUAN1100236 / Eternal Terminal USUAN1700047, KevinMacLeod. All standard voice/text/photo/outro requirements retained. Ask permission before deleting Episode39 media.
+
+Episode40 COMPLETE: Pluto / New Horizons dedicated journey. Add to completed-topic duplicate registry. User confirmed backup and approved deletion of Episode39 main+3Shorts only; executed, supports safe. Retain ep40_pluto.mp4 and ep40_short1–3.mp4. Music new exclusion:Ambiment,KevinMacLeod,USUAN1100630. LongNoteOne researched but unused. Voice00Hinglish,English authored text,real camera photos/science imagery,clean CTAoutro retained. Narration text and compressed audio backups in ep40_production_notes. Ask new permission before deleting Episode40 media.
+
+
+Episode41 COMPLETE — The Mars Sample Return: Bringing Mars Home. Add to completed-topic duplicate registry; distinct from Episode8 Perseverance general mission overview. Retain ep41_mars_sample_return.mp4 and ep41_short1–3.mp4, thumbnail, kits, sources, exact narration and Opus backups. Music exclusion: Peace of Mind, Kevin MacLeod, USUAN1200099; no reuse. Voice00 Hinglish narration, English screen text, real photographic/ground-test visuals, clean 12-second CTA outro. Status snapshot 24 Nov 2026 distinguishes historical NASA/ESA architecture and November 2026 PSRA strategy assessment; no confirmed flight commitment or return date. Ask explicit user permission before deleting Episode41 main and Shorts.
+
+BRAND UPGRADE (24 Nov 2026, user request): channel logo must open and close every video and be more attractive overall. New reusable build system: /home/user/ur_studio (brand.py, build_ep.py, episode spec JSON) plus /home/user/unseen_reality_logo.png. Standard look now: 5-second animated UR logo opener with amber halo, logo watermark on every card, two-column 16:9 photo cards (large framed photo left, chapter tag + caption + credit + "archival, not live footage" note right), 0.45s crossfades, ghost chapter numerals, and a pulsing 12-second logo outro with the comment prompt. Shorts use a vertical variant with a 1.2-second logo opener, clear bottom safe area and a short logo outro. Episode 37 rebuilt with this look (ep37_isro_scramjet.mp4 and ep37_short1-3.mp4). Original runtime, facts, image credits and music exclusion unchanged. Episode 36's four MP4s were deleted with the user's permission (storage/videos removal) to make room; Episode 36 kits, credits, narration and QA records retained. User will supply the Episode 43 topic next.
+
+EPISODE 41 REBUILT (24 Nov 2026, user request) with the new logo branding: ep41_mars_sample_return.mp4 (506.20 s) and ep41_short1-3.mp4 restored. Narration reused unchanged from the archived voice-00 Opus backups; same facts, image policy and music exclusion (Peace of Mind USUAN1200099). Episode 37's four MP4s were deleted with the user's explicit permission (option chosen in chat) to free space; Ep37 kits, credits, narration text, upload kit and QA records retained, and its build spec remains at ur_studio/ep37_spec.json for a later re-render. Workspace after this rebuild: about 113 MB of the 128 MiB limit. User will supply the Episode 43 topic next.
+
+EPISODE 43 COMPLETE — The ISS: 25 Years of Humans in Space (24 Nov 2026). New topic: add ISS / International Space Station to the completed-topic duplicate registry; distinct from earlier episodes (no prior dedicated ISS episode). Deliverables: ep43_iss_25_years.mp4 (402.52 s) + ep43_short1-3.mp4 + ep43_thumbnail.png + kits, credits, fact-check, narration text. New music exclusions: Penumbra (USUAN1200105) and Interloper (USUAN1100401), Kevin MacLeod, CC BY 3.0 — never reuse. Voice-00 Hinglish narration, English screen text, logo opener/outro, real NASA photography only (22 images with NASA IDs). Status snapshot 24 Nov 2026: 25-year milestone was 2 Nov 2025; deorbit plan per GAO-26-107805 (2027 decision open, final burn end-2030/early-2031, Point Nemo candidate). Episode 41's four MP4s deleted with explicit user approval (ep41storage=yes in chat); Ep41 kits, narration, credits, QA and ur_studio/ep41_spec.json retained. Workspace ~109 MB of 128 MiB. Ask permission before deleting Episode 43 media.
+
+EPISODE 44 COMPLETE — China's Tiangong: The Space Station That Ignored the World (24 Nov 2026). Duplicate check: no prior Tiangong / China Space Station / CMSA episode; distinct from Ep43 (ISS). Deliverables: ep44_tiangong.mp4 (448.28 s) + ep44_short1-3.mp4 + ep44_thumbnail.png + upload kit, shorts kit, credits, fact-check, narration text, timestamps. New music exclusions (never reuse): Virtutes Instrumenti (USUAN1100801), Deliberate Thought (USUAN1100261), Ouroboros (USUAN1400007) — Kevin MacLeod, CC BY 3.0. Image sourcing change: Chinese programme photography comes from Wikimedia Commons files with API-verified CC BY 4.0 / CC BY 3.0 / CC BY-SA 3.0-4.0 / CC0 licences (CMSEO, China News Service, BugWarp, Donatiello, Shujianyang, Gmandian, Johnson Lau/Tksteven); CG renders and watermarked news stills rejected; ground-test/mockup photos labelled on-card via new optional spec "note" field in brand.photo_card. Episode 43's four MP4s deleted per user instruction to keep the workspace free; Ep43 kits, thumbnail, narration, credits, QA and spec retained. Workspace ~116 MB of 128 MiB. Ask permission before deleting Episode 44 media.
+
+EPISODE 45 COMPLETE — DART: Defending Earth from Asteroids (24 Nov 2026). Duplicate check: no prior DART / Dimorphos / planetary-defence episode. Deliverables: ep45_dart.mp4 (415.32 s) + ep45_short1-3.mp4 + ep45_thumbnail.png + kits, credits, fact-check, narration, timestamps. NEW STANDARD: animation pipeline ur_studio/motion.py is now the default look (spec flag "motion": true) — layered parallax photo motion, sliding text, growing rule, animated stat cards, chapter progress bar, animated chapter cards, rotating xfade transitions. brand.photo_card takes optional "note"; spec shots accept optional "note" and "stat": [value, label]. Render cost ~19 s per shot at 1080p; do NOT add ffmpeg noise/grain filter (it OOMs the 2 GB box at 1080p with multiple layers), and use -preset veryfast for motion intermediates. New music exclusions (never reuse): Space 1990-B, Meditation Impromptu 01 (USUAN1100163), Long Road Ahead — Kevin MacLeod, CC BY 3.0. Image note: Wikimedia Commons rate-limits hard (HTTP 429) after a burst; pace downloads ~10 s apart and prefer the /thumb/ URLs. Episode 44's four MP4s deleted per user instruction. Workspace ~100 MB of 128 MiB. Ask permission before deleting Episode 45 media.
+EPISODE 46 COMPLETE — Gaia: Mapping the Milky Way (24 Nov 2026). Duplicate check: no prior Gaia / astrometry / Milky Way-structure episode; distinct from all earlier spaceflight and planetary episodes. Deliverables: ep46_gaia.mp4 (367.32 s, 34.5 MB, 1080p30, -16.2 LUFS/-1.6 dBTP) + ep46_short1-3.mp4 (47.07/48.03/48.99 s, 1080x1920) + ep46_thumbnail.png + upload kit, shorts kit, credits, fact-check, narration text, timestamps, music_tracks.json, ur_studio/ep46_spec.json. NEW FORMAT (user request): no chapter cards, no chapter titles/kickers/numerals on screen, no slide-like framing — every one of the 40 shots is a full-frame animated hero shot (motion.py hero_layers/render_hero_shot: 1.30x overscan photo motion, gradient scrim, sliding caption, growing rule, animated stat panel, progress bar, logo watermark). Implemented via new spec flags "chapter_cards": false + per-shot "type": "hero" and no "kicker". Renderer fixes this episode: hero stat value auto-fits panel width, caption wrap 0.52w when a stat panel is present, portrait stat panel moved to top third, portrait stat label wraps to panel width. Image sourcing: Wikimedia Commons was returning HTTP 429 on every /thumb/ URL — workaround that worked is https://commons.wikimedia.org/wiki/Special:FilePath/<File_name>?width=1900 (server-side resize, no 429) plus the ESO CDN https://cdn.eso.org/images/large/<id>.jpg for ESO material; use Image.MAX_IMAGE_PIXELS=None because several ESO panoramas are 400 MP. Do NOT use potw2131a via the ESO CDN (OOMs the box). Sandbox note: this image has no system ffmpeg — reinstall with `pip install imageio-ffmpeg` and keep the shims in ur_studio/bin (ffmpeg wrapper + duration-only ffprobe). NEW music exclusion (never reuse): "Floating Cities", Kevin MacLeod, CC BY 4.0. Master had to be re-encoded at crf 34 (and Shorts at crf 32) after mastering at crf 27/28 to stay under the storage cap — star fields are expensive; budget ~1.5 Mbps target for space episodes. Known editorial note: segment S06 speaks "yaani is video ke nau din baad" while the upload date is 8 days before the 2 Dec 2026 DR4 release; disclose or re-record S06 if exact. Workspace 103 MB of 128 MiB. Ask permission before deleting Episode 46 media.
+EPISODE 47 COMPLETE — The Cosmic Microwave Background: The Big Bang's Afterglow (24 Nov 2026). Duplicate check: no prior CMB / early-universe cosmology episode; registry had no cosmology subject at all. Runtime 614.07 s (10:14) as requested. Deliverables: ep47_cmb.mp4 (52.6 MB) + ep47_short1-3.mp4 (49.27/53.77/56.67 s) + ep47_thumbnail.png + upload kit, shorts kit, credits, fact-check, duplicate check, narration text, timestamps, music_tracks.json, ur_studio/ep47_spec.json. FORMAT: same as EP46 — no chapter cards, no chapter titles/kickers/numerals on screen, all 60 shots full-frame animated hero shots, 11 invisible narration beats. RENDERER ADDITIONS (keep): hero_layers accepts optional per-shot "dim" (brightness factor) for daylight archive photos — spec shots carry "dim"; bottom/left scrim strengthened; credit lines now wrap to the caption width so they cannot slide under the stat panel; build_ep.py supports REUSE_SEGMENTS=1 to reuse cached chapter segments newer than their narration file (cut a re-render from ~35 min to ~7 min). IMAGE POLICY: Planck/WMAP all-sky maps are treated as real observation products (labeled "All-sky map from real observations — false colour"), while labelled diagrams, artist illustrations and 3D renders were rejected (COBE diagram, WMAP illustration, Simons Observatory render). NEW music exclusion (never reuse): "Dreams Become Real", Kevin MacLeod, CC BY 4.0 (looped to a 640 s bed). STORAGE: EP46's four MP4s were deleted with explicit user approval (ep46storage=delete); EP46 thumbnail, kits, credits, narration and spec retained for re-render. Workspace 121 MB of 128 MiB — the cap is now the binding constraint; before the next episode either delete an older episode's MP4s with permission or render leaner (master crf 36 ≈ 0.7 Mbps, Shorts crf 34). Ask permission before deleting Episode 47 media. Status snapshot used: Simons Observatory fully online (~98,000 detectors) as of Nov 2026; CMB-S4 US support ended July 2025; LiteBIRD launch aimed at JFY2036; ACT DR6 H0=68.22, SPT-3G D1 H0=66.66; r<0.036; birefringence ~0.3° is a hint, not a discovery.
+EPISODE 48 COMPLETE — Gamma-Ray Bursts: The Universe's Biggest Explosions (24 Nov 2026). Duplicate check: no prior GRB / kilonova / multi-messenger episode. Runtime 497.62 s (8:17), 10 invisible beats, 60 full-frame hero shots, no chapter cards or labels. Deliverables: ep48_grb.mp4 (31.4 MB) + ep48_short1-3.mp4 (49.57/51.55/50.27 s) + ep48_thumbnail.png + upload kit, shorts kit, credits, fact-check, duplicate check, narration text, timestamps, ur_studio/ep48_spec.json. NEW music exclusion (never reuse): "Volatile Reaction", Kevin MacLeod, CC BY 4.0. IMAGE POLICY resolved for GRBs: no artist impressions at all — the episode uses real afterglow frames (ESO GRB 030329 / GRB 050724), the real kilonova AT 2017gfo data, Vela SNR, Cas A, the Compton GRO photo from STS-37, and observatory photography for MAGIC/HESS/LST-1/ATCA/Gemini/VLT; rejected the Simonnet Swift illustration, kilonova and Einstein Probe illustrations, LHAASO scale models, and sub-500px thumbnails. RENDERER: per-shot "crop" is now passed through mk_spec into hero_layers (used to trim inset panel columns on ESO/Hubble figures) — keep this. Status snapshot: GRB 221009A (BOAT) still the record-holder; 18 TeV photon and ionospheric effect published; the Nov 2026 CSES-01/HEPP-H ~2 MeV bump + ~40 MeV line is an interpretation, not a detection; Simons-era rates: Fermi/GBM ~238 bursts/yr (3,800+ in 16 yrs), Swift/BAT ~79/yr; SVOM first GRB results 2026; CTAO LST-1 followed the BOAT for 20 days. STORAGE: EP47's four MP4s deleted with explicit user approval (ep47storage=delete). Workspace 99 MB of 128 MiB. Ask permission before deleting Episode 48 media.
+EPISODE 49 COMPLETE — Quasars: The Brightest Objects in the Universe (24 Nov 2026). Duplicate check: no prior quasar/AGN episode. Runtime 390.42 s (6:30), 10 invisible beats, 60 full-frame hero shots. Deliverables: ep49_quasar.mp4 (24.6 MB) + ep49_short1-3.mp4 (39.71/48.99/44.51 s) + ep49_thumbnail.png + upload kit, shorts kit, credits, fact-check, duplicate check, narration, timestamps, ur_studio/ep49_spec.json. NEW music exclusion (never reuse): "Crypto", Kevin MacLeod, CC BY 4.0. VOICE: voice-00 remains the series voice — the user explicitly asked to keep it when the tool auto-assigned another. RENDERER FIX: brand.title_block() word-wraps + autofits the opener title and vertically centres the whole stack; the CTA on the end card wraps too. EP46/47/48 were rendered before this fix (their openers show the title one letter per line). STAT CARDS: motion.hero_layers expects stat=(value,label), not a string. SHORTS PIPELINE: build_ep's vertical xfade pass OOMs on the 2 GB box — render the six shots per Short and concat with -c copy (/tmp/ep49/mk_shorts.py pattern). FACTS SNAPSHOT: 3C 273 z=0.158 (Schmidt 1963); J0529-4351 ~500 trillion Lsun, ~400 Msun/yr (2024); TON 618 ~40 billion Msun; Euclid J1504+6252 z=8.129, 630 Myr after Big Bang, 3.6e8 Msun, lambda_Edd 0.12-0.44 (Wolf et al., A&A 715 A356, 24 Nov 2026) — mass is a single-epoch estimate ±0.43 dex; EMBER little red dot z=10.36 (ApJL 2025). STORAGE: EP48's four MP4s deleted with explicit user approval; EP48 text deliverables + spec retained (re-render available with the fixed opener). Workspace 94 MB of 128 MiB. Ask permission before deleting Episode 49 media.
+EPISODE 50 COMPLETE — Saturn's Hexagon: The Six-Sided Storm (24 Nov 2026). Duplicate check: no prior Saturn/gas-giant/planetary-storm episode. Runtime 378.54 s (6:18) — SHORT OF THE ~10 MIN TARGET; five extra beats are specified in EP50_COMPLETION_RECORD.txt and can be recorded next turn (speech cap is 10 clips/user turn). 60 hero shots, 10 beats. Deliverables: ep50_hexagon.mp4 (34.3 MB, crf 31 = 0.72 Mbit/s, the highest bitrate of the series so far), ep50_short1-3.mp4 (40.99/40.99/41.60 s), ep50_thumbnail.png, upload kit, shorts kit, credits, fact-check, duplicate check, narration, timestamps, ur_studio/ep50_spec.json. NEW music exclusion (never reuse): "Ossuary 6 - Air", Kevin MacLeod, CC BY 4.0. QUALITY PLAYBOOK (apply to every future episode): (1) resample any source still below 2200 px to 2200 px with Lanczos + one UnsharpMask(1.7, 95%, 2) pass in the stills pipeline BEFORE rendering — never with an ffmpeg filter; (2) master at crf 30-31 / preset medium while storage allows; (3) keep thumbnails as JPEG q95. STORAGE POLICY CHANGE: EP01-EP48 thumbnails were converted from PNG to JPEG q95 with user approval (45 MB -> 4 MB); only EP49/EP50 thumbnails remain PNG. STORAGE: EP49's four MP4s deleted with user approval. Workspace 77 MB of 128 MiB after EP50. Ask permission before deleting Episode 50 media. FACTS SNAPSHOT: hexagon found by Voyager 1980/81, ~30,000 km, 78N, jet ~100-120 m/s, Godfrey 1988, Allison 1990 Rossby wave, Aguiar 2010 tank experiment, Fletcher 2018 stratospheric hexagon ~300 km above clouds, Cassini polar cyclone eye ~2,000 km; NEW 2026: Hubble Aug-2025 images reveal a 10-sided decagon at 60.5S in Science Advances (doi 10.1126/sciadv.aee4251).
+EPISODE 51 COMPLETE — ʻOumuamua: The First Interstellar Visitor (24 Nov 2026). Duplicate check: no prior interstellar-object / ʻOumuamua / Borisov / 3I/ATLAS episode in EP01–EP50. RUNTIME 621.20 s (10:21) — the user's explicit "10+ min" requirement is met for the first time since EP47. Deliverables: ep51_oumuamua.mp4 (56.0 MB, crf 31, −16.2 LUFS / −1.7 dBTP / LRA 2.6), ep51_short1–3.mp4 (61.79 / 52.51 / 55.39 s, 1080×1920, crf 32), ep51_thumbnail.png (Hubble 3I/ATLAS blue panel, 1280×720), ep51_youtube_upload_kit.txt, ep51_shorts_reels_kit.txt, EP51_CREDITS_AND_LICENSES.txt, ep51_fact_check_and_sources.txt (12 sourced entries), ep51_duplicate_check.txt, ep51_production_notes/NARRATION_HINGLISH_voice00.txt + CHAPTER_TIMESTAMPS.json, ur_studio/ep51_spec.json. FORMAT: 69 full-frame animated hero shots, 13 chapters (10 narrated + 3 music-only 18 s interludes), no chapter cards/labels/numerals, 7 s lead, 20 s end card on a question. NEW music exclusion (never reuse): "Dark Times", Kevin MacLeod, CC BY 4.0. RENDER LESSONS (important, this build failed five times): (1) /tmp is a 992 MB tmpfs on this box and fills at ~700 MB — render into /home/user/.cache/<ep>/ instead (20 GB root volume, excluded from workspace snapshots); (2) a 6-input xfade filter graph OOMs a 2 GB box — chapter joins are now a stream-copy concat and each chapter's narration gap is padded by (shots−1)×0.45 s to keep A/V lock; (3) hero_layers now caps the overscan canvas at 2.2 MP (BUDGET in motion.py) because 4.2 MP canvases with five RGBA layers were dying; (4) cached shot clips are re-rendered when ffprobe reports duration < 1 s — a SIGKILLed run leaves zero-duration MP4s that otherwise poison a resume; (5) render the master with `build_ep.py <spec> master` and the Shorts with the mk_shorts.py pattern, and drive it from a retry loop. STORAGE: EP50's four MP4s were deleted earlier this session with explicit user approval. Workspace 104 MB of 128 MiB — the master is 56 MB, so free space must be checked before the next episode. Ask permission before deleting Episode 51 media. FACTS SNAPSHOT: 1I/ʻOumuamua found 19 Oct 2017 by Pan-STARRS1 (Haleakalā), e≈1.2, v∞≈26 km/s, q=0.256 au, ~10:1 elongation, 7.3 h spin, 100–400 m, no coma, non-grav acceleration ~5×10⁻⁶ m/s² (Micheli et al. 2018, Nature 559, 223); hypotheses: undetected outgassing, H₂ iceberg (Seligman & Laughlin 2020), N₂ iceberg (Desch & Jackson 2021), lightsail (Bialy & Loeb 2018, not supported) — no artificial signature ever detected. 2I/Borisov found 30 Aug 2019 by Gennady Borisov; Hubble CO detection (Guzik et al. 2020). 3I/ATLAS found 1 Jul 2025 by ATLAS Río Hurtado, e≈6.14, 58 km/s, retrograde ~175°, q=1.36 au on 29 Oct 2025, closest to Earth 19 Dec 2025, CO₂/H₂O≈7.6 (JWST), first methane in an ISO, VLT cyanide, HET iron/nickel, Tianma water/CO; D/H≈0.98 % → model age 10–12 Gyr (Cordiner et al., Nature, 22 Jun 2026); nucleus 2.17–2.24 km, albedo 0.053 (Bolin & Delbo 2026, MNRAS). Future: Rubin LSST ≈15 ISOs/decade, ESA Comet Interceptor launch 2029.
+EPISODE 52 COMPLETE — The Kuiper Belt: The Frozen Frontier (24 Nov 2026). Duplicate check: no prior Kuiper Belt / trans-Neptunian episode; the nearest neighbour is EP40 (Pluto/New Horizons flyby), which is a single-world film, so EP52 treats Pluto only as one resident among many. RUNTIME 657.84 s (10:58) — the user's 10+ minute rule is met. Deliverables: ep52_kuiper_belt.mp4 (63.2 MB, crf 31, −16.2 LUFS / −1.5 dBTP / LRA 3.1), ep52_short1–3.mp4 (52.20 / 56.60 / 52.20 s, 1080×1920, crf 32), ep52_thumbnail.png (1280×720, Arrokoth panel), ep52_youtube_upload_kit.txt, ep52_shorts_reels_kit.txt, EP52_CREDITS_AND_LICENSES.txt, ep52_fact_check_and_sources.txt, ep52_duplicate_check.txt, ep52_production_notes/NARRATION_HINGLISH_voice00.txt + CHAPTER_TIMESTAMPS.json, ur_studio/ep52_spec.json. FORMAT: 69 full-frame animated hero shots, 13 chapters (10 narrated + 3 music-only 18 s interludes), 13 real archival sources, no chapter cards/labels/numerals, 7 s lead, 20 s question end card. NEW music exclusion (never reuse): "Ice Flow", Kevin MacLeod, CC BY 4.0. IMAGE POLICY NOTES: published Hubble frames of Eris/Dysnomia, Makemake+MK 2 and Haumea are small, noisy and carry their own lettering — the spec's per-shot "crop" is used to cut the sky only (Makemake: right panel; Haumea: centre; Eris: centre). NOIRLab/Rubin and Subaru photography is CC BY 4.0 and credited per photographer. NEWS SNAPSHOT: 2026 ED138, found 13 Oct 2026 by Matthew Holman (CfA) with the "pointdexter" linking code, announced 27 Oct 2026 (MPEC 2026-U85); ~46 AU, a=43.09 AU, e=0.139, i=24.4°, period ~282 yr, H_V=3.19 → 612–1,530 km (612–968 most likely), among the ten brightest known TNOs, near the Galactic plane and far south, DECam archive to 2016 and (not yet peer-reviewed) plate precovery to 1937; Rubin LSST began June 2026, 11,000 new asteroids and ~380 new TNOs reported by April 2026. Other facts used: 1992 QB1 found 30 Aug 1992 by Jewitt & Luu; belt classes cold ~75,000 / hot ~120,000 / resonant ~55,000 objects >100 km, mass ≈0.05–0.2 Earth masses; Arrokoth flyby 1 Jan 2019, 36 km contact binary formed by pebble-cloud collapse (Stern et al. 2019; McKinnon et al. 2020); Haumea ring (Ortiz et al. 2017), Quaoar ring (Morgado et al. 2023); New Horizons ~10 billion km out, woke 23 June 2026 after 321 days, dust seen past ~55 AU, leaves the belt 2028–29, no third flyby target as of Oct 2026. STORAGE: EP51's four MP4s were deleted this turn with explicit user approval (option "EP51 ke 4 MP4 delete karo"); EP51 spec/text retained for re-render. Workspace 114 MB of 128 MiB — the cap is the binding constraint again; before EP53 delete an older episode's media with permission or render leaner (master crf 34–36, Shorts crf 34). Ask permission before deleting Episode 52 media.
+EPISODE 53 COMPLETE — Sputnik: The Satellite That Started It All (24 Nov 2026). Duplicate check: no prior Sputnik / first-satellite / R-7 / Sputnik-crisis / Vanguard / Explorer 1 episode; EP53 is the series' first history-of-spaceflight film built on a single object (1957–58). RUNTIME 641.90 s (10:42). Deliverables: ep53_sputnik.mp4 (57.3 MB, crf 31, −16.4 LUFS / −1.3 dBTP / LRA 12.3), ep53_short1–3.mp4 (53.43 / 52.60 / 52.60 s, 1080×1920, crf 32), ep53_thumbnail.png, ep53_youtube_upload_kit.txt, ep53_shorts_reels_kit.txt, EP53_CREDITS_AND_LICENSES.txt, ep53_fact_check_and_sources.txt, ep53_duplicate_check.txt, ep53_production_notes/NARRATION_HINGLISH_voice00.txt + CHAPTER_TIMESTAMPS.json, ur_studio/ep53_spec.json. NEW STANDING RULES FROM THE CLIENT THIS EPISODE (apply to all future episodes): (1) NO credits and no "archival photograph" note on screen — motion.hero_layers now renders nothing when credit/note are empty strings, all credits go in the description; (2) MUSIC LOWER — spec music_vol 0.13 (was 0.20) plus sidechain ducking under the narration, implemented in build_ep.py (spec flag "duck": true, sidechaincompress threshold 0.045 ratio 7 attack 20 release 420); music-only interludes get an automatic volume lift (remix.py pattern: volume expression with 1.5 s ramps) because ducked-only interludes measured −33 to −38 LUFS, i.e. dead air — after the fix they sit at −23.5 to −27.7 LUFS; (3) RETENTION WRITING — cold open with stakes in 20 s, one explicit promise that pays off mid-video, a myth-buster reframe, 7-shot opening chapter for faster cuts, every chapter ends on a line that forces the next, closing question with NO next-episode tease (client chose "no tease"). NEW music exclusion (never reuse): "Almost in F", Kevin MacLeod, CC BY 4.0. FACTS SNAPSHOT: Sputnik 1 = PS-1, 58 cm, 83.6 kg, 20.005/40.002 MHz, 215×939 km, 65.1°, 96.2 min, 1,440 orbits, 21 days transmitting, re-entered 4 Jan 1958; built by OKB-1 (Korolev) as spare payload on an R-7 ICBM test; Vanguard TV-3 exploded 6 Dec 1957 ("Kaputnik"); Explorer 1 31 Jan 1958 found the Van Allen belts; NASA operational 1 Oct 1958, ARPA Feb 1958, NDEA 1958; Sputnik 2/Laika 3 Nov 1957. All Sputnik spheres on screen are museum replicas — no flight hardware survives. STORAGE: EP52's four MP4s deleted this turn with explicit user approval; EP52 spec/text retained. Workspace 107 MB of 128 MiB. Ask permission before deleting Episode 53 media.
+EPISODE 54 COMPLETE — Yuri Gagarin: The First Human in Space (24 Nov 2026). Duplicate check: no prior Gagarin / Vostok 1 / first-human-flight episode; it chains directly from EP53 (Sputnik ends 1958, EP54 starts 1961) without repeating material. RUNTIME 648.00 s (10:48). Deliverables: ep54_gagarin.mp4 (62.6 MB, crf 31, −16.3 LUFS / −1.4 dBTP / LRA 8.9), ep54_short1–3.mp4 (51.60 / 49.40 / 52.20 s, 1080×1920, crf 32), ep54_thumbnail.png (Gagarin 1961 portrait), ep54_youtube_upload_kit.txt, ep54_shorts_reels_kit.txt, EP54_CREDITS_AND_LICENSES.txt, ep54_fact_check_and_sources.txt, ep54_duplicate_check.txt, ep54_production_notes/NARRATION_HINGLISH_voice00.txt + CHAPTER_TIMESTAMPS.json, ur_studio/ep54_spec.json. CLIENT RULES STILL IN FORCE (from EP53): no credits/notes on screen (credit='' + note='' and hero_layers draws nothing), music_vol 0.13 with sidechain ducking and interlude lift, retention-first writing, closing question with no next-episode tease. NEW music exclusion (never reuse): "Fluidscape", Kevin MacLeod, CC BY 4.0 — chosen because it is 17 min long and covers the master without looping (important now that the bed is quieter and interludes expose it; loops would be audible). MUSIC SELECTION RULE: prefer a track at least as long as the master; "Impact Lento" (3.5 min) and "Continue Life" (114 s) were downloaded and rejected for that reason. FACTS SNAPSHOT: Vostok 1 launched 12 Apr 1961 06:07 UTC from Baikonur Site 1/5 on a Vostok-K, one orbit, 108 min, ~28,260 km/h, orbit ~169–327 km, incl ~65°, period ~89 min; flight fully automatic with manual panel locked and code in a sealed envelope; descent module failed to separate from the instrument module, stack spun, separation completed when the struts burned through, 8–10 g; Gagarin ejected at ~7 km and landed by parachute near Smelovka, Saratov Oblast at 10:53 Moscow time; the covering story (landed in the capsule) was official because FAI rules required landing with the craft; Belka and Strelka 19 Aug 1960, Ivan Ivanovich dummy flights March 1961; Shepard's Freedom 7 on 5 May 1961 (15 min 28 s, suborbital); Kennedy's 25 May 1961 Moon commitment; Gagarin died 27 Mar 1968 in a MiG-15UTI with Vladimir Seryogin, cause still not settled; 2026 = 65th anniversary, Russian Space Week 6–12 Apr 2026, real-time "Poekhali / We have landed" campaign, and 12 Apr 1981 = STS-1 anniversary on the same date. All on-screen Vostok spheres are museum exhibits/replicas. STORAGE: EP53's four MP4s deleted this turn with explicit user approval; EP53 spec/text retained. Workspace 112 MB of 128 MiB. Ask permission before deleting Episode 54 media.
+EPISODE 55 COMPLETE (BUILD, TWO AUDIO LINES PENDING) — The N1: The Rocket That Never Worked (24 Nov 2026). Duplicate check: no prior N1 / Soviet lunar programme / NK-33 episode; nearest neighbours are EP53 (Sputnik) and EP54 (Gagarin), both 1957-61 and both object-centred, while EP55 is a 1969-2025 machine-that-failed story with no human on screen. RUNTIME 624.78 s (10:24.8) — meets the 10+ min rule. Deliverables: ep55_n1.mp4 (41.8 MB, CRF 34, -16.7 LUFS / -1.7 dBTP / LRA 8.2), ep55_short1-3.mp4 (53.09 / 49.57 / 57.57 s, 1080x1920, CRF 34, ~2.3 MB each), ep55_thumbnail.jpg (1280x720 q95), ep55_youtube_upload_kit.txt, ep55_shorts_reels_kit.txt, ep55_fact_check_and_sources.txt, ep55_duplicate_check.txt, EP55_CREDITS_AND_LICENSES.txt, EP55_COMPLETION_RECORD.txt, ep55_production_notes/NARRATION_HINGLISH_voice00.txt + CHAPTER_TIMESTAMPS.json, ur_studio/ep55_spec.json. FORMAT: 29 full-frame hero shots, 13 chapters (10 narrated + 3 music-only interludes of 30.7 s), 9 s opener, 30 s question end card, no chapter cards/labels/numerals, no on-screen credits. NEW music exclusions (never reuse): "Fretless" and "Unwritten Return", Kevin MacLeod, CC BY 4.0. MUSIC BED RECIPE (new, keep): no single incompetech track is long enough for a 10-min master, so the bed is a 5 s acrossfade CHAIN of two fresh tracks (Fretless 336 s -> Unwritten Return 309 s = 640 s, enough for 625 s with no loop), with interlude lifts baked in as a single ffmpeg volume expression: vol=0.13+0.21*sum(min(max((t-a)/1.6,0),1)-min(max((t-b)/1.6,0),1)) for each interlude window [a,b], spec music_vol=1.0, duck=true. Measured interlude loudness -20.4 / -20.6 / -20.5 LUFS. BUILD NOTES: (1) the shot-clip concat means a chapter's on-screen length is dur(audio)+gap+(shots-1)*0.45, NOT n*D-(n-1)*FADE — compute interlude windows from that or the music lifts land 15-40 s late; (2) .cache/ep54 was wiped when the sandbox reset, so mk_spec.py/remix.py/mk_shorts.py from earlier episodes must be rewritten from scratch (mkspec.py pattern now saved in .cache/ep55/mkspec.py: builds spec JSON + bed in one pass); (3) storage: master at CRF 34 + veryfast measured 41.8 MB for 625 s (0.54 Mbit/s) which is the leanest full episode so far and frees room for the Shorts set. OPEN: two narration lines need re-recording and were blocked by the 10-clip-per-turn speech cap — S01 "Saturn V se bhi thoda lamba" (N1 105.3 m is SHORTER than Saturn V 110.6 m) and S07 "unnees udanein, terah launch" (should be "terah launch, 2013 se"; Soyuz-2.1v flew 13 NK-33A launches, last 5 Feb 2025). Fix procedure, ~12 min: regenerate S01+S07 -> REUSE_SEGMENTS=1 build_ep master (both chapters re-render on audio mtime change) -> crf 34 veryfast compress -> rebuild Short 3 (S07) and Short 1 (S00 unaffected). Also soft: S06 "launch table is now a warehouse" is reported, not documented. FACTS SNAPSHOT: N1 11A52, 105.3 m, 17.0 m first stage, ~2,750 t, Block A 30 NK-15 (24 outer + 6 inner, gimballed by differential throttling), Block B 8 NK-15V, Block V 4, thrust 45,400-45,780 kN SL, DoD designation SL-15 (some literature SL-X-15); 12 test flights planned, 4 flown: 21 Feb 1969 (T+68.7 s), 3 Jul 1969 (fell back, pad 110 destroyed, "largest non-nuclear explosion" is a claim not a measurement), 27 Jun 1971 (T+39 s), 23 Nov 1972 (T+106.7 s), all uncrewed; Korolev died 14 Jan 1966, Mishin took over, N1 cancelled Feb 1974, existence revealed 1989 under glasnost; ~150 NK-33/NK-43 stored near Samara, ~36 sold to Aerojet (~$1.1M each) as AJ26, Antares flew them from 2013, Orb-3 failed 28 Oct 2014 from a 1960s bearing-bore machining defect, Soyuz-2.1v flew NK-33A 2013-2025 (last 5 Feb 2025, Kosmos 2581, Plesetsk), stock exhausted, RD-193 planned; Starship Super Heavy 33 Raptor, Falcon Heavy 27, Falcon 9 9. STORAGE: EP54's 4 MP4s deleted this session with explicit approval; workspace 88 MB of 128 MiB. Ask permission before deleting Episode 55 media.
+EPISODE 56 COMPLETE — Venera: Landing on Venus (24 Nov 2026). Duplicate check: no prior Venus / Venera / planetary-landing episode; nearest neighbours are EP50 (gas-giant atmosphere from orbit) and EP53-55 (Soviet launch vehicles and crewed flight), while EP56 is the first film about a lander and the first to use surface photography from another world. RUNTIME 668.56 s (11:08.6) — meets the 10+ min rule. Deliverables: ep56_venera.mp4 (71.9 MB, CRF 34 preset slow, -16.5 LUFS / -1.7 dBTP / LRA 8.2), ep56_short1-3.mp4 (47.97 / 56.29 / 51.17 s, 1080x1920, 3.9 / 4.7 / 5.7 MB), ep56_thumbnail.jpg (1280x720 q95: Magellan radar globe + real Venera 13 panorama strip), ep56_youtube_upload_kit.txt, ep56_shorts_reels_kit.txt, ep56_fact_check_and_sources.txt, ep56_duplicate_check.txt, EP56_CREDITS_AND_LICENSES.txt, EP56_COMPLETION_RECORD.txt, ep56_production_notes/NARRATION_HINGLISH_voice00.txt + CHAPTER_TIMESTAMPS.json, ur_studio/ep56_spec.json. NEW STANDING RULE FROM THE CLIENT (this episode, permanent): "ignore EP55, build this one high quality, and from now on use high quality every time without being told" — i.e. always default to the highest quality that the storage budget allows, never ask. Applied here as: source images >=2200 px (Lanczos + one UnsharpMask for anything smaller), x264 preset slow, CRF 34 (the best that fitted 128 MiB alongside three Shorts), 30 fps motion on every shot, measured loudness and interlude levels. NEW music exclusions (never reuse): "Bittersweet" and "Ossuary 1 - A Beginning", Kevin MacLeod, CC BY 4.0. MUSIC BED RECIPE (current best): two fresh tracks acrossfaded 5 s, then aloop on the chain (chain 385 s x 2 here) so no repeat lands inside an interlude, with the interlude lift baked in as one volume expression vol=0.13+0.21*sum(min(max((t-a)/1.6,0),1)-min(max((t-b)/1.6,0),1)), spec music_vol=1.0, duck=true; measured interludes -20.9 / -20.5 / -20.6 LUFS vs -17.1 LUFS under narration. RENDER LESSONS: (1) .cache/<ep> is wiped between turns (excluded from snapshots) — finder.py/dl.py/mkspec.py/post scripts and music downloads must be rebuilt every session, so keep reusable generators in the workspace; (2) run the x264 encode and build_ep SEQUENTIALLY — a parallel encode was OOM-killed on the 2 GB box; (3) crf 32 preset medium on grainy archival footage = 85 MB for 11 min, crf 34 preset slow = 72 MB with better compression, so start at crf 34 slow and raise quality only if the budget allows; (4) build_ep's per-chapter length is dur(audio)+gap+(shots-1)*0.45 — use that, not an n*D formula, when computing interlude windows for the music lifts. OPEN ITEM (FLAG 1): S00 says the Venera 7 lander was designed for "pandrah minute" (fifteen); the documented surface design life is about 30 minutes (capsule qualified to 180 atm / 540 C). Fix = regenerate S00 without that sentence, delete seg_master/S00.mp4, REUSE_SEGMENTS=1 rebuild, re-encode crf 34, rebuild Short 1 (~12 min). FACTS SNAPSHOT: Venus 464 C, 92 bar, 96.5% CO2, sulfuric-acid clouds, retrograde 243-day rotation, atmosphere super-rotates in ~4 days; Venera 1 (1961), Venera 2 (1965), Venera 3 impact 1 Mar 1966 (first man-made object on another planet, no data); Venera 4 entered 18 Oct 1967, ~93-minute descent, 92-95% CO2, ~274 C at cutoff, crushed because it was designed for 10 atm against a real 90 bar — surface numbers revised after Mariner 5 (COSPAR 1968); Venera 5/6 (1969) crushed at 26-37 km; Venera 7 launched 17 Aug 1970, entry 15 Dec 1970 04:58:38 UT, impact 05:34:10 at ~16.5-17 m/s with the capsule at a near-90-degree tilt, parachute failed so the descent took ~35 min against a 60-min plan, 22 min 58 s of surface data recovered later from the tapes by Oleg Rzhiga, 475 +/- 20 C and 90 +/- 15 atm, no camera; Venera 8 22 Jul 1972 (photometer, gamma-ray soil); Venera 9 landed 22 Oct 1975 at 31.0N 291.6E, 485 C / 90 bar, first images of another planet's surface, 53 min; Venera 10 25 Oct 1975, 65 min, part-crushed a 3 m boulder; Venera 11/12 (1978) no images (lens caps); Venera 13 1 Mar 1982, first colour panoramas, XRF soil analysis, 127 minutes = the surface record, one of its own lens caps partially blocked a frame; Venera 14 5 Mar 1982, 57 min, its lens cap landed on the soil-penetrometer target; Venera 15/16 (1983-84) radar-mapped ~25% of the surface at 1-2 km; Vega 1/2 (1985) balloons at ~54 km, ~240 km/h super-rotation, ~46 h aloft; Venus D/H ~100x Earth = lost oceans after a runaway greenhouse; 2026 status: DAVINCI launches Dec 2030 with probe release 3 Oct 2032 (first direct surface images since 1982), VERITAS Nov 2032 arriving mid-2033, ESA EnVision 2031-2032 (Europe now building the radar after NASA withdrew VenSAR), Venera-D (Roscosmos / NPO Lavochkin) draft design 2026-2028 for a 2036 launch, Rocket Lab private cloud probe no earlier than late 2027. STORAGE: EP55's 4 MP4s deleted this turn with explicit approval; workspace 124 MiB of 128 MiB. Ask permission before deleting Episode 56 media.
+
+====================================================================
+EP57 — "THE EVENT HORIZON TELESCOPE: PHOTOGRAPHING A BLACK HOLE"
+24 November 2026
+====================================================================
+DELIVERED: ep57_eht.mp4 (641.53 s / 10:41.5, 57.1 MB, CRF 31 slow,
+-16.7 LUFS, -1.7 dBTP, LRA 11.7) + 3 vertical shorts (43.17 / 45.09 /
+52.93 s) + thumbnail + upload kit + shorts kit + fact check + credits
++ duplicate check + completion record.
+
+NEW STANDING LESSON 1 — BITRATE IS CONTENT, NOT SETTING.
+Same CRF does not mean same size. Dark sky, smooth gradients and
+blurred rings (EP57) encoded at CRF 31 to 57 MB; a 669 s episode of
+mixed photographic frames (EP56) needed CRF 34 to fit 72 MB. Always
+try CRF 31-32 first, measure the file, and only then drop to 33-34 if
+the snapshot cap is in danger. Never start at 34 "to be safe".
+
+NEW STANDING LESSON 2 — WINDOWED LOUDNESS MUST USE INPUT-SIDE -ss.
+`ffmpeg -ss T -t 16 -i file -af ebur128` gives the true section
+loudness. `-i file -ss T -t 16 -filter_complex ebur128` silently
+measures the WHOLE file and returns near-identical numbers for every
+window, which reads as "the interludes are as loud as the voice".
+This cost one unnecessary bed rebuild in EP57. Use the input-side form
+for every per-section measurement.
+
+NEW STANDING LESSON 3 — CHAPTER MARKERS FROM silencedetect.
+Place YouTube chapter timestamps from `silencedetect=noise=-45dB:d=3.5`
+on narration.wav, not from the segment cut list. Interlude segments
+drift up to 5 s from the narration timeline because the interlude
+audio clip is silence and pacing is computed differently there. Marker
+accuracy matters to viewers; cut-list accuracy does not.
+
+MUSIC — newly retired (never reuse): "Static Motion" (188.79 s) and
+"Impact Prelude" (202.97 s), both Kevin MacLeod, CC BY 4.0. Bed recipe
+unchanged: acrossfade 5 s, aloop to length, base 0.13, interludes
+lifted +4.2 dB (0.215), sidechain duck 0.045/7/20/420, loudnorm -16.
+Retired-track list now runs to 33 tracks.
+
+FACTS SNAPSHOT (EP57): EHT 2019 announcement 10 April, six press
+conferences; M87* 6.5e9 M☉, 55 Mly, ring 42 µas ≈ tennis ball on the
+Moon, brighter on the approaching (southern) side, size matches GR;
+Sgr A* 12 May 2022, 27,000 ly, 4e6 M☉, gas changes minute-to-minute,
+>1000 candidate images, 5 years, Bouman/CHIRP algorithms; polarisation
+M87 2021 and Sgr A* 2024, spiral field drives the jet; 2017 array of
+8 stations, hydrogen masers, data flown on drives, correlation at MIT
+Haystack + MPIfR Bonn, four isolated imaging teams; 2024 first 345 GHz
+VLBI, 19 µas, ~50 % sharper; April 2026 M87* monitoring campaign, 18
+observations, image from a 4-minute scan on 3 April 2026; next step
+ngEHT movies (SPIE 14153, Aug 2026).
+
+IMAGERY NOTE: EP57 uses EHT data products and real telescope
+photographs only. The series has now proved that the "no artist
+impressions" rule can carry a full 10-minute episode about an object
+nobody has ever seen — use the same discipline next time.
+
+====================================================================
+EP58 — "GRAVITATIONAL LENSING: NATURE'S TELESCOPE"
+24 November 2026
+====================================================================
+DELIVERED: ep58_lensing.mp4 (648.83 s / 10:48.8, 73.8 MB, CRF 31 slow,
+-17.0 LUFS, -1.7 dBTP, LRA 11.4) + 3 vertical shorts (49.57 / 47.30 /
+51.80 s) + thumbnail + upload kit + shorts kit + fact check + credits
++ duplicate check + completion record.
+
+NEW STANDING LESSON 1 — COMMONS DOWNLOADS: USE THE API THUMBURL, NOT
+Special:FilePath. Special:FilePath began returning 403 ("Please honor
+our robot policy") on most requests, including via curl with a
+descriptive UA. What works reliably: query
+action=query&prop=imageinfo&iiurlwidth=2600 and download the returned
+thumburl from upload.wikimedia.org. Batch metadata and one file every
+6 s. Do not retry the same failing URL pattern hoping for a different
+outcome.
+
+NEW STANDING LESSON 2 — REJECT IMAGES WITH BURNED-IN LABELS.
+Several otherwise excellent candidates were discarded this episode
+because the published figure carried annotations: the ESO "highest
+resolution 1919 eclipse" (compass, "Príncipe", arrows), the HST
+"Distribution of light and mass in Abell 1689" (two labelled panels),
+the Abell 2218 "z1 in detail" (three labelled insets). Either crop
+the annotation out of frame or pick a clean plate. A no-text rule
+applies to captions that arrive with the image too.
+
+NEW STANDING LESSON 3 — FAL IS NOT SAFE FOR THIS SERIES.
+One commons twin-quasar photo was licensed Free Art License (FAL).
+Copyleft on the artwork is a risk for a monetised video, so it was
+swapped for the Hubble CC BY 4.0 frame of the same object. Check the
+licence field before the aesthetic field.
+
+NEW STANDING LESSON 4 — SHORTS SIZE VARIES WITH SUBJECT.
+EP57's shorts were 3.6-6.2 MB; EP58's are 7.7-14.0 MB at the same
+settings, because star fields and galaxy texture compress far worse
+than a smooth orange ring. Budget shorts as a share of the master
+(~20-45 %), not as a fixed number of megabytes.
+
+MUSIC — newly retired (never reuse): "Ascending the Vale" (247.64 s)
+and "Ossuary 5 - Rest" (235.78 s), both Kevin MacLeod, CC BY 4.0.
+Retired-track list now 37 tracks.
+
+FACTS SNAPSHOT (EP58): twin quasar Q0957+561 found 1979 by Walsh,
+Carswell & Weymann at Kitt Peak, images 6.1" apart, both z = 1.41;
+1919 eclipse 29 May, Sobral + Príncipe, deflection ~1.75" at the
+limb vs 0.87" Newtonian; Einstein's 1936 Science paper says there is
+no hope of observing it; strong/weak/microlensing (Paczyński 1986);
+Abell 2218 arcs to z ~ 5.6; Earendel z = 6.2, 12.9 Gyr lookback
+(2022); Abell 1689 needs dark matter to fit its arcs; Bullet Cluster
+1E 0657-56 (Clowe et al. 2006) mass leads the gas; DES/KiDS/Euclid
+weak lensing and the S8 tension; SN Refsdal seen 2014, reappeared
+11 Dec 2015; time-delay H0 ~73 vs CMB ~67 = Hubble tension; Euclid
+DR1-Foundation 12 Nov 2026, ~900 million galaxies, 1.7 PB, ~15,000
+strong-lens candidates, largest catalogue ever; NGC 6505 ring,
+theta_E = 2.50" (2025); Roman microlensing survey next.
+
+EDITORIAL NOTE: lensing has now carried an episode. Do not let it be
+the subject of a third film (microlensing planets or the Hubble
+tension would both qualify) without making something else the spine.
+
+--------------------------------------------------------------------
+24 Nov 2026 — WORKSPACE CLEANUP (user instruction: purani media hatao,
+EP58 ki rakho)
+--------------------------------------------------------------------
+Deleted with approval: EP57 master + 3 shorts (earlier), EP38-EP42
+narration_backup/*.opus (40 files, 9.8 MB), ur_studio *.bak files,
+.cache/ep58 + .cache/pip (1.02 GB of segments, raw images, audio —
+all regenerable from scripts + spec).
+Kept: all four EP58 MP4s, EP58 thumbnail, every kit/fact-check/credits/
+record, EP57 text deliverables, ep57/ep58 spec JSONs.
+Re-encoded EP58 shorts once at CRF 26 to fit the cap: 7.7/14.0/12.2 MB
+-> 4.4/7.4/6.3 MB (1080x1920 unchanged).
+Workspace: 212 MB -> 120 MB. Snapshot now inside the ~128 MB cap.
+
+RULE ADDED: after a master is approved, the short-form deliverables may
+be re-encoded downward once (CRF 26 vertical) without asking — but the
+master is never re-encoded. Old episodes' narration backups (.opus) go
+as soon as that episode's text deliverables are final.
+
+====================================================================
+EP59 — "LAGRANGE POINTS: THE COSMIC PARKING SPOTS"
+24 November 2026
+====================================================================
+DELIVERED: ep59_lagrange.mp4 (643.50 s / 10:43.5, 77.7 MB, CRF 33 slow,
+-16.8 LUFS, -1.4 dBTP, LRA 11.9) + 3 vertical shorts (43.17 / 49.20 /
+37.60 s) + thumbnail + upload kit + shorts kit + fact check + credits
++ duplicate check + completion record.
+
+*** NEW STANDING FORMAT RULE (client, in their words) ***
+"starting m episode diya kro normal m jyada nahi or last m de sakte ho
+lekin puri video m mat dikhaya kro."
+Episode number appears ONLY on the opening brand card and the closing
+question card. Interior frames carry the wordmark "UNSEEN REALITY"
+alone. Enforced in motion.py (hero_layers / photo_layers /
+chapter_layers footers now print `brand`, not f'{brand} | EPISODE {ep}')
+and in brand.py (photo_card, chapter_card). brand.py's intro_frames and
+outro_frames still print the number — do not "clean" those.
+
+NEW STANDING LESSON 1 — THE FOOTER LIVES IN motion.py, NOT brand.py.
+The first EP59 master was rendered with the old footer because the
+patch had been applied to brand.py only; build_ep.py uses motion.py's
+layer functions for hero shots. A 20-minute render was wasted. Before
+any global look change: grep -rn "the string" *.py, patch every hit,
+then render ONE test frame through the actual layer function the build
+uses (motion.hero_layers) and eyeball it before launching the full
+render. Test frame cost: 2 seconds. Re-render cost: 20 minutes.
+
+NEW STANDING LESSON 2 — BRIGHT PHOTOGRAPHY COSTS BITRATE.
+Dark star fields encoded at CRF 31 to 57 MB (EP57) and 74 MB (EP58).
+EP59's clean-room and Earth photographs needed 95 MB at CRF 31 and
+77.7 MB at CRF 33. When an episode is built from bright, detailed
+photographs, start at CRF 32-33, not 31.
+
+NEW STANDING LESSON 3 — SHORTS CAN BLOW THE SNAPSHOT ON THEIR OWN.
+EP59's build-time shorts were 12.3 / 16.3 / 21.9 MB (50.5 MB total) for
+only 43-49 s, because vertical crops of detailed clean rooms are
+expensive. Standing rule confirmed: after the master, re-encode shorts
+straight to CRF 28-29 and check the total against the remaining
+budget. EP59 ships at 4.5 / 6.0 / 7.4 MB.
+
+MUSIC — newly retired (never reuse): "Echoes of Time v2" (285.15 s) and
+"Floating Cities" (184.06 s), both Kevin MacLeod, CC BY 4.0. Bed:
+acrossfade 5 s, looped to 649.5 s, base 0.13, interludes lifted +4.2 dB,
+sidechain duck 0.045/7/20/420, loudnorm -16. Retired list: 41 tracks.
+
+FACTS SNAPSHOT (EP59): five points from Euler (L1-L3, 1760s) and
+Lagrange (L4/L5, 1772); L1/L2 at 1.5 million km; L4/L5 at 60 degrees,
+stable when mass ratio > ~24.96; ISEE-3 first libration mission (1978),
+left L1 in 1982 with lunar assists; SOHO at L1 since 1995; DSCOVR EPIC
+full-disc Earth; Aditya-L1 halo insertion 6 January 2024; L1 buys 30-60
+minutes of solar-storm warning; L2 hosts WMAP, Planck, Herschel, Gaia,
+Euclid, JWST; JWST halo orbit ~800,000 km, station-keeping 2-4 m/s per
+year; Jupiter Trojans at L4/L5, Lucy touring from 2027; Vigil to
+Sun-Earth L5; L3 unused and blocked by the Sun.
+
+MEDIA NOTE: EP58's MP4s were deleted on the user's instruction before
+this build. EP59's workspace total is 123 MB — inside the cap, no
+slack. Plan EP60 with a master <=70 MB or delete EP59 media first.
+
+================================================================================
+EPISODE 60 — "The Overview Effect: What Space Does to the Mind"
+Delivered 24 November 2026 · 10:34.69 · 76,183,934 B · CRF 28 · -17.2 LUFS
+================================================================================
+
+WHAT SHIPPED
+- Master: ep60_overview.mp4 — 634.69 s, CRF 28 preset slow, 822 kb/s video,
+  960 kb/s total, 76.2 MiB. Not re-encoded.
+- Shorts: 44.40 / 39.97 / 37.09 s at 2.94 / 2.67 / 3.72 MiB (rendered at
+  SHORT_CRF=29, re-encoded once at CRF 30 for the snapshot).
+- 15 segments: opener + 10 spoken chapters + 5 music-only interludes + question
+  end card; 36 hero shots from 10 public-domain plates.
+- Text: upload kit, shorts kit, fact check, credits, duplicate check, this record.
+
+NEW LESSONS (add these to the way every future episode is built)
+
+1. THE ZOOM-FIT TRAP — hero_layers()/zoompan squeezes non-16:9 plates.
+   ffmpeg's zoompan maps the WHOLE input frame onto the output size, so any
+   source that is not already 16:9 is anisotropically squashed. A round Earth
+   came out as a flat ellipse, and the plate's own boundary read as a hard
+   vertical seam. TWO fixes, both now permanent in motion.py:
+     (a) crop the overscan canvas to exactly (w*1.30, h*1.30) before zoompan;
+     (b) compose every photograph into a 16:9 hero plate first (.cache/epNN/
+         mkplates.py) so the framing is chosen by eye at 2800x1575.
+   CHECK: after any motion.py change, render ONE shot and measure the sky band —
+   column-to-column grey step must be < 0.5. It was 12 before the fix.
+
+2. THE SCRIM HARD EDGE — never draw two gradients into one RGBA buffer.
+   ImageDraw.line with an RGBA fill REPLACES the pixel. Drawing the left scrim
+   over the bottom scrim wiped the bottom for x < 0.62w and left a vertical edge
+   down the whole frame — in every hero shot of ep57, ep58 and ep59 without
+   anyone noticing at thumbnail size. Fix: two layers + Image.alpha_composite.
+
+3. BRIGHTNESS, NOT THEME, DECIDES THE CRF. ep59 (bright clean-room photography)
+   needed CRF 33 for 77 MB. ep60 (dark space imagery) measured 0.93 Mbps at
+   CRF 28 on a 40 s probe and landed at 76 MB. Probe three 40 s slices at the
+   candidate CRF before the full encode; extrapolate x (total/120).
+
+4. A FOUR-MINUTE SPEECH SCRIPT IS A TEN-MINUTE EPISODE ONLY IF YOU PLAN THE
+   PADDING. Ten beats of Hinglish narration came to 331.7 s. The 10-minute floor
+   was met with lead 11 s + gap 5.5 s + 5 interludes of 32-36 s + a 36 s end
+   card. Check the total in the spec generator BEFORE rendering.
+
+5. SEGMENT OVERRUN IS HARMLESS, BUT MEASURE IT. Each chapter clip ran +0.4 to
+   +0.95 s over target (fade padding + frame rounding); the sum still matched
+   the planned total within 0.06 s, so there is no accumulating A/V drift. Verify
+   by summing segment durations against the audio length — never by eye.
+
+6. VERTICAL SHORTS COMPRESS FAR BETTER THAN THE MASTER. 44 s vertical at CRF 28
+   was 8.5 MB; CRF 30 was 2.9 MB. Budget the shorts against the snapshot cap
+   after the master is encoded, not before.
+
+ASSET NOTES
+- Commons searching by TITLE finally worked for Artemis II: the whole rollout set
+  ("SLS KSC Artemis II Rollout 1172026 NN", 6000x4000, NASA/Marshall, PD) is
+  reachable with list=search&srnamespace=6 — the ceremony-dominated category page
+  is not. Use srsearch for image files whenever a category looks empty.
+- Rejected again on content: 4K "10 Days in Orion" frames are training footage.
+
+================================================================================
+EPISODE 61 — "The Deep Space Network: Listening to the Universe"
+Delivered 24 November 2026 · 11:36.53 · 70,405,230 B · CRF 29 · -17.2 LUFS
+================================================================================
+
+WHAT SHIPPED
+- Master: ep61_dsn.mp4 — 696.53 s, CRF 29 preset slow, 669 kb/s video, 808 kb/s
+  total, 67.1 MiB, -17.2 LUFS / -1.8 dBTP / LRA 8.7. Not re-encoded.
+- Shorts: 36.10 / 44.10 / 45.60 s at 2.70 / 3.09 / 2.79 MB (rendered CRF 30,
+  re-encoded once at CRF 32 for the snapshot).
+- 15 segments: opener + 10 spoken chapters + 5 music interludes + question card;
+  37 hero shots from 16 plates (Goldstone / Madrid / Canberra, Voyager hardware,
+  DSN ops screen wall, Goldstone radar, DSOC laser uplink).
+- Angle: human/organisational (what breaks, who gets the hours), not
+  engineering-first. Client left the angle to the studio.
+
+NEW LESSONS
+
+1. DAYLIGHT HARDWARE IS CHEAP, DARK SKY IS EXPENSIVE. Probe before choosing CRF:
+   EP61 (white dishes in daylight) measured ~65 MB at CRF 29 for 696 s; EP60
+   (dark starfields) needed CRF 28 for 634 s; EP59 (bright clean rooms) CRF 33.
+   Rule of thumb from three episodes: CRF 33 for sunlit interiors, 29 for
+   daylight exteriors, 28 for mostly-black frames.
+
+2. PLAN THE BED FOR LENGTH. Two CC tracks of ~180 s each cannot cover an 11-12
+   minute episode cleanly. Use an A-B-A-B chain with 5 s crossfades between every
+   join instead of aloop: no audible loop cut, and the chain can be sized exactly.
+   Sizing check: chain = sum(tracks) - 5*(joins-1); must exceed runtime + 6 s.
+
+3. THE 16:9 PLATE PIPELINE IS NOW STANDARD. mkplates.py with a per-image vertical
+   anchor is the whole fix for the EP60 aspect bug: crop each source to 16:9 at
+   native resolution, anchor by eye, resize to 2800x1575, one UnsharpMask. Every
+   plate in EP61 came out correctly framed with no per-shot crop in the spec.
+
+4. NEW SCENE TYPE IN THE SLATE: operations screen walls. The DSN "world map"
+   display (NASA/JPL-Caltech, PD) shows spacecraft labels and dish numbers with
+   no faces in frame — perfect for an episode about a network, and it satisfies
+   the no-faces rule that rules out console photography with operators in it.
+
+5. MIXED LICENCES ARE FINE, BUT THE CREDITS FILE MUST CARRY THE AUTHORS. EP61
+   is the first episode with CC BY-SA 4.0 and CC BY 3.0 plates (Malopez 21,
+   Luis Fernandez Garcia, Kgbo, Doc Searls, Robert Kerton/CSIRO). The description
+   block now lists authors + licence + source, and the file records which plates
+   were cropped/resized (no other modification).
+
+6. WORKSPACE BUDGET AFTER DELIVERY: ~108 MB with a 67 MB master. The next
+   episode needs another delete round — ask first, never assume.
+
+====================================================================
+EPISODE 62 — "ARYABHATA & THE ANCIENT INDIAN STAR WATCHERS"
+Appended 2026-11-24. First history-of-astronomy episode of the channel.
+====================================================================
+
+DELIVERED
+- Master: ep62_aryabhata.mp4 — 1920x1080, 30 fps, 626.30 s (10:26),
+  115.8 MB, H.264 veryfast crf 29 + AAC 112k, I = -16.7 LUFS,
+  true peak -1.7 dBFS. No re-encode after the master render.
+- Shorts: ep62_short1/2/3.mp4 (built from chapters S00, S04, S06).
+- Thumbnail: ep62_thumbnail.jpg (1280x720) — manuscript band left,
+  full Moon right, text column on scrim.
+- Text: ep62_youtube_upload_kit.txt, ep62_shorts_reels_kit.txt,
+  ep62_fact_check_and_sources.txt, EP62_CREDITS_AND_LICENSES.txt,
+  ep62_duplicate_check.txt, EP62_COMPLETION_RECORD.txt,
+  ep62_production_notes/NARRATION_HINGLISH_voice00.txt.
+- Structure: 14 chapters (10 spoken + 4 narration-free interludes),
+  39 shots, 11 plates, chapter_cards = false, episode number only in
+  the opener (0:00-0:11) and the end card.
+
+NEW LESSONS (carry into EP63)
+1. TOOLCHAIN RECOVERY. A sandbox reset silently removed the ffmpeg
+   binary behind ur_studio/bin/ffmpeg (imageio-ffmpeg) and the exec bit
+   on the wrappers. Before ANY render, run:
+       pip install -q imageio-ffmpeg && chmod +x /home/user/ur_studio/bin/*
+   then `ffmpeg -version` to confirm. This cost ~15 minutes.
+
+2. THE REAL QUALITY KNOB IS MOTION_CRF, NOT MASTER_CRF. With
+   motion=True every shot is encoded inside motion.py and the master is
+   a stream copy, so build_ep.py's crf argument is unused. Both files
+   are now env-driven (added this episode, persists in ur_studio/):
+       MASTER_CRF   (build_ep.py, only used when motion=False)
+       MOTION_CRF   (motion.py, all three render_*_shot functions)
+   Measured on EP62's stone/daylight material, 40 s chapter:
+       crf 22 -> ~3.2 Mbps -> 626 s master would be ~250 MB
+       crf 29 -> ~1.21 Mbps -> 96 MB      <- used
+       crf 31 -> ~0.96 Mbps -> 75 MB
+   Default remains 22 for shorts; for a 10-minute master use
+   MOTION_CRF=29 (daylight/stone), 28 (mostly dark), 30 (budget risk).
+
+3. IMAGEIO BINARY PATH. Motion renders use `-threads 2`; a 39-shot
+   episode takes ~26 minutes wall clock on this box. Plan for it: start
+   the render first, write text deliverables while it runs.
+
+4. THUMBNAIL: NEVER CROP THE MOON FROM A 16:9 PLATE. The fullmoon plate
+   is a 16:9 crop of a square photograph, so re-squaring it produced a
+   visible ellipse in the first thumbnail. Use raw/fullmoon.jpg and
+   centre-crop a square before masking. Also keep all text left of
+   x = 0.72 W with a gradient scrim — a large Moon behind the headline
+   kills contrast at 320 px wide.
+
+5. PLATE CROPS: mkplates.py's CROPS dict now accepts an explicit box —
+   ('name', (y_anchor, 'box:x0,y0,x1,y1')) — which is how the visitors
+   standing at the base of the Samrat Yantra were cropped out while the
+   instrument stayed full-frame. It also let us drop the unusable
+   portrait staircase crop entirely (plate count 13 -> 11 usable).
+   RULE: prefer an explicit box over an anchor whenever people or
+   scaffolding sit in the frame.
+
+6. INCOMPETECH DOWNLOADS FAIL SILENTLY. Two of four track URLs returned
+   a 3.4 kB HTML error page with HTTP 200. Always check
+   `stat -c%s` > 1 MB AND that ffprobe reports a duration before
+   trusting a music file. Working tracks this episode: "Lightless Dawn",
+   "Long Road Ahead".
+
+7. `.cache/` IS NOT SNAPSHOTTED — third episode running where scripts
+   had to be rebuilt. Fix applied this episode: the whole build kit is
+   now copied into /home/user/ur_studio/kit_ep62/ (wm.py, mkplates.py,
+   mkspec.py, mkthumb.py, l1.txt, meta.json), which IS snapshotted.
+   Start EP63 from that folder, not from .cache.
+
+8. EDITORIAL: the single biggest myth in Indian-astronomy videos is the
+   "99.8% accurate Earth circumference" claim, which needs a yojana
+   length chosen after the fact. EP62 excluded it deliberately and said
+   so in the fact-check file. Keep that posture — the defensible lines
+   (23:56:4.1, 62,832/20,000) are stronger than the legend.
+
+9. STRUCTURE THAT WORKED: hook -> what came before -> the book -> the
+   numbers -> the big claim -> the mechanism -> the backlash -> the
+   transmission -> the limits -> the question. The "what he got wrong"
+   chapter is what makes the praise credible; do not cut it from future
+   hero episodes for time.
+
+10. LICENCES: this episode had no public-domain space imagery at all —
+    everything was CC BY / CC BY-SA from Wikimedia Commons plus one CC0
+    museum photograph. The credits file therefore carries full
+    author + licence + source lines and an explicit note that the
+    adapted plates remain under their source licences.
+
+WORKSPACE BUDGET AFTER DELIVERY: master 116 MB + 3 shorts. Delete
+seg_master/ (segment caches, ~180 MB) as soon as QC passes.
+
+--------------------------------------------------------------------
+HOUSEKEEPING — 2026-11-24 (user instruction: "workspace maintain karo,
+EP60 kaat do, EP62 jo abhi bana hai wahi rehne do")
+--------------------------------------------------------------------
+- EP60 media (ep60_dsn.mp4 + shorts) was ALREADY absent — only its text
+  kits, thumbnail, spec and narration folder were still on disk.
+  Removed: EP60_COMPLETION_RECORD.txt, EP60_CREDITS_AND_LICENSES.txt,
+  ep60_duplicate_check.txt, ep60_fact_check_and_sources.txt,
+  ep60_shorts_reels_kit.txt, ep60_youtube_upload_kit.txt,
+  ep60_thumbnail.jpg, ur_studio/ep60_spec.json,
+  ep60_production_notes/ (whole folder).
+  Nothing named ep60* remains. EP60 is now archive-history only —
+  its lessons survive in the EP60 block of this file.
+- EP62 scratch cleared: .cache/ep62/{raw,plate,img,qc,music} and
+  .cache/pip deleted (~146 MB of regenerable data). Kept .cache/ep62/
+  audio + scripts, and the full kit copy in ur_studio/kit_ep62/.
+- KEPT, unchanged: all EP62 deliverables, EP61 text deliverables,
+  ep37..ep61 specs (duplicate-check baseline), every historical
+  thumbnail, this log.
+- WORKSPACE NOW: 168 MB total, of which 135 MB is EP62 media
+  (110.4 master + 5.6 + 14.7 + 4.7 shorts) and ~33 MB is the whole
+  archive (627 small files: thumbnails + text kits + specs).
+
+--------------------------------------------------------------------
+HOUSEKEEPING — 2026-11-24 (second pass: "EP61 kaat do, EP62 jo abhi
+bana hai wahi rehne do")
+--------------------------------------------------------------------
+- EP61 headline media was already deleted earlier in the session
+  (ep61_dsn.mp4 + 3 shorts). The remaining EP61 paperwork is now gone
+  too — Removed: EP61_COMPLETION_RECORD.txt,
+  EP61_CREDITS_AND_LICENSES.txt, ep61_duplicate_check.txt,
+  ep61_fact_check_and_sources.txt, ep61_shorts_reels_kit.txt,
+  ep61_youtube_upload_kit.txt, ep61_thumbnail.jpg,
+  ur_studio/ep61_spec.json, ep61_production_notes/ (whole folder).
+  Nothing named ep61* remains. EP61's lessons live in its block above.
+- IMPORTANT: both ep60_spec.json and ep61_spec.json are now gone, so the
+  on-disk duplicate-check baseline is ep37 … ep59 (19 specs) + ep62.
+  EP62's duplicate check WAS run against ep37..ep61 while they still
+  existed and recorded 0 overlap, so that record stands — future runs
+  must cite ep37..ep59 + ep62 and note ep60/ep61 were compared and
+  cleared on 2026-11-24.
+- KEPT unchanged: all EP62 deliverables (master, 3 shorts, thumbnail,
+  6 text kits, narration script), ep37..ep59 + ep62 specs, every other
+  historical thumbnail and text kit, this log, ur_studio/kit_ep62/.
+- WORKSPACE NOW: 168 MB, 618 files. 135 MB = EP62 media, ~33 MB =
+  archive. Same total as before: EP61's leftovers were only ~200 KB.

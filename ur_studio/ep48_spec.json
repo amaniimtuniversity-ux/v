@@ -1,0 +1,642 @@
+{
+ "ep": 48,
+ "title": "Gamma-Ray Bursts: The Universe’s Biggest Explosions",
+ "tagline": "A military satellite accident became the key to the violent universe",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep48_build",
+ "music": ".cache/ep48_build/music/bed_540.mp3",
+ "out": "/tmp/ep48_src.mp4",
+ "short_prefix": "/tmp/ep48_short",
+ "short_chapters": [
+  "S04",
+  "S06",
+  "S01"
+ ],
+ "cta": "Which cosmic explosion should we cover next? Tell us in the comments.",
+ "outro_sub": "Image credits, sources and music attribution are in the description.",
+ "chapters": [
+  {
+   "id": "S00",
+   "num": "00",
+   "title": "S00",
+   "sub": "",
+   "audio": ".cache/ep48_build/audio/S00.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/casA.jpg",
+     "caption": "Something exploded here — and we are looking at what it left behind.",
+     "credit": "NASA / CXC / SAO",
+     "note": "Telescope image — real observation, false colour where applicable.",
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/vela_snr.jpg",
+     "caption": "The Vela remnant: a star that died about 11,000 years ago.",
+     "credit": "CTIO / NOIRLab / DOE / NSF / AURA",
+     "note": "Telescope image — real observation, false colour where applicable.",
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/nasa_grb1.jpg",
+     "caption": "In 1967, satellites began seeing flashes that came from far beyond.",
+     "credit": "NASA / Swift / Goddard",
+     "note": "Telescope image — real observation, false colour where applicable.",
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/cgro.jpg",
+     "caption": "1991: the Compton Gamma Ray Observatory, deployed from Atlantis.",
+     "credit": "NASA",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/grb030329.jpg",
+     "caption": "A burst fades over weeks — this is GRB 030329.",
+     "credit": "ESO",
+     "note": "Telescope image — real observation, false colour where applicable.",
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/vlt_laser.jpg",
+     "caption": "For a few seconds, one burst can outshine its entire galaxy.",
+     "credit": "ESO / Y. Beletsky",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.92,
+     "stat": [
+      "~1 sec",
+      "Typical duration of a burst’s prompt phase"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "num": "01",
+   "title": "S01",
+   "sub": "",
+   "audio": ".cache/ep48_build/audio/S01.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/grb050724.jpg",
+     "caption": "The jet has to point at Earth — otherwise we see nothing.",
+     "credit": "ESO",
+     "note": "Telescope image — real observation, false colour where applicable.",
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/vlt_lgs.jpg",
+     "caption": "Material is thrown out at 99.99% of the speed of light.",
+     "credit": "ESO / H. H. Heyer",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/lst1.jpg",
+     "caption": "What reaches us is gamma rays first, then a fading afterglow.",
+     "credit": "BigSlave · CC BY-SA 4.0",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/kilonova.jpg",
+     "caption": "Two engines: a collapsing massive star, or two neutron stars merging.",
+     "credit": "ESO / N. R. Tanvir et al.",
+     "note": "Telescope image — real observation, false colour where applicable.",
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/atca.jpg",
+     "caption": "Radio telescopes watch the jet slow down over the following days.",
+     "credit": "Catherine · CC BY-SA 2.0",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.85
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/nasa_grb1.jpg",
+     "caption": "A searchlight aimed at us, not a firework in the sky.",
+     "credit": "NASA / Swift / Goddard",
+     "note": "Telescope image — real observation, false colour where applicable.",
+     "dim": 0.95,
+     "stat": [
+      "100–1000",
+      "Lorentz factor of a burst jet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "num": "02",
+   "title": "S02",
+   "sub": "",
+   "audio": ".cache/ep48_build/audio/S02.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/cgro.jpg",
+     "caption": "Compton’s BATSE instrument found thousands of bursts in the 1990s.",
+     "credit": "NASA",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/vela_snr.jpg",
+     "caption": "The first ones came from Vela — and the data stayed secret for years.",
+     "credit": "CTIO / NOIRLab / DOE / NSF / AURA",
+     "note": "Telescope image — real observation, false colour where applicable.",
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/kilonova.jpg",
+     "caption": "1997: BeppoSAX caught an afterglow, and the first distance.",
+     "credit": "ESO / N. R. Tanvir et al.",
+     "note": "Telescope image — real observation, false colour where applicable.",
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/nasa_grb1.jpg",
+     "caption": "They were spread evenly across the sky — so they had to be far away.",
+     "credit": "NASA / Swift / Goddard",
+     "note": "Telescope image — real observation, false colour where applicable.",
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/vlt_laser.jpg",
+     "caption": "Ground telescopes started chasing the glow within hours.",
+     "credit": "ESO / Y. Beletsky",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/grb050724.jpg",
+     "caption": "Swift has been finding them since 2004.",
+     "credit": "ESO",
+     "note": "Telescope image — real observation, false colour where applicable.",
+     "dim": 0.9,
+     "stat": [
+      "~79 / yr",
+      "Bursts caught by Swift’s BAT instrument"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "num": "03",
+   "title": "S03",
+   "sub": "",
+   "audio": ".cache/ep48_build/audio/S03.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/casA.jpg",
+     "caption": "A star of 20–30 solar masses runs out of fuel, and its core collapses.",
+     "credit": "NASA / CXC / SAO",
+     "note": "Telescope image — real observation, false colour where applicable.",
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/vela_snr.jpg",
+     "caption": "The star dies as a supernova — and a jet punches out through it.",
+     "credit": "CTIO / NOIRLab / DOE / NSF / AURA",
+     "note": "Telescope image — real observation, false colour where applicable.",
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/grb030329.jpg",
+     "caption": "2003: GRB 030329 and its supernova, seen in the same light.",
+     "credit": "ESO",
+     "note": "Telescope image — real observation, false colour where applicable.",
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/gemini.jpg",
+     "caption": "Within hours, ground observatories classify what kind of death it was.",
+     "credit": "Denys (fr) · CC BY 3.0",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.7
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/atca.jpg",
+     "caption": "X-ray and radio follow-up confirms the picture.",
+     "credit": "Catherine · CC BY-SA 2.0",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.85
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/grb050724.jpg",
+     "caption": "JWST confirmed the same story for GRB 221009A: a Type Ic supernova.",
+     "credit": "ESO",
+     "note": "Telescope image — real observation, false colour where applicable.",
+     "dim": 0.9,
+     "stat": [
+      "Type Ic",
+      "Supernova type confirmed for GRB 221009A"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "num": "04",
+   "title": "S04",
+   "sub": "",
+   "audio": ".cache/ep48_build/audio/S04.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/kilonova.jpg",
+     "caption": "17 August 2017: a kilonova appeared in the galaxy NGC 4993.",
+     "credit": "ESO / N. R. Tanvir et al.",
+     "note": "Telescope image — real observation, false colour where applicable.",
+     "dim": 0.95,
+     "crop": [
+      0,
+      0,
+      1370,
+      1317
+     ]
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/vlt_lgs.jpg",
+     "caption": "LIGO heard the merger; Fermi saw the burst 1.7 seconds later.",
+     "credit": "ESO / H. H. Heyer",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/grb050724.jpg",
+     "caption": "GRB 050724 — a short burst, caught by Swift in 2005.",
+     "credit": "ESO",
+     "note": "Telescope image — real observation, false colour where applicable.",
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/gemini.jpg",
+     "caption": "Gold, platinum, uranium — forged in the debris of that collision.",
+     "credit": "Denys (fr) · CC BY 3.0",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.7
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/vela_snr.jpg",
+     "caption": "The heavy elements in jewellery were made in events like this.",
+     "credit": "CTIO / NOIRLab / DOE / NSF / AURA",
+     "note": "Telescope image — real observation, false colour where applicable.",
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/vlt_laser.jpg",
+     "caption": "Gravitational waves and light, from the same collision.",
+     "credit": "ESO / Y. Beletsky",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.92,
+     "stat": [
+      "1.7 s",
+      "Delay between GW170817 and GRB 170817A"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "num": "05",
+   "title": "S05",
+   "sub": "",
+   "audio": ".cache/ep48_build/audio/S05.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/grb050724.jpg",
+     "caption": "Prompt emission: shocks inside the jet collide and radiate.",
+     "credit": "ESO",
+     "note": "Telescope image — real observation, false colour where applicable.",
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/nasa_grb1.jpg",
+     "caption": "Then the jet rams into surrounding gas — the afterglow begins.",
+     "credit": "NASA / Swift / Goddard",
+     "note": "Telescope image — real observation, false colour where applicable.",
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/atca.jpg",
+     "caption": "Radio afterglow can remain visible for months, sometimes years.",
+     "credit": "Catherine · CC BY-SA 2.0",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.85
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/vlt_lgs.jpg",
+     "caption": "Because the jet is narrow, we see only a slice of the true energy.",
+     "credit": "ESO / H. H. Heyer",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/grb030329.jpg",
+     "caption": "Correct for the beam, and the energy estimate rises again.",
+     "credit": "ESO",
+     "note": "Telescope image — real observation, false colour where applicable.",
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/lst1_mw.jpg",
+     "caption": "Energy on a scale no laboratory can reach.",
+     "credit": "Whyistheskyblue1 · CC BY-SA 4.0",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.92,
+     "stat": [
+      "10⁵³ erg",
+      "Isotropic-equivalent energy, typical long burst"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "num": "06",
+   "title": "S06",
+   "sub": "",
+   "audio": ".cache/ep48_build/audio/S06.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/nasa_grb1.jpg",
+     "caption": "9 October 2022: the brightest burst ever recorded.",
+     "credit": "NASA / Swift / Goddard",
+     "note": "Telescope image — real observation, false colour where applicable.",
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/grb030329.jpg",
+     "caption": "It broke the optical afterglow record held since GRB 030329.",
+     "credit": "ESO",
+     "note": "Telescope image — real observation, false colour where applicable.",
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/vlt_laser.jpg",
+     "caption": "Observatories worldwide repointed within hours.",
+     "credit": "ESO / Y. Beletsky",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/lst1.jpg",
+     "caption": "LHAASO caught photons up to 18 TeV from the same event.",
+     "credit": "BigSlave · CC BY-SA 4.0",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/atca.jpg",
+     "caption": "Its X-ray afterglow was about a thousand times brighter than usual.",
+     "credit": "Catherine · CC BY-SA 2.0",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.85
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/nasa_grb1.jpg",
+     "caption": "More energetic than anything the LHC can produce.",
+     "credit": "NASA / Swift / Goddard",
+     "note": "Telescope image — real observation, false colour where applicable.",
+     "dim": 0.95,
+     "stat": [
+      "18 TeV",
+      "Highest-energy photon attributed to a GRB"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "num": "07",
+   "title": "S07",
+   "sub": "",
+   "audio": ".cache/ep48_build/audio/S07.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/lst1.jpg",
+     "caption": "MAGIC and HESS opened TeV astronomy of gamma-ray burst afterglows.",
+     "credit": "BigSlave · CC BY-SA 4.0",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/magic_lst.jpg",
+     "caption": "Cherenkov light from an air shower is faint — and lasts nanoseconds.",
+     "credit": "H. Zell · CC BY-SA 3.0",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.85
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/hess.jpg",
+     "caption": "HESS in Namibia is one of the arrays doing this work.",
+     "credit": "Hp. Baumeler · CC BY-SA 4.0",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.8
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/lst1_mw.jpg",
+     "caption": "CTAO’s LST-1 followed the BOAT for twenty days.",
+     "credit": "Whyistheskyblue1 · CC BY-SA 4.0",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/vlt_laser.jpg",
+     "caption": "Space telescopes and ground arrays now work the same explosion.",
+     "credit": "ESO / Y. Beletsky",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/lst1.jpg",
+     "caption": "Above roughly 100 GeV, the ground takes over.",
+     "credit": "BigSlave · CC BY-SA 4.0",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.92,
+     "stat": [
+      ">100 GeV",
+      "Where ground-based Cherenkov arrays take over"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "num": "08",
+   "title": "S08",
+   "sub": "",
+   "audio": ".cache/ep48_build/audio/S08.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/gemini.jpg",
+     "caption": "Robotic telescopes respond within seconds of an alert.",
+     "credit": "Denys (fr) · CC BY 3.0",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.7
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/atca.jpg",
+     "caption": "Radio arrays keep following the fading afterglow for months.",
+     "credit": "Catherine · CC BY-SA 2.0",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.85
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/nasa_grb1.jpg",
+     "caption": "Fermi’s GBM has logged more than 3,800 bursts.",
+     "credit": "NASA / Swift / Goddard",
+     "note": "Telescope image — real observation, false colour where applicable.",
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/vlt_lgs.jpg",
+     "caption": "SVOM and Einstein Probe joined the alert network in 2024.",
+     "credit": "ESO / H. H. Heyer",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/swift_model.jpg",
+     "caption": "Swift, still flying more than twenty years after launch.",
+     "credit": "Model photograph · CC BY-SA (Wikimedia)",
+     "note": "Photograph of a satellite model — not flight hardware.",
+     "dim": 0.55
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/magic_lst.jpg",
+     "caption": "A global machine for catching explosions.",
+     "credit": "H. Zell · CC BY-SA 3.0",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.85,
+     "stat": [
+      "~238 / yr",
+      "Bursts detected by Fermi’s GBM each year"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "num": "09",
+   "title": "S09",
+   "sub": "",
+   "audio": ".cache/ep48_build/audio/S09.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/kilonova.jpg",
+     "caption": "Bursts light the way to the early universe.",
+     "credit": "ESO / N. R. Tanvir et al.",
+     "note": "Telescope image — real observation, false colour where applicable.",
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/vela_snr.jpg",
+     "caption": "They also show us what stars leave behind.",
+     "credit": "CTIO / NOIRLab / DOE / NSF / AURA",
+     "note": "Telescope image — real observation, false colour where applicable.",
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/kilonova.jpg",
+     "caption": "And they show where the heavy elements came from.",
+     "credit": "ESO / N. R. Tanvir et al.",
+     "note": "Telescope image — real observation, false colour where applicable.",
+     "dim": 0.95,
+     "crop": [
+      0,
+      0,
+      1370,
+      1317
+     ]
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/casA.jpg",
+     "caption": "Some of that material is now inside you.",
+     "credit": "NASA / CXC / SAO",
+     "note": "Telescope image — real observation, false colour where applicable.",
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/grb030329.jpg",
+     "caption": "Thirteen billion years of history, in a single flash.",
+     "credit": "ESO",
+     "note": "Telescope image — real observation, false colour where applicable.",
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep48_build/raw/vlt_laser.jpg",
+     "caption": "The furthest bursts probe the first stars.",
+     "credit": "ESO / Y. Beletsky",
+     "note": "Archival photograph — not live footage.",
+     "dim": 0.92,
+     "stat": [
+      "z ≈ 9",
+      "Most distant burst redshifts measured"
+     ]
+    }
+   ]
+  }
+ ]
+}

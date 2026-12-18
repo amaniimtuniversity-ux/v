@@ -1,0 +1,293 @@
+{
+ "ep": 41,
+ "title": [
+  "THE MARS SAMPLE RETURN",
+  "BRINGING MARS HOME"
+ ],
+ "tagline": "Status snapshot: 24 November 2026 \u2014 the samples are still on Mars",
+ "cta": "Next topic? Tell us in the comments.",
+ "outro_sub": "Sources, image credits and music attribution are in the description.",
+ "music": ".cache/ep41_build/raw/music.mp3",
+ "workdir": "/home/user/.cache/ep41_build",
+ "out": "ep41_mars_sample_return.mp4",
+ "short_prefix": "ep41_short",
+ "short_chapters": [
+  "S02",
+  "S04",
+  "S00"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "num": "01",
+   "title": "The Samples Are Still On Mars",
+   "sub": "A scientific goal, not a completed delivery",
+   "audio": ".cache/ep41_build/audio/S00.wav",
+   "shots": [
+    {
+     "img": ".cache/ep41_build/raw/n49.jpg",
+     "caption": "First sample tube placed on Mars \u2014 December 2022",
+     "credit": "NASA/JPL-Caltech/MSSS"
+    },
+    {
+     "img": ".cache/ep41_build/raw/n27.jpg",
+     "caption": "Camera-composited rover selfie, Three Forks, 2023",
+     "credit": "NASA/JPL-Caltech/MSSS"
+    },
+    {
+     "img": ".cache/ep41_build/raw/n35.jpg",
+     "caption": "Perseverance view of the delta in Jezero Crater",
+     "credit": "NASA/JPL-Caltech"
+    },
+    {
+     "img": ".cache/ep41_build/raw/n31.jpg",
+     "caption": "Final depot tube: witness tube, 28 January 2023",
+     "credit": "NASA/JPL-Caltech/MSSS"
+    },
+    {
+     "img": ".cache/ep41_build/raw/n00.jpg",
+     "caption": "Sample tube photographed on Earth",
+     "credit": "NASA/JPL-Caltech"
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "num": "02",
+   "title": "Why Bring Martian Rocks Home?",
+   "sub": "Context a meteorite cannot carry",
+   "audio": ".cache/ep41_build/audio/S01.wav",
+   "shots": [
+    {
+     "img": ".cache/ep41_build/raw/n18.jpg",
+     "caption": "Perseverance's first cored Mars rock in a sample tube",
+     "credit": "NASA/JPL-Caltech"
+    },
+    {
+     "img": ".cache/ep41_build/raw/n36.jpg",
+     "caption": "Two sampling locations in Jezero's delta",
+     "credit": "NASA/JPL-Caltech"
+    },
+    {
+     "img": ".cache/ep41_build/raw/n24.jpg",
+     "caption": "Bennu sample lab \u2014 analogy, not a Mars facility",
+     "credit": "NASA"
+    },
+    {
+     "img": ".cache/ep41_build/raw/n25.jpg",
+     "caption": "Bennu sample handling \u2014 not a returned Mars sample",
+     "credit": "NASA"
+    },
+    {
+     "img": ".cache/ep41_build/raw/n05.jpg",
+     "caption": "Sample tube in Perseverance's coring drill",
+     "credit": "NASA/JPL-Caltech"
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "num": "03",
+   "title": "Collect, Seal & Document",
+   "sub": "Coring, sealing and a surface depot",
+   "audio": ".cache/ep41_build/audio/S02.wav",
+   "shots": [
+    {
+     "img": ".cache/ep41_build/raw/n56.jpg",
+     "caption": "Sealing Perseverance's first sample",
+     "credit": "NASA/JPL-Caltech"
+    },
+    {
+     "img": ".cache/ep41_build/raw/n04.jpg",
+     "caption": "Swabbing Perseverance sample tubes",
+     "credit": "NASA/JPL-Caltech"
+    },
+    {
+     "img": ".cache/ep41_build/raw/n52.jpg",
+     "caption": "Sample caching system doors",
+     "credit": "NASA/JPL-Caltech"
+    },
+    {
+     "img": ".cache/ep41_build/raw/n09.jpg",
+     "caption": "Perseverance's bit carousel",
+     "credit": "NASA/JPL-Caltech"
+    },
+    {
+     "img": ".cache/ep41_build/raw/n02.jpg",
+     "caption": "Installing Perseverance's sample tubes",
+     "credit": "NASA/JPL-Caltech"
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "num": "04",
+   "title": "The Historical Return Chain",
+   "sub": "Ground tests and physical models only",
+   "audio": ".cache/ep41_build/audio/S03.wav",
+   "shots": [
+    {
+     "img": ".cache/ep41_build/raw/n60.jpg",
+     "caption": "Physical concept model, 2020 \u2014 not flight hardware",
+     "credit": "NASA/JPL-Caltech"
+    },
+    {
+     "img": ".cache/ep41_build/raw/n12.jpg",
+     "caption": "Historical lander prototype ground test",
+     "credit": "NASA/JPL-Caltech"
+    },
+    {
+     "img": ".cache/ep41_build/raw/n50.jpg",
+     "caption": "Testing a sample drop in the Mars Yard",
+     "credit": "NASA/JPL-Caltech"
+    },
+    {
+     "img": ".cache/ep41_build/raw/n16.jpg",
+     "caption": "Full-size lander footpad ground test",
+     "credit": "NASA/JPL-Caltech"
+    },
+    {
+     "img": ".cache/ep41_build/raw/n17.jpg",
+     "caption": "Engineers review ground-test data",
+     "credit": "NASA/JPL-Caltech"
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "num": "05",
+   "title": "Launching From Another Planet",
+   "sub": "A rocket that has to leave Mars",
+   "audio": ".cache/ep41_build/audio/S04.wav",
+   "shots": [
+    {
+     "img": ".cache/ep41_build/raw/n59.jpg",
+     "caption": "Mars Ascent Vehicle development motor \u2014 Earth ground test, 2023",
+     "credit": "NASA"
+    },
+    {
+     "img": ".cache/ep41_build/raw/n13.jpg",
+     "caption": "Sample recovery helicopter model gets a test",
+     "credit": "NASA/JPL-Caltech"
+    },
+    {
+     "img": ".cache/ep41_build/raw/n60.jpg",
+     "caption": "Physical orbiting sample container model, 2020 \u2014 not flight hardware",
+     "credit": "NASA/JPL-Caltech"
+    },
+    {
+     "img": ".cache/ep41_build/raw/n17.jpg",
+     "caption": "Engineers review ground-test data",
+     "credit": "NASA/JPL-Caltech"
+    },
+    {
+     "img": ".cache/ep41_build/raw/n16.jpg",
+     "caption": "Full-size lander footpad test",
+     "credit": "NASA/JPL-Caltech"
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "num": "06",
+   "title": "Safe Return, Trustworthy Science",
+   "sub": "Containment and laboratory handling",
+   "audio": ".cache/ep41_build/audio/S05.wav",
+   "shots": [
+    {
+     "img": ".cache/ep41_build/raw/n24.jpg",
+     "caption": "Bennu asteroid sample lab \u2014 analogy, not a Mars receiving facility",
+     "credit": "NASA"
+    },
+    {
+     "img": ".cache/ep41_build/raw/n25.jpg",
+     "caption": "Bennu sample handling \u2014 not a returned Mars sample",
+     "credit": "NASA"
+    },
+    {
+     "img": ".cache/ep41_build/raw/n26.jpg",
+     "caption": "Vial with a Bennu sample \u2014 asteroid analogy, not Mars material",
+     "credit": "NASA"
+    },
+    {
+     "img": ".cache/ep41_build/raw/n50.jpg",
+     "caption": "Testing a sample drop in the Mars Yard",
+     "credit": "NASA/JPL-Caltech"
+    },
+    {
+     "img": ".cache/ep41_build/raw/n57.jpg",
+     "caption": "CacheCam image of Perseverance's 14th rock sample",
+     "credit": "NASA/JPL-Caltech"
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "num": "07",
+   "title": "A New Study, Not A Flight Date",
+   "sub": "A strategy assessment is not a launch commitment",
+   "audio": ".cache/ep41_build/audio/S06.wav",
+   "shots": [
+    {
+     "img": ".cache/ep41_build/raw/n29.jpg",
+     "caption": "WATSON photomontage of the Three Forks depot",
+     "credit": "NASA/JPL-Caltech"
+    },
+    {
+     "img": ".cache/ep41_build/raw/n30.jpg",
+     "caption": "Annotated rover selfie with sample tubes",
+     "credit": "NASA/JPL-Caltech"
+    },
+    {
+     "img": ".cache/ep41_build/raw/n31.jpg",
+     "caption": "WATSON documents the final tube dropped at Three Forks",
+     "credit": "NASA/JPL-Caltech/MSSS"
+    },
+    {
+     "img": ".cache/ep41_build/raw/n49.jpg",
+     "caption": "First tube placed on Mars \u2014 December 2022",
+     "credit": "NASA/JPL-Caltech/MSSS"
+    },
+    {
+     "img": ".cache/ep41_build/raw/n36.jpg",
+     "caption": "Two sampling locations in Jezero's delta",
+     "credit": "NASA/JPL-Caltech"
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "num": "08",
+   "title": "The Science Is Worth The Questions",
+   "sub": "What is proven and what is still open",
+   "audio": ".cache/ep41_build/audio/S07.wav",
+   "shots": [
+    {
+     "img": ".cache/ep41_build/raw/n35.jpg",
+     "caption": "Perseverance view of the delta in Jezero Crater",
+     "credit": "NASA/JPL-Caltech"
+    },
+    {
+     "img": ".cache/ep41_build/raw/n27.jpg",
+     "caption": "Camera-composited rover selfie, Three Forks, 2023",
+     "credit": "NASA/JPL-Caltech/MSSS"
+    },
+    {
+     "img": ".cache/ep41_build/raw/n00.jpg",
+     "caption": "Sample tube photographed on Earth",
+     "credit": "NASA/JPL-Caltech"
+    },
+    {
+     "img": ".cache/ep41_build/raw/n18.jpg",
+     "caption": "Perseverance's first cored Mars rock in a sample tube",
+     "credit": "NASA/JPL-Caltech"
+    },
+    {
+     "img": ".cache/ep41_build/raw/n02.jpg",
+     "caption": "Installing Perseverance's sample tubes",
+     "credit": "NASA/JPL-Caltech"
+    }
+   ]
+  }
+ ]
+}

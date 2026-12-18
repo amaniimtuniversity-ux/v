@@ -1,0 +1,532 @@
+{
+ "ep": 58,
+ "title": "Gravitational Lensing: Nature's Telescope",
+ "tagline": "1919 \u2014 when gravity was caught bending starlight",
+ "cta": "If every path to your eye is bent, what does looking straight mean? Tell us below.",
+ "outro_sub": "Full credits and sources are in the description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep58",
+ "music": "/home/user/.cache/ep58/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 10.0,
+ "outro": 32.0,
+ "gap": 4.5,
+ "out": "/home/user/ep58_lensing.mp4",
+ "short_prefix": "/home/user/ep58_short",
+ "short_chapters": [
+  "S00",
+  "S07",
+  "S08"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "audio": "/home/user/.cache/ep58/audio/S00.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/twin.jpg",
+     "caption": "1979. Two quasars, six arcseconds apart. Identical spectra.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "1979",
+      "one object, two images"
+     ],
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/cross2.jpg",
+     "caption": "One quasar. Four images. Nothing about it is a mistake.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2237+0305",
+      "the Einstein Cross"
+     ],
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/twin.jpg",
+     "caption": "A galaxy in between bent the light. Gravity was the lens.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "audio": "/home/user/.cache/ep58/audio/X1.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/euclid_ring.jpg",
+     "caption": "Euclid found a complete ring around a nearby galaxy.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/cross2.jpg",
+     "caption": "Light takes every path the geometry allows.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      300,
+      300,
+      1900,
+      1900
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "audio": "/home/user/.cache/ep58/audio/S01.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/eclipse_orig.jpg",
+     "caption": "1919. Two expeditions. One eclipse. Einstein was right.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      0,
+      0,
+      2800,
+      2050
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/eclipse_orig.jpg",
+     "caption": "Starlight bent by 1.75 arcseconds at the Sun\u2019s edge.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep58/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/euclid_ring.jpg",
+     "caption": "Source, lens, observer. Two, four, or infinite images.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      700,
+      700,
+      2100,
+      2100
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/petals.jpg",
+     "caption": "Four images of one quasar, arranged by a galaxy\u2019s mass.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      0,
+      0,
+      1080,
+      1113
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/cross2.jpg",
+     "caption": "The shape of the arcs is a map of the mass.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      300,
+      300,
+      1900,
+      1900
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/home/user/.cache/ep58/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/a1689.jpg",
+     "caption": "Strong lensing: rings and arcs, from the mass of a cluster.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/a2218.jpg",
+     "caption": "Weak lensing: no single image, just millions of shapes pulled.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/bullet_decam.jpg",
+     "caption": "Microlensing: a star brightens for a few days, then stops.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "audio": "/home/user/.cache/ep58/audio/X2.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/a2218z1.jpg",
+     "caption": "Behind every arc is a galaxy nobody could have seen alone.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      0,
+      0,
+      2150,
+      2066
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/a1689_jwst.jpg",
+     "caption": "A magnifying glass made of dark matter.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep58/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/a2218.jpg",
+     "caption": "Abell 2218: a cluster used as a cosmic microscope.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      300,
+      300,
+      2500,
+      2500
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/a2218z1.jpg",
+     "caption": "Galaxies 13 billion years away, visible only because of the arc.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/a1689_jwst.jpg",
+     "caption": "James Webb reads the first chapters of the universe this way.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      400,
+      0,
+      2400,
+      1094
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/home/user/.cache/ep58/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/a1689.jpg",
+     "caption": "Arcs measure mass. Not light. Mass.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      400,
+      400,
+      2300,
+      2300
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/a1689_jwst.jpg",
+     "caption": "Abell 1689 turned out to be heavier than its stars.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/bullet.jpg",
+     "caption": "The rest is mass that reflects no light at all.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "audio": "/home/user/.cache/ep58/audio/X3.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/euclid_ring.jpg",
+     "caption": "Lensing is the only way to weigh what you cannot see.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/refsdal.jpg",
+     "caption": "Weight, mapped by distortion.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep58/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/bullet.jpg",
+     "caption": "The Bullet Cluster: hot gas lags behind, mass does not.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      500,
+      0,
+      2300,
+      1174
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/bullet_decam.jpg",
+     "caption": "Two clusters colliding at four thousand kilometres per second.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      400,
+      0,
+      2400,
+      1518
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/a1689.jpg",
+     "caption": "Weak lensing turns millions of galaxies into one map of structure.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "audio": "/home/user/.cache/ep58/audio/S07.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/refsdal.jpg",
+     "caption": "Four images mean four paths. Four paths mean four arrival times.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      600,
+      600,
+      1800,
+      1800
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/refsdal_future.jpg",
+     "caption": "SN Refsdal, predicted to reappear. It reappeared in 2015.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/refsdal.jpg",
+     "caption": "Time delays give the expansion rate of the universe.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "audio": "/home/user/.cache/ep58/audio/X4.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/twin.jpg",
+     "caption": "Two images were the first clue.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/euclid_ring.jpg",
+     "caption": "A hundred thousand more are coming.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      700,
+      700,
+      2100,
+      2100
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/home/user/.cache/ep58/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/euclid_ring.jpg",
+     "caption": "12 November 2026. Euclid released the largest lens catalogue ever.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "12 Nov 2026",
+      "15,000 lens candidates"
+     ],
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/petals.jpg",
+     "caption": "Fifteen thousand candidates. More than every earlier catalogue combined.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      0,
+      0,
+      1080,
+      1113
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/euclid_ring.jpg",
+     "caption": "NGC 6505: a complete Einstein ring, 2.5 arcseconds wide.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95,
+     "crop": [
+      500,
+      500,
+      2300,
+      2300
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "audio": "/home/user/.cache/ep58/audio/S09.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/twin.jpg",
+     "caption": "Every image of the sky has already been bent.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep58/img/a1689_jwst.jpg",
+     "caption": "So what does seeing something directly even mean?",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": 0.95
+    }
+   ]
+  }
+ ]
+}

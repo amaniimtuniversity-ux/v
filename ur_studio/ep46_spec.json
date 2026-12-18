@@ -1,0 +1,404 @@
+{
+ "ep": 46,
+ "title": "Gaia: Mapping the Milky Way",
+ "tagline": "One spacecraft, two billion stars, and the map of our own galaxy",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep46_build",
+ "music": ".cache/ep46_build/music/bed_380.mp3",
+ "out": "ep46_gaia.mp4",
+ "short_prefix": "ep46_short",
+ "short_chapters": [
+  "S01",
+  "S04",
+  "S06"
+ ],
+ "cta": "Which topic should we map next? Tell us in the comments.",
+ "outro_sub": "Image credits, sources and music attribution are in the description.",
+ "chapters": [
+  {
+   "id": "S00",
+   "num": "00",
+   "title": "Opening",
+   "sub": "",
+   "audio": ".cache/ep46_build/audio/S00.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_eso.jpg",
+     "caption": "We live inside this galaxy — so no one can photograph it from outside.",
+     "credit": "ESO / S. Brunier",
+     "note": "Archival photograph — not live footage."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_arch.jpg",
+     "caption": "Everything we know about its shape comes from measuring its stars.",
+     "credit": "Bruno Gilli / ESO",
+     "note": "Archival photograph — not live footage."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/gaia_spacecraft.jpg",
+     "caption": "Gaia: a European spacecraft launched on 19 December 2013.",
+     "credit": "ESA",
+     "note": "Archival photograph — not live footage."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_lasilla_arch.jpg",
+     "caption": "For eleven years it scanned the sky, one measurement at a time.",
+     "credit": "P. Horálek / ESO",
+     "note": "Archival photograph — not live footage."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_paranal.jpg",
+     "caption": "Its fourth data release opens to the whole world on 2 December 2026.",
+     "credit": "F. Char / ESO",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "2 DEC 2026",
+      "Gaia DR4 opens in the ESA archive"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "num": "01",
+   "title": "Parallax",
+   "sub": "",
+   "audio": ".cache/ep46_build/audio/S01.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/gaia_from_earth.jpg",
+     "caption": "A moving point among fixed stars: Gaia, tracked from Earth.",
+     "credit": "European Space Agency",
+     "note": "Archival photograph — not live footage."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_slice.jpg",
+     "caption": "Nearby stars shift against distant ones as Earth goes round the Sun.",
+     "credit": "ESO / Y. Beletsky",
+     "note": "Archival photograph — not live footage."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_cascade.jpg",
+     "caption": "That tiny shift is parallax — the oldest trick in astronomy.",
+     "credit": "ESO / S. Brunier",
+     "note": "Archival photograph — not live footage."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/gaia_cleanroom.jpg",
+     "caption": "Gaia uses two telescopes on one payload, fixed 106.5° apart.",
+     "credit": "ESA / L. Guilpain",
+     "note": "Archival photograph — not live footage."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_airglow.jpg",
+     "caption": "Its goal: positions good to a millionth of an arcsecond.",
+     "credit": "Jean-Marc Lecleire / PNA / ESO",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "1 µas",
+      "Roughly the width of a coin seen on the Moon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "num": "02",
+   "title": "Machine",
+   "sub": "",
+   "audio": ".cache/ep46_build/audio/S02.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/gaia_spacecraft.jpg",
+     "caption": "The camera: 106 CCDs, close to a billion pixels, the largest flown in space.",
+     "credit": "ESA",
+     "note": "Archival photograph — not live footage."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/gaia_model_esoc.jpg",
+     "caption": "Gaia's avionics model arriving at ESA's operations centre before launch.",
+     "credit": "ESA_events (CC BY-SA 2.0)",
+     "note": "Archival photograph — not live footage."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_vlt.jpg",
+     "caption": "Each star crossed that focal plane about 70 times during the mission.",
+     "credit": "M. Cabral / ESO",
+     "note": "Archival photograph — not live footage."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_lasilla_planet.jpg",
+     "caption": "A spectrometer watched light stretched and squeezed by each star’s motion.",
+     "credit": "ESO / P. Horálek",
+     "note": "Archival photograph — not live footage."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_residencia.jpg",
+     "caption": "From L2, 1.5 million km from Earth, the view stays quiet.",
+     "credit": "Y. Beletsky (LCO) / ESO",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "L2",
+      "1.5 million km from Earth"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "num": "03",
+   "title": "Map",
+   "sub": "",
+   "audio": ".cache/ep46_build/audio/S03.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_eso.jpg",
+     "caption": "The 2022 release carried positions and brightness for about 1.8 billion stars.",
+     "credit": "ESO / S. Brunier",
+     "note": "Archival photograph — not live footage."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_arch.jpg",
+     "caption": "It showed the galactic disc is not flat — it is warped.",
+     "credit": "Bruno Gilli / ESO",
+     "note": "Archival photograph — not live footage."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_cascade.jpg",
+     "caption": "It traced streams of stars from galaxies the Milky Way once swallowed.",
+     "credit": "ESO / S. Brunier",
+     "note": "Archival photograph — not live footage."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_paranal.jpg",
+     "caption": "It even measured the Sun’s own acceleration through the Galaxy.",
+     "credit": "F. Char / ESO",
+     "note": "Archival photograph — not live footage."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_lasilla_arch.jpg",
+     "caption": "A catalogue, not a picture: the Galaxy as a system in motion.",
+     "credit": "P. Horálek / ESO",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "1.8 BILLION",
+      "Stars in Gaia’s third data release (2022)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "num": "04",
+   "title": "Black Holes",
+   "sub": "",
+   "audio": ".cache/ep46_build/audio/S04.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_residencia.jpg",
+     "caption": "Some black holes give nothing away: no gas, no X-rays, no glow.",
+     "credit": "Y. Beletsky (LCO) / ESO",
+     "note": "Archival photograph — not live footage."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/gaia_from_earth.jpg",
+     "caption": "So Gaia watches the companion star instead — a wobble in its path.",
+     "credit": "European Space Agency",
+     "note": "Archival photograph — not live footage."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_vlt.jpg",
+     "caption": "In 2024 the wobble revealed BH3, about 33 solar masses.",
+     "credit": "M. Cabral / ESO",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "2,000 ly",
+      "Distance to Gaia BH3, the most massive stellar black hole known"
+     ]
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_airglow.jpg",
+     "caption": "Invisible mass, exposed by the motion of what we can see.",
+     "credit": "Jean-Marc Lecleire / PNA / ESO",
+     "note": "Archival photograph — not live footage."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_lasilla_planet.jpg",
+     "caption": "The same method finds planets: a star rocking back and forth.",
+     "credit": "ESO / P. Horálek",
+     "note": "Archival photograph — not live footage."
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "num": "05",
+   "title": "Farewell",
+   "sub": "",
+   "audio": ".cache/ep46_build/audio/S05.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/gaia_spacecraft.jpg",
+     "caption": "Cold-gas thrusters kept Gaia pointed — and early in 2025 they ran out.",
+     "credit": "ESA",
+     "note": "Archival photograph — not live footage."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_eso.jpg",
+     "caption": "On 15 January 2025, Gaia took its last science observation.",
+     "credit": "ESO / S. Brunier",
+     "note": "Archival photograph — not live footage."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_arch.jpg",
+     "caption": "On 27 March 2025 it was switched off, in a safe orbit around the Sun.",
+     "credit": "Bruno Gilli / ESO",
+     "note": "Archival photograph — not live footage."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_paranal.jpg",
+     "caption": "Ten and a half years of sky, and then silence.",
+     "credit": "F. Char / ESO",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "10.5 YEARS",
+      "Total time Gaia spent surveying the sky"
+     ]
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_slice.jpg",
+     "caption": "The spacecraft is finished. The data is not.",
+     "credit": "ESO / Y. Beletsky",
+     "note": "Archival photograph — not live footage."
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "num": "06",
+   "title": "DR4",
+   "sub": "",
+   "audio": ".cache/ep46_build/audio/S06.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_lasilla_arch.jpg",
+     "caption": "2 December 2026: DR4 opens, Gaia’s first principal data release.",
+     "credit": "P. Horálek / ESO",
+     "note": "Archival photograph — not live footage."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_residencia.jpg",
+     "caption": "66 months of observations, from July 2014 to January 2020.",
+     "credit": "Y. Beletsky (LCO) / ESO",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "400 TB",
+      "Roughly 40 times the size of the previous Gaia release"
+     ]
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_cascade.jpg",
+     "caption": "About 2.8 billion sources processed, roughly 2 billion of them high quality.",
+     "credit": "ESO / S. Brunier",
+     "note": "Archival photograph — not live footage."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_vlt.jpg",
+     "caption": "For the first time, each star’s full time series becomes public.",
+     "credit": "M. Cabral / ESO",
+     "note": "Archival photograph — not live footage."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_eso.jpg",
+     "caption": "Astronomers see how a star changed, not just its average value.",
+     "credit": "ESO / S. Brunier",
+     "note": "Archival photograph — not live footage."
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "num": "07",
+   "title": "Legacy",
+   "sub": "",
+   "audio": ".cache/ep46_build/audio/S07.wav",
+   "shots": [
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_airglow.jpg",
+     "caption": "DR4 covers only the first five and a half years of the mission.",
+     "credit": "Jean-Marc Lecleire / PNA / ESO",
+     "note": "Archival photograph — not live footage."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_arch.jpg",
+     "caption": "DR5, the complete survey, is expected around 2030.",
+     "credit": "Bruno Gilli / ESO",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "~2030",
+      "Planned release of Gaia DR5, the full mission"
+     ]
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_lasilla_planet.jpg",
+     "caption": "In DR5, proper motions will be about 2.8 times sharper than in DR4.",
+     "credit": "ESO / P. Horálek",
+     "note": "Archival photograph — not live footage."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_paranal.jpg",
+     "caption": "Gaia’s lasting gift is a reference frame: the sky’s own coordinate system.",
+     "credit": "F. Char / ESO",
+     "note": "Archival photograph — not live footage."
+    },
+    {
+     "type": "hero",
+     "img": ".cache/ep46_build/raw/mw_residencia.jpg",
+     "caption": "A silent spacecraft, and a map that will outlive us all.",
+     "credit": "Y. Beletsky (LCO) / ESO",
+     "note": "Archival photograph — not live footage."
+    }
+   ]
+  }
+ ]
+}

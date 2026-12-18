@@ -1,0 +1,209 @@
+UNSEEN REALITY — EPISODE 62
+"ARYABHATA & THE ANCIENT INDIAN STAR WATCHERS"
+FACT CHECK + SOURCES
+Prepared 2026-11-24. Every claim spoken in the narration, with its check status.
+
+====================================================================
+A. CLAIMS CHECKED “SOLID” (safe to defend in comments)
+====================================================================
+1. Aryabhata was born in 476 CE.
+   Standard scholarly consensus, derived from his own statement in the
+   Aryabhatiya (Kalakriya) that he was 23 when he wrote it at the end of
+   the Kali yuga year 3600 = 499 CE.
+   Sources: Britannica "Aryabhata"; Wikipedia "Aryabhata"; INSA
+   (Indian National Science Academy) biographical memoir on Aryabhata.
+
+2. The Aryabhatiya was composed in 499 CE (Kali 3600).
+   Same sources as above; the date is internal to the text.
+
+3. It contains 121 verses in four padas: Gitika (13), Ganita (33),
+   Kalakriya (25), Gola (50).
+   Source: Aryabhatiya critical editions (Kern; Shukla & Sarma, Indian
+   National Science Academy, 1976) — verse counts as standard.
+
+4. Written in arya metre; versified so it could be memorised and
+   recited, with prose explanation left to commentaries.
+   Source: Shukla & Sarma introduction; David Pingree, "Astronomy and
+   Astrology in India", Dictionary of Scientific Biography.
+
+5. Alphabetic (aksara) numeration: the Ganita pada's opening verses give
+   a system where consonants carry values; the work is therefore full of
+   numbers written as words/syllables.
+   Source: Aryabhatiya, Ganita 1-2; Pingree (1970).
+
+6. Pi = 62,832 / 20,000 = 3.1416, expressed in Ganita pada verse 10, with
+   the word "asanna" (approaching / near) used for the value.
+   Error versus true pi ≈ 7.35 x 10^-6 (about 0.00023%).
+   Source: Aryabhatiya Ganita 10, translations by Shukla & Sarma and by
+   Walter Eugene Clark (1930, University of Chicago Press — public domain
+   English translation, still the easiest to quote).
+   NOTE: A.K. Bag ("Aryabhata, the great Indian mathematician", 1979)
+   argued "asanna" implies Aryabhata knew pi is irrational. This is an
+   interpretation, not a fact — the script says only "he called it
+   approaching", which is textually safe.
+
+7. Sine table: 24 values at 3.75-degree intervals, R = 3438 (the number
+   of minutes of arc in one radian, since 2*pi*3438/21600 ≈ 1).
+   Source: Aryabhatiya, Ganita 12; Pingree; Glen Van Brummelen,
+   "The Mathematics of the Heavens and the Earth" (Princeton, 2009).
+   Check: 3.75 deg x 24 = 90 deg. 21600 minutes of arc = 360 deg, so
+   R = 21600/(2*pi) = 3437.75 → 3438. Consistent.
+
+8. Etymology jya → jiba → jaib → sinus → sine.
+   Source: standard history-of-mathematics account (Van Brummelen;
+   Boyer, "A History of Mathematics"). The Arabic transliteration of
+   Sanskrit jya/jiva was jiba, written jb without vowels; later readers
+   read jb as jaib = "fold/pocket/bosom"; Gerard of Cremona's Latin
+   translations rendered it sinus ("fold, bosom"), which became sine.
+   Script states this as a chain of language, which is accurate.
+
+9. Earth's rotation, Gitika verse 3-6: 1,582,237,500 rotations of the
+   Earth in a yuga; the resulting sidereal day is 23 h 56 min 4.1 s.
+   Source: Clark translation (1930), Gitika 3-6; arithmetic checked:
+   1,582,237,500 / 1,577,917,500 (days in a yuga) = 1.0027379... →
+   86,164.1 s = 23:56:4.1. Modern sidereal day = 86,164.0905 s.
+   Script says "4.1 vs 4.09" — correct.
+
+10. Sidereal year: 365 d 6 h 12 min 30 s = 365.25858 days (error ~3 min
+    20 s against the modern value 365.25636 d).
+    Source: Aryabhatiya, Kalakriya / Gitika; standard tables.
+
+11. The boat verse — Gola pada 9: a man in a boat moving forward sees
+    stationary objects moving backward; likewise the fixed stars are seen
+    by observers at Lanka (the equator) as moving westward.
+    Source: Clark translation of Gola 9; this is the standard citation
+    for Aryabhata's rotation argument.
+
+12. Eclipses explained by shadow, not by Rahu/Ketu:
+    - Moon and planets shine by reflected sunlight (Gola).
+    - A lunar eclipse is the Moon entering the Earth's shadow
+      (Gola 37 and following; shadow size and length computed in
+      Gola 38-48).
+    Source: Clark translation; Shukla & Sarma; Pingree.
+    Script's framing ("he said no to Rahu") is a fair summary: Aryabhata
+    keeps the Rahu terminology in places but gives a physical, shadow-
+    based mechanism. See safety note B2 below.
+
+13. Brahmagupta's attack: Brahmasphutasiddhanta (628 CE), chapter 11
+    ("Tantrapariksa"), criticises earlier works; Aryabhata is named
+    about 60 times and roughly 30 stanzas are quoted verbatim.
+    Source: Brahmasphutasiddhanta, ed. Sudhakara Dwivedi (Benares, 1901);
+    David Pingree, "Brahmagupta" in Dictionary of Scientific Biography;
+    Kim Plofker, "Mathematics in India" (Princeton, 2009).
+    Brahmagupta's argument that a rotating Earth would fling objects off
+    is in Tantrapariksa (the "objects thrown up would not fall back"
+    form of the argument).
+
+14. Later Indian astronomers largely rejected rotation, including Lalla,
+    and a commentator (Paramesvara, 15th c.) is reported to have altered
+    the reading of Gitika verse 1.4 ("bhu" → "bham") so the text would
+    not assert rotation.
+    Source: Plofker (2009); Van Brummelen; standard discussion of
+    Paramesvara's variant reading.
+    SAFETY: the script says "a commentator changed one word", without
+    naming him on screen. That is deliberate — the attribution is
+    textually based but the alteration's motive is an inference. Keep the
+    unnamed phrasing if challenged.
+
+15. Arabic transmission: the Aryabhatiya was translated into Arabic in
+    the early 9th century (c. 820 CE) as the Zij al-Arjabhar; it is cited
+    by al-Khwarizmi's astronomical work and known to later Arabic writers.
+    al-Biruni (11th c.) records that followers of Aryabhata held that the
+    Earth rotates.
+    Source: Pingree, "The Transmission of Hindu Astronomy to the West";
+    al-Biruni, "India" (Sachau translation).
+
+16. Naming: a lunar crater is named Aryabhata; India's first satellite
+    (launched 19 April 1975) was named Aryabhata.
+    Source: IAU Gazetteer of Planetary Nomenclature; ISRO mission history.
+
+====================================================================
+B. CLAIMS DELIBERATELY SOFTENED OR KEPT GENERAL (do not upgrade!)
+====================================================================
+B1. Vedanga Jyotisha dating is CONTESTED — proposals range from
+    c. 1400-1200 BCE to c. the 1st century BCE.
+    The script says "about a thousand years before him" (i.e. c. 500 BCE,
+    a middle-of-the-road figure). If challenged in comments, the correct
+    answer is: "dating is disputed; scholarly estimates range from the
+    second millennium BCE to the last centuries BCE." On-screen text
+    never states a firm BCE date.
+
+B2. Rahu/Ketu: the script says "it was said that Rahu and Ketu swallow
+    the Moon and Sun". This is a summary of the Puranic/demonological
+    explanation as it is normally presented in popular retellings.
+    Aryabhata's own text still uses the word Rahu for the shadow-causing
+    node in places. The claim that matters — that he gave a shadow
+    mechanism rather than a demon — is solid. Do not claim he "invented"
+    the eclipse explanation; Babylonian and Greek astronomy had shadow
+    models earlier.
+
+B3. Earth's circumference (4,967 yojanas) is NOT used in the narration.
+    Reason: the yojana's length is undefined, so any modern-kilometre
+    comparison is unfounded. Common YouTube claims that Aryabhata's
+    circumference was "99.8% accurate" depend on choosing a yojana value
+    after the fact. We say nothing about it. This is the single biggest
+    myth-bomb in this topic — keep it out.
+
+B4. Aryabhata as "inventor of zero" or "inventor of trigonometry" —
+    NOT claimed. He uses a place-value system with a word for zero in
+    later usage but the script does not credit him with zero; and the
+    sine table is the first *known* table, which the script says exactly
+    ("first known" is avoided on screen; it says "a sine table every
+    3.75 degrees").
+
+B5. Birthplace: unknown between Ashmaka (in present-day Kerala/
+    Maharashtra border region per tradition) and Kusumapura
+    (Pataliputra). The script says Kusumapura because the Aryabhatiya
+    was composed/taught there; it does not claim it as his birthplace.
+    If challenged: "his birthplace is not settled; he worked at
+    Kusumapura."
+
+B6. "No telescope, no clock" — figurative. He had water clocks
+    (ghati/yantra) and shadow instruments; the narration's "no clock"
+    line refers to mechanical clocks, and the earlier beat explicitly
+    credits him with a water vessel. Consistent.
+
+B7. The "60 times / 30 stanzas" figures for Brahmagupta are counts found
+    in the scholarship on Tantrapariksa, not a claim that all 60 are
+    refutations. Script line: "attacked him, sixty times over" —
+    rhetorical but defensible. Preferred wording in a comment reply:
+    "Aryabhata is named around sixty times in Brahmagupta's chapter 11,
+    with about thirty of his verses quoted."
+
+====================================================================
+C. THINGS WE LIKE ABOUT THIS EPISODE (editorial note, not a fact)
+====================================================================
+The two strongest defensible lines are the sidereal day (23:56:4.1 vs
+23:56:4.09 — an exact, checkable number) and the pi fraction
+(62,832/20,000). Both are arithmetic, not legend. The weakest link in
+popular retellings is always the circumference-in-yojanas claim, which is
+why it is absent.
+
+====================================================================
+D. PRIMARY SOURCE LINKS FOR THE DESCRIPTION / PINNED COMMENT
+====================================================================
+- Aryabhatiya, English translation by Walter Eugene Clark (1930) —
+  public domain, full text on archive.org:
+  https://archive.org/details/thearyabhatiya00aryauoft
+- Britannica, "Aryabhata": https://www.britannica.com/biography/Aryabhata
+- Wikipedia, "Aryabhata": https://en.wikipedia.org/wiki/Aryabhata
+- Wikipedia, "Aryabhatiya": https://en.wikipedia.org/wiki/Aryabhatiya
+- Wikipedia, "Vedanga Jyotisha": https://en.wikipedia.org/wiki/Vedanga_Jyotisha
+- Wikipedia, "Brahmasphutasiddhanta": https://en.wikipedia.org/wiki/Brahmasphutasiddhanta
+- IAU Gazetteer of Planetary Nomenclature (crater Aryabhata):
+  https://planetarynames.wr.usgs.gov/
+- ISRO, Aryabhata satellite: https://www.isro.gov.in/
+- Kim Plofker, Mathematics in India (Princeton UP, 2009)
+- Glen Van Brummelen, The Mathematics of the Heavens and the Earth
+  (Princeton UP, 2009)
+
+====================================================================
+E. SELF-AUDIT
+====================================================================
+- Every number spoken appears in this document with a source: yes.
+- Any claim stated more strongly on screen than in the narration: no.
+- Contested items flagged as contested in the script: yes (Vedanga
+  Jyotisha, birthplace).
+- Myths excluded on purpose: circumference-yojana accuracy, "invented
+  zero", "invented trigonometry", "predicted eclipses before anyone
+  else", satellite-as-his-invention.

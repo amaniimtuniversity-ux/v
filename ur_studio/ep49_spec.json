@@ -1,0 +1,647 @@
+{
+ "ep": 49,
+ "title": "Quasars: The Brightest Objects in the Universe",
+ "tagline": "The most luminous things we can see — and the black holes behind them",
+ "cta": "Which cosmic object should we cover next? Tell us in the comments.",
+ "outro_sub": "Image credits, sources and music attribution are in the description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/tmp/ep49",
+ "music": "/tmp/ep49/music/crypto.mp3",
+ "out": "/tmp/ep49_src.mp4",
+ "short_prefix": "/tmp/ep49_short",
+ "short_chapters": [
+  "S04",
+  "S08",
+  "S01"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "audio": "/tmp/ep49/audio/S00.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/q3c273.jpg",
+     "caption": "A single point of light, 2.4 billion light years away.",
+     "credit": "3C 273 — NASA / ESA / Hubble (CC BY 2.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "z = 0.158",
+      "2.4 billion light years"
+     ],
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/q3c273jet.jpg",
+     "caption": "Not a star. The core of a whole galaxy, outshining the rest of it.",
+     "credit": "3C 273 and its jet — NASA / ESA / Hubble",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/ngc3147.jpg",
+     "caption": "A hundred billion stars cannot match one of these.",
+     "credit": "NGC 3147 — NASA / ESA / Hubble",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/hst.jpg",
+     "caption": "Hubble made these objects ordinary enough to study.",
+     "credit": "Hubble in orbit — NASA",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.8
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/m87jet.jpg",
+     "caption": "And inside every one of them: a black hole, mid-meal.",
+     "credit": "M87 jet — NASA / Hubble Heritage Team (STScI/AURA)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.96
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/keck.jpg",
+     "caption": "Tonight, a small telescope can find one.",
+     "credit": "Keck domes — photo Robert Linsdell (CC BY 2.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.78
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "audio": "/tmp/ep49/audio/S01.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/q3c273jet.jpg",
+     "caption": "Radio telescopes found them first — huge signals, no galaxy.",
+     "credit": "3C 273 and its jet — NASA / ESA / Hubble",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/m87radio.jpg",
+     "caption": "Most of that radio light comes from jets, not from the disk.",
+     "credit": "M87 jet, radio — NRAO / VLA",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.96
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/mrk231.jpg",
+     "caption": "The \"star\" turned out to be the nucleus of a galaxy like this.",
+     "credit": "Markarian 231 — NASA / ESA / Hubble (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/chandra.jpg",
+     "caption": "X-rays gave it away: gas falling in at a fraction of light speed.",
+     "credit": "Chandra X-ray Observatory — NASA / CXC",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/4c0058.jpg",
+     "caption": "No star can do this. Only matter spiralling into a black hole.",
+     "credit": "4C+00.58 — X-ray NASA/CXC/UMD, radio NRAO/VLA",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.96
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/plateau.jpg",
+     "caption": "The energy comes from gravity — the fall itself.",
+     "credit": "Chajnantor plateau — ESO",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.72
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "audio": "/tmp/ep49/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/q3c273.jpg",
+     "caption": "1963. Maarten Schmidt pointed a telescope at 3C 273.",
+     "credit": "3C 273 — NASA / ESA / Hubble (CC BY 2.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/q3c273jet.jpg",
+     "caption": "Its spectrum made no sense: the lines were in the wrong place.",
+     "credit": "3C 273 and its jet — NASA / ESA / Hubble",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/hst.jpg",
+     "caption": "The answer was redshift — it was racing away faster than anything known.",
+     "credit": "Hubble in orbit — NASA",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.8
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/mrk231.jpg",
+     "caption": "One spectrum turned a star into the most distant object ever seen.",
+     "credit": "Markarian 231 — NASA / ESA / Hubble (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/ngc3147.jpg",
+     "caption": "Quasi-stellar object. The name stuck; the mystery did not.",
+     "credit": "NGC 3147 — NASA / ESA / Hubble",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/keck.jpg",
+     "caption": "Within a decade, hundreds more were found.",
+     "credit": "Keck domes — photo Robert Linsdell (CC BY 2.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.78
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/tmp/ep49/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/mrk231.jpg",
+     "caption": "Here is the engine: a black hole, a bright disk, a thick ring of dust.",
+     "credit": "Markarian 231 — NASA / ESA / Hubble (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/4c0058.jpg",
+     "caption": "Gas spirals inward, heats up, and lights the disk from inside.",
+     "credit": "4C+00.58 — X-ray NASA/CXC/UMD, radio NRAO/VLA",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.96
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/m87jet.jpg",
+     "caption": "Two jets fire along the axis, at almost the speed of light.",
+     "credit": "M87 jet — NASA / Hubble Heritage Team (STScI/AURA)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.96
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/herca.jpg",
+     "caption": "Where the jets hit intergalactic gas, they bloom into lobes.",
+     "credit": "Hercules A — NASA / ESA / NRAO (CC BY 3.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.96
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/chandra.jpg",
+     "caption": "The X-rays come from the hottest part, right above the hole.",
+     "credit": "Chandra X-ray Observatory — NASA / CXC",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/m87field.jpg",
+     "caption": "Same object, different viewing angles — and different names.",
+     "credit": "M87 field, infrared — NASA / JPL-Caltech / Spitzer",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "One",
+      "engine — the unified model"
+     ],
+     "dim": 0.9
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/tmp/ep49/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/q3c273jet.jpg",
+     "caption": "3C 273’s jet: 60,000 light years of matter in a straight line.",
+     "credit": "3C 273 and its jet — NASA / ESA / Hubble",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/m87jet.jpg",
+     "caption": "M87’s jet is the closest one we can photograph in detail.",
+     "credit": "M87 jet — NASA / Hubble Heritage Team (STScI/AURA)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.96
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/m87radio.jpg",
+     "caption": "In radio light it is a rope of plasma, with knots and shocks.",
+     "credit": "M87 jet, radio — NRAO / VLA",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.96
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/cena.jpg",
+     "caption": "Centaurus A: a jet that punches out of its own galaxy.",
+     "credit": "Centaurus A jets — NASA / CXC / CfA",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/herca.jpg",
+     "caption": "Hercules A: two lobes a million light years across.",
+     "credit": "Hercules A — NASA / ESA / NRAO (CC BY 3.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.96
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/alma.jpg",
+     "caption": "Millimetre telescopes now watch the jets where they are born.",
+     "credit": "ALMA — ESO / B. Tafreshi (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.88
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/tmp/ep49/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/q3c273.jpg",
+     "caption": "The brightest quasar is 500 trillion times brighter than the Sun.",
+     "credit": "3C 273 — NASA / ESA / Hubble (CC BY 2.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "5×10¹⁴",
+      "times the Sun’s luminosity"
+     ],
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/4c0058.jpg",
+     "caption": "It swallows about 400 Suns of gas every year.",
+     "credit": "4C+00.58 — X-ray NASA/CXC/UMD, radio NRAO/VLA",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.96
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/chandra.jpg",
+     "caption": "The heaviest black holes hold 40 billion Suns.",
+     "credit": "Chandra X-ray Observatory — NASA / CXC",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "4×10¹⁰",
+      "solar masses"
+     ],
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/m87field.jpg",
+     "caption": "There is a ceiling: push harder and radiation stops the fall.",
+     "credit": "M87 field, infrared — NASA / JPL-Caltech / Spitzer",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "Eddington",
+      "limit — the ceiling"
+     ],
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/q3c273jet.jpg",
+     "caption": "So they grow slowly, over hundreds of millions of years.",
+     "credit": "3C 273 and its jet — NASA / ESA / Hubble",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/keck.jpg",
+     "caption": "Yet some grew very fast, very early. That is the puzzle.",
+     "credit": "Keck domes — photo Robert Linsdell (CC BY 2.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.78
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/tmp/ep49/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/plateau.jpg",
+     "caption": "The sky looked different once: quasars were common.",
+     "credit": "Chajnantor plateau — ESO",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.72
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/jwst.jpg",
+     "caption": "The farther we look, the younger the universe — and the more quasars.",
+     "credit": "James Webb Space Telescope — NASA / Chris Gunn",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "z ≈ 2",
+      "the quasar era"
+     ],
+     "dim": 0.8
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/ngc3147.jpg",
+     "caption": "At cosmic noon, most galaxies had a bright heart.",
+     "credit": "NGC 3147 — NASA / ESA / Hubble",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/m87field.jpg",
+     "caption": "This light left before the Sun existed.",
+     "credit": "M87 field, infrared — NASA / JPL-Caltech / Spitzer",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/hst.jpg",
+     "caption": "Today most of them are quiet: the gas is gone.",
+     "credit": "Hubble in orbit — NASA",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.8
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/alma.jpg",
+     "caption": "Cold-gas surveys show how little fuel is left.",
+     "credit": "ALMA — ESO / B. Tafreshi (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.88
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "audio": "/tmp/ep49/audio/S07.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/cena.jpg",
+     "caption": "Jets push gas out of the galaxy, millions of light years away.",
+     "credit": "Centaurus A jets — NASA / CXC / CfA",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.95
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/herca.jpg",
+     "caption": "That gas never forms stars. The galaxy stays small.",
+     "credit": "Hercules A — NASA / ESA / NRAO (CC BY 3.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.96
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/mrk231.jpg",
+     "caption": "Black hole and galaxy grow together — and stop together.",
+     "credit": "Markarian 231 — NASA / ESA / Hubble (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.92
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/4c0058.jpg",
+     "caption": "The evidence is in the motion of stars around the centre.",
+     "credit": "4C+00.58 — X-ray NASA/CXC/UMD, radio NRAO/VLA",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.96
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/chandra.jpg",
+     "caption": "Hot cavities in the X-ray gas show where the jets punched through.",
+     "credit": "Chandra X-ray Observatory — NASA / CXC",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/plateau.jpg",
+     "caption": "Galaxies are shaped by the thing eating them.",
+     "credit": "Chajnantor plateau — ESO",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.72
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/tmp/ep49/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/jwst.jpg",
+     "caption": "This week: the most distant quasar ever confirmed.",
+     "credit": "James Webb Space Telescope — NASA / Chris Gunn",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "z = 8.13",
+      "new record, announced this week"
+     ],
+     "dim": 0.8
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/alma.jpg",
+     "caption": "Euclid found it as a source that vanishes in visible light.",
+     "credit": "ALMA — ESO / B. Tafreshi (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.88
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/keck.jpg",
+     "caption": "Keck, Hubble and the Large Binocular Telescope confirmed it.",
+     "credit": "Keck domes — photo Robert Linsdell (CC BY 2.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.78
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/jwst.jpg",
+     "caption": "Webb measured the gas and fixed the distance.",
+     "credit": "James Webb Space Telescope — NASA / Chris Gunn",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "630 Myr",
+      "after the Big Bang"
+     ],
+     "dim": 0.8
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/chandra.jpg",
+     "caption": "360 million Suns, feeding at a fraction of its limit.",
+     "credit": "Chandra X-ray Observatory — NASA / CXC",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "3.6×10⁸",
+      "solar masses"
+     ],
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/hst.jpg",
+     "caption": "Either black holes start big — or our models are missing something.",
+     "credit": "Hubble in orbit — NASA",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.8
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "audio": "/tmp/ep49/audio/S09.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/plateau.jpg",
+     "caption": "Distant quasars are the backlights of the universe.",
+     "credit": "Chajnantor plateau — ESO",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.72
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/ngc3147.jpg",
+     "caption": "Their light passes through gas, galaxies and dark matter to reach us.",
+     "credit": "NGC 3147 — NASA / ESA / Hubble",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/4c0058.jpg",
+     "caption": "Lensed into four images, one quasar maps invisible mass.",
+     "credit": "4C+00.58 — X-ray NASA/CXC/UMD, radio NRAO/VLA",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.96
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/jwst.jpg",
+     "caption": "That is how we weigh what we cannot see.",
+     "credit": "James Webb Space Telescope — NASA / Chris Gunn",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.8
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/hst.jpg",
+     "caption": "Every quasar is a page from the first chapter of cosmic history.",
+     "credit": "Hubble in orbit — NASA",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.8
+    },
+    {
+     "type": "hero",
+     "img": "/tmp/ep49/img/keck.jpg",
+     "caption": "So which cosmic object should we chase next? Tell us below.",
+     "credit": "Keck domes — photo Robert Linsdell (CC BY 2.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.78
+    }
+   ]
+  }
+ ]
+}

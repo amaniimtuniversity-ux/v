@@ -1,0 +1,867 @@
+{
+ "ep": 52,
+ "title": "The Kuiper Belt: The Frozen Frontier",
+ "tagline": "Beyond Neptune — the solar system’s unfinished business",
+ "cta": "Which secret of the Kuiper Belt should we open first? Tell us in the comments.",
+ "outro_sub": "Image credits, sources and music attribution are in the description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep52",
+ "music": "/home/user/.cache/ep52/music/Ice%20Flow.mp3",
+ "music_vol": 0.2,
+ "lead": 7.0,
+ "outro": 20.0,
+ "gap": 3.5,
+ "out": "/home/user/.cache/ep52/ep52_src.mp4",
+ "short_prefix": "/home/user/.cache/ep52/ep52_short",
+ "short_chapters": [
+  "S00",
+  "S03",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "audio": "/home/user/.cache/ep52/audio/S00.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/pluto_color.jpg",
+     "caption": "Beyond Neptune, there is a belt of frozen worlds.",
+     "credit": "Pluto — NASA / JHUAPL / SwRI / New Horizons",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "30 AU",
+      "where the Kuiper Belt begins"
+     ],
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/pluto_crescent.jpg",
+     "caption": "Sunlight from six billion kilometres away.",
+     "credit": "Pluto, backlit by the Sun — NASA / JHUAPL / SwRI",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/rubin_night.jpg",
+     "caption": "Every night, a camera in Chile sweeps that darkness.",
+     "credit": "Vera C. Rubin Observatory — Rubin Obs. / NOIRLab / NSF / AURA / B. Quint (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/arrokoth.jpg",
+     "caption": "Small, dark, and older than the planets.",
+     "credit": "Arrokoth — NASA / JHUAPL / SwRI / New Horizons",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/makemake.jpg",
+     "caption": "Whole dwarf planets, hiding out here.",
+     "credit": "Makemake and its moon — NASA / ESA / A. Parker & M. Buie (SwRI)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94,
+     "crop": [
+      1248,
+      24,
+      2376,
+      1080
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/pluto_sunset.jpg",
+     "caption": "This is the frozen frontier.",
+     "credit": "Pluto's haze at sunset — NASA / JHUAPL / SwRI",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "audio": "/home/user/.cache/ep52/audio/S01.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/subaru.jpg",
+     "caption": "For forty years, telescopes looked right past it.",
+     "credit": "Subaru Telescope, Mauna Kea — NOIRLab / NSF / AURA (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/newhorizons.jpg",
+     "caption": "Computers found it before cameras did.",
+     "credit": "New Horizons spacecraft — NASA",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/pluto_color.jpg",
+     "caption": "1943 and 1951: two scientists predicted a belt.",
+     "credit": "Pluto — NASA / JHUAPL / SwRI / New Horizons",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/rubin_snow.jpg",
+     "caption": "Nobody believed them. Nobody could see it.",
+     "credit": "Rubin Observatory in snow — NOIRLab / NSF / AURA / C. Corco (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/pluto_crescent.jpg",
+     "caption": "The real clue was not out there. It was in the comets.",
+     "credit": "Pluto, backlit by the Sun — NASA / JHUAPL / SwRI",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/subaru.jpg",
+     "caption": "Short-period comets needed a home nearby.",
+     "credit": "Subaru Telescope, Mauna Kea — NOIRLab / NSF / AURA (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "1980",
+      "a belt suggested by Julio Fernandez"
+     ],
+     "dim": 0.94
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep52/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/rubin_night.jpg",
+     "caption": "30 August 1992. The first one.",
+     "credit": "Vera C. Rubin Observatory — Rubin Obs. / NOIRLab / NSF / AURA / B. Quint (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/pluto_color.jpg",
+     "caption": "1992 QB1 — a faint speck at 40 AU.",
+     "credit": "Pluto — NASA / JHUAPL / SwRI / New Horizons",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "1992 QB1",
+      "the first Kuiper Belt object"
+     ],
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/subaru.jpg",
+     "caption": "A whole region of the solar system had been hiding in plain sight.",
+     "credit": "Subaru Telescope, Mauna Kea — NOIRLab / NSF / AURA (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/pluto_color.jpg",
+     "caption": "Three families: cold, hot, and resonant.",
+     "credit": "Pluto — NASA / JHUAPL / SwRI / New Horizons",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "10⁵",
+      "objects larger than 100 km"
+     ],
+     "dim": 0.9
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/haumea.jpg",
+     "caption": "Pluto is a resonant world: two orbits for every three of Neptune’s.",
+     "credit": "Haumea and its moons — NASA / ESA / Hubble (M. Brown)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94,
+     "crop": [
+      440,
+      322,
+      1760,
+      1143
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/eris.jpg",
+     "caption": "All of it together: a few percent of Earth’s mass.",
+     "credit": "Eris and Dysnomia — NASA / ESA / M. Brown (Caltech)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94,
+     "crop": [
+      484,
+      484,
+      1716,
+      1716
+     ]
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "audio": "/home/user/.cache/ep52/audio/X1.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/rubin_night.jpg",
+     "caption": "Between Neptune and the stars.",
+     "credit": "Vera C. Rubin Observatory — Rubin Obs. / NOIRLab / NSF / AURA / B. Quint (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/pluto_crescent.jpg",
+     "caption": "Cold. Quiet. Unchanged.",
+     "credit": "Pluto, backlit by the Sun — NASA / JHUAPL / SwRI",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/subaru.jpg",
+     "caption": "Waiting to be found.",
+     "credit": "Subaru Telescope, Mauna Kea — NOIRLab / NSF / AURA (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/home/user/.cache/ep52/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/arrokoth.jpg",
+     "caption": "1 January 2019. New Horizons reaches a Kuiper Belt object.",
+     "credit": "Arrokoth — NASA / JHUAPL / SwRI / New Horizons",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/arrokoth.jpg",
+     "caption": "Two lobes, one body: thirty-six kilometres end to end.",
+     "credit": "Arrokoth — NASA / JHUAPL / SwRI / New Horizons",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "36 km",
+      "the length of Arrokoth"
+     ],
+     "dim": 0.94,
+     "crop": [
+      220,
+      154,
+      1364,
+      954
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/newhorizons.jpg",
+     "caption": "Six and a half billion kilometres from home.",
+     "credit": "New Horizons spacecraft — NASA",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/arrokoth.jpg",
+     "caption": "No impact scars. The two lobes never collided.",
+     "credit": "Arrokoth — NASA / JHUAPL / SwRI / New Horizons",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/arrokoth.jpg",
+     "caption": "It formed from a collapsing cloud of pebbles.",
+     "credit": "Arrokoth — NASA / JHUAPL / SwRI / New Horizons",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "4.6 Gyr",
+      "the age of its material"
+     ],
+     "dim": 0.94,
+     "crop": [
+      836,
+      123,
+      2200,
+      1463
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/pluto_mountains.jpg",
+     "caption": "This is how planets begin.",
+     "credit": "Norgay Montes, Pluto — NASA / JHUAPL / SwRI",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep52/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/pluto_color.jpg",
+     "caption": "Pluto: a nitrogen-ice heart and water-ice mountains.",
+     "credit": "Pluto — NASA / JHUAPL / SwRI / New Horizons",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/charon.jpg",
+     "caption": "Charon is half its partner’s size. This is a double world.",
+     "credit": "Charon — NASA / JHUAPL / SwRI / New Horizons",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/eris.jpg",
+     "caption": "Eris, 2005 — heavier than Pluto.",
+     "credit": "Eris and Dysnomia — NASA / ESA / M. Brown (Caltech)",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "2006",
+      "“planet” gets a new definition"
+     ],
+     "dim": 0.94,
+     "crop": [
+      484,
+      484,
+      1716,
+      1716
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/haumea.jpg",
+     "caption": "Haumea spins every four hours, and carries a ring.",
+     "credit": "Haumea and its moons — NASA / ESA / Hubble (M. Brown)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94,
+     "crop": [
+      440,
+      322,
+      1760,
+      1143
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/makemake.jpg",
+     "caption": "Makemake, with a small moon of its own.",
+     "credit": "Makemake and its moon — NASA / ESA / A. Parker & M. Buie (SwRI)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94,
+     "crop": [
+      1248,
+      24,
+      2376,
+      1080
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/pluto_mountains.jpg",
+     "caption": "Every discovery rewrote the family tree.",
+     "credit": "Norgay Montes, Pluto — NASA / JHUAPL / SwRI",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/home/user/.cache/ep52/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/eris.jpg",
+     "caption": "Some of these objects are deep red. Some are grey.",
+     "credit": "Eris and Dysnomia — NASA / ESA / M. Brown (Caltech)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94,
+     "crop": [
+      484,
+      484,
+      1716,
+      1716
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/haumea.jpg",
+     "caption": "The difference is written in the surface ice.",
+     "credit": "Haumea and its moons — NASA / ESA / Hubble (M. Brown)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94,
+     "crop": [
+      440,
+      322,
+      1760,
+      1143
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/arrokoth.jpg",
+     "caption": "Methanol frost, baked red by ultraviolet light.",
+     "credit": "Arrokoth — NASA / JHUAPL / SwRI / New Horizons",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/charon.jpg",
+     "caption": "Grey means fresh water ice, reflecting sunlight back.",
+     "credit": "Charon — NASA / JHUAPL / SwRI / New Horizons",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/pluto_color.jpg",
+     "caption": "The cold classical objects keep the reddest surfaces.",
+     "credit": "Pluto — NASA / JHUAPL / SwRI / New Horizons",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/makemake.jpg",
+     "caption": "Nearly one in three is a binary.",
+     "credit": "Makemake and its moon — NASA / ESA / A. Parker & M. Buie (SwRI)",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "~30 %",
+      "of cold classical objects"
+     ],
+     "dim": 0.94,
+     "crop": [
+      1248,
+      24,
+      2376,
+      1080
+     ]
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "audio": "/home/user/.cache/ep52/audio/X2.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/arrokoth.jpg",
+     "caption": "Leftovers of creation.",
+     "credit": "Arrokoth — NASA / JHUAPL / SwRI / New Horizons",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/charon.jpg",
+     "caption": "Frozen in place for 4.6 billion years.",
+     "credit": "Charon — NASA / JHUAPL / SwRI / New Horizons",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/pluto_sunset.jpg",
+     "caption": "Nothing here has changed.",
+     "credit": "Pluto's haze at sunset — NASA / JHUAPL / SwRI",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep52/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/rubin_snow.jpg",
+     "caption": "June 2026: Rubin begins its ten-year survey.",
+     "credit": "Rubin Observatory in snow — NOIRLab / NSF / AURA / C. Corco (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "10 yr",
+      "the LSST survey"
+     ],
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/rubin_night.jpg",
+     "caption": "3,200 megapixels, and the whole southern sky every three nights.",
+     "credit": "Vera C. Rubin Observatory — Rubin Obs. / NOIRLab / NSF / AURA / B. Quint (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/rubin_snow.jpg",
+     "caption": "By April: 11,000 new asteroids, 380 new distant worlds.",
+     "credit": "Rubin Observatory in snow — NOIRLab / NSF / AURA / C. Corco (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/rubin_night.jpg",
+     "caption": "13 October 2026: a speck lost among the Milky Way’s stars.",
+     "credit": "Vera C. Rubin Observatory — Rubin Obs. / NOIRLab / NSF / AURA / B. Quint (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/pluto_crescent.jpg",
+     "caption": "2026 ED138 — 46 AU out, 282 years per orbit.",
+     "credit": "Pluto, backlit by the Sun — NASA / JHUAPL / SwRI",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "2026 ED138",
+      "found hiding in plain sight"
+     ],
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/rubin_snow.jpg",
+     "caption": "It had been in the archive since 1937.",
+     "credit": "Rubin Observatory in snow — NOIRLab / NSF / AURA / C. Corco (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "audio": "/home/user/.cache/ep52/audio/S07.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/rubin_night.jpg",
+     "caption": "We have not measured its size. Only its brightness.",
+     "credit": "Vera C. Rubin Observatory — Rubin Obs. / NOIRLab / NSF / AURA / B. Quint (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/eris.jpg",
+     "caption": "Brightness is size times reflectivity — and we know neither.",
+     "credit": "Eris and Dysnomia — NASA / ESA / M. Brown (Caltech)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94,
+     "crop": [
+      484,
+      484,
+      1716,
+      1716
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/pluto_crescent.jpg",
+     "caption": "600 km if it is shiny. 1,500 if it is dark.",
+     "credit": "Pluto, backlit by the Sun — NASA / JHUAPL / SwRI",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "612–1,530 km",
+      "an estimate, not a measurement"
+     ],
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/haumea.jpg",
+     "caption": "Its colour rules out Haumea’s family.",
+     "credit": "Haumea and its moons — NASA / ESA / Hubble (M. Brown)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94,
+     "crop": [
+      440,
+      322,
+      1760,
+      1143
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/makemake.jpg",
+     "caption": "Its tilted orbit says Neptune nudged it long ago.",
+     "credit": "Makemake and its moon — NASA / ESA / A. Parker & M. Buie (SwRI)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94,
+     "crop": [
+      1248,
+      24,
+      2376,
+      1080
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/rubin_snow.jpg",
+     "caption": "The discovery team thinks at least three more are still hidden.",
+     "credit": "Rubin Observatory in snow — NOIRLab / NSF / AURA / C. Corco (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "audio": "/home/user/.cache/ep52/audio/X3.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/rubin_snow.jpg",
+     "caption": "One camera. Ten years.",
+     "credit": "Rubin Observatory in snow — NOIRLab / NSF / AURA / C. Corco (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/haumea.jpg",
+     "caption": "A belt full of questions.",
+     "credit": "Haumea and its moons — NASA / ESA / Hubble (M. Brown)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94,
+     "crop": [
+      440,
+      322,
+      1760,
+      1143
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/eris.jpg",
+     "caption": "The frontier is not empty.",
+     "credit": "Eris and Dysnomia — NASA / ESA / M. Brown (Caltech)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94,
+     "crop": [
+      484,
+      484,
+      1716,
+      1716
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/home/user/.cache/ep52/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/newhorizons.jpg",
+     "caption": "New Horizons is still out there.",
+     "credit": "New Horizons spacecraft — NASA",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/pluto_sunset.jpg",
+     "caption": "10 billion kilometres away. Nine hours for a signal to reach us.",
+     "credit": "Pluto's haze at sunset — NASA / JHUAPL / SwRI",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/pluto_mountains.jpg",
+     "caption": "23 June 2026: it woke after 321 days asleep.",
+     "credit": "Norgay Montes, Pluto — NASA / JHUAPL / SwRI",
+     "note": "Archival photograph — not live footage.",
+     "stat": [
+      "321 d",
+      "the longest hibernation yet"
+     ],
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/arrokoth.jpg",
+     "caption": "It found dust beyond 55 AU — more than models predicted.",
+     "credit": "Arrokoth — NASA / JHUAPL / SwRI / New Horizons",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/rubin_night.jpg",
+     "caption": "In 2028 or 2029 it leaves the belt for good.",
+     "credit": "Vera C. Rubin Observatory — Rubin Obs. / NOIRLab / NSF / AURA / B. Quint (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/subaru.jpg",
+     "caption": "No third target yet. Subaru is still searching.",
+     "credit": "Subaru Telescope, Mauna Kea — NOIRLab / NSF / AURA (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "audio": "/home/user/.cache/ep52/audio/S09.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/pluto_color.jpg",
+     "caption": "The belt is what the solar system left behind.",
+     "credit": "Pluto — NASA / JHUAPL / SwRI / New Horizons",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/charon.jpg",
+     "caption": "Every object out here is a time capsule.",
+     "credit": "Charon — NASA / JHUAPL / SwRI / New Horizons",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/eris.jpg",
+     "caption": "Eris showed how weak the word “planet” really is.",
+     "credit": "Eris and Dysnomia — NASA / ESA / M. Brown (Caltech)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94,
+     "crop": [
+      484,
+      484,
+      1716,
+      1716
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/rubin_snow.jpg",
+     "caption": "Rubin will watch for ten years.",
+     "credit": "Rubin Observatory in snow — NOIRLab / NSF / AURA / C. Corco (CC BY 4.0)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/pluto_crescent.jpg",
+     "caption": "Planet Nine, if it exists, cannot hide for long.",
+     "credit": "Pluto, backlit by the Sun — NASA / JHUAPL / SwRI",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep52/img/haumea.jpg",
+     "caption": "Which secret of the Kuiper Belt should we open first?",
+     "credit": "Haumea and its moons — NASA / ESA / Hubble (M. Brown)",
+     "note": "Archival photograph — not live footage.",
+     "stat": null,
+     "dim": 0.94,
+     "crop": [
+      440,
+      322,
+      1760,
+      1143
+     ]
+    }
+   ]
+  }
+ ]
+}

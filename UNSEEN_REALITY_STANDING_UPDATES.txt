@@ -579,3 +579,49 @@ NEW LESSONS
 WORKSPACE: no video files kept (per the new rule). Archive of text +
 thumbnails only.
 Next: EP65 = Brahmagupta / zero.
+
+====================================================================
+EPISODE 65 — "BRAHMAGUPTA: THE MAN WHO MADE ZERO A NUMBER"
+Appended 2026-11-24.
+====================================================================
+DELIVERED
+- Master ep65_zero.mp4 — 1080p30, 629.57 s (10:30), 86.5 MB,
+  -16.7 LUFS / TP -1.4 dBFS / LRA 14.6 LU.
+- Shorts ep65_short1/2/3.mp4 — 32.6 / 31.0 / 27.2 s.
+- Thumbnail ep65_thumbnail.jpg — "ZERO / BECAME A NUMBER".
+- Kits: upload, shorts, fact-check, credits, duplicate check, completion
+  record, narration, ur_studio/ep65_spec.json.
+- Pushed: repo files + release tag ep65 (4 MP4 assets), then local MP4s
+  deleted (standing rule).
+
+TITLE LANGUAGE RULE (user instruction, permanent)
+- TITLES ARE ENGLISH from EP65 on: YouTube title, thumbnail text, Short
+  titles, release names. NARRATION stays Hinglish in voice-00 and
+  on-screen captions stay English (as always). Do not switch the voice to
+  English.
+
+NEW LESSONS
+1. PLATE REUSE ACROSS EPISODES IS A REAL RISK IN THE SAME GENRE. EP62
+   (Aryabhata) and EP65 (Brahmagupta) both wanted the Ujjain observatory,
+   and the first pass quietly reused the identical photograph 4 times.
+   The machine duplicate check caught it AFTER the master was rendered,
+   which cost a 4-chapter re-render (~10 min). From now on: run the plate
+   check BEFORE starting the master render, not after.
+2. THERE IS NO PORTRAIT OF BRAHMAGUPTA. The only Commons image is a
+   modern memorial relief photographed next to a G20 signboard. Do not
+   use it. State the absence on screen — it reads as confidence, not as a
+   gap. Same applies to most ancient Indian scientists.
+3. "fit" PLATES ARE ESSENTIAL FOR MANUSCRIPTS: cover-cropping a birch-bark
+   page destroys it. Letterbox at 0.88 W on a blurred copy of itself and
+   sharpen hard (75%). Upscaling a 1000 px scan is fine because the plate
+   is displayed at 1920 px.
+4. CALMER MUSIC FOR HISTORY EPISODES: Controlled Chaos + Meditation
+   Impromptu 02 + Firesong works much better than the action beds used in
+   EP63/64. LRA comes out ~14 LU because of the lifted interludes; that
+   is acceptable, loudness is still -16.7.
+5. THUMBNAIL TEXT MUST BE MEASURED, NOT GUESSED: 13-character lines at
+   60+ px overflow a 720-px panel. Narrow the photo panel and drop 1-2
+   font steps; check at 1280 and mentally at 168 px.
+
+WORKSPACE: no video files kept.
+Next: EP66 = Chandrayaan-4.

@@ -1,0 +1,107 @@
+UNSEEN REALITY — EPISODE 65
+COMPLETION RECORD
+"Brahmagupta: The Man Who Made Zero a Number"
+Closed 2026-11-24. First episode with ENGLISH titles (user instruction)
+and Hinglish narration.
+
+====================================================================
+1. DELIVERED
+====================================================================
+MASTER
+  ep65_zero.mp4
+  1920x1080 · 30 fps · 629.57 s (10 min 30 s) · 86.5 MB
+  H.264 + AAC 48 kHz stereo
+  Integrated loudness -16.7 LUFS · true peak -1.4 dBFS · LRA 14.6 LU
+  (LRA is high because the four music-only interludes lift the bed.)
+
+SHORTS (1080x1920, 30 fps)
+  ep65_short1.mp4  32.60 s  4.7 MB  the ten rules for zero   (S02)
+  ep65_short2.mp4  31.00 s  4.6 MB  "0/0 = 0" — his mistake   (S04)
+  ep65_short3.mp4  27.17 s  3.8 MB  876 CE: zero in stone    (S06)
+
+THUMBNAIL
+  ep65_thumbnail.jpg  1280x720 — "ZERO / BECAME A NUMBER /
+  Brahmagupta, chapter 18 / INDIA, 628 CE / 3,000 YEARS OF NO" over the
+  10th-century manuscript page. English only.
+
+TEXT
+  ep65_youtube_upload_kit.txt · ep65_shorts_reels_kit.txt
+  ep65_fact_check_and_sources.txt · EP65_CREDITS_AND_LICENSES.txt
+  ep65_duplicate_check.txt · ep65_production_notes/
+  NARRATION_HINGLISH_voice00.txt · ur_studio/ep65_spec.json
+
+====================================================================
+2. STRUCTURE
+====================================================================
+14 chapters, 39 shots, 10 plates. No chapter cards; episode number only
+in the opener and the end card.
+  0:00  opener, EPISODE 65
+  0:11  628 CE, Ujjain, one book
+  1:02  Interlude: placeholder, then number
+  1:50  Zero ki problem (Babylon, Maya, Rome)
+  2:40  Dhana, rina, shunya — the ten rules        <- Short 1
+  3:16  Who was Brahmagupta
+  3:56  His one mistake                            <- Short 2
+  4:31  Zero ka safar (Baghdad, Fibonacci, Florence)
+  5:22  876 CE: zero in stone, Gwalior             <- Short 3
+  6:05  Zero ke bina kya nahi hota
+  7:25  Interlude: Aryabhata's hard part
+  8:11  Credit ka sawaal ("Arabic numerals")
+  9:04  Interlude: stone does not lie
+  9:32  No portrait survives + the question
+ 10:30  end card
+Ends on: "agar zero na hota, to aaj kaunsi cheez maujood nahi hoti —
+phone, paisa, ya science?"
+
+====================================================================
+3. WHAT CHANGED THIS EPISODE
+====================================================================
+[x] ENGLISH TITLES from here on: YouTube title, thumbnail text, Short
+    titles. Narration remains Hinglish (voice-00); on-screen captions
+    remain English as always.
+[x] Search-first subject (zero / Brahmagupta / Indian mathematics) with
+    an India-first hook, per the growth plan.
+[x] Honesty chapter built in: the 0/0 error is a named beat, not a
+    footnote, and the "no portrait survives" line explains why the video
+    shows a book instead of a face.
+[x] Plate reuse across episodes caught and fixed before publish (the
+    Ujjain photograph that EP62 had already used).
+
+====================================================================
+4. IMAGES AND MUSIC
+====================================================================
+All real: 10th-c. commentary manuscript on the Brahmasphutasiddhanta
+(PD), Bakhshali manuscript and its numerals page (PD), Gwalior 876 CE
+inscription (CC0, Ms Sarah Welch), Ujjain observatory — a DIFFERENT
+photograph from EP62's (CC BY 3.0, G. S. Chauhan), Aryabhata statue (PD),
+al-Khwarizmi statue (CC BY-SA 4.0), Liber Abaci page (PD), Sanskrit
+palm-leaf manuscript (CC BY-SA 4.0), cyclic-quadrilateral figure
+(CC BY-SA 4.0).
+Rejected: the "Bas-relief of Brahmagupta" (a modern memorial beside a G20
+signboard — not a portrait), and two scans under 700 px.
+Music: Kevin MacLeod — Controlled Chaos, Meditation Impromptu 02,
+Firesong (CC BY 4.0); calmer bed than EP64, interludes lifted.
+
+====================================================================
+5. QC
+====================================================================
+- 16-frame contact sheet: opener, every narrated beat, all interludes,
+  end card, plus a dedicated look at the outro fade.
+- Zero overlaps after the Ujjain plate swap (4 chapters re-rendered:
+  X1, S03, S07, S09; master re-joined by stream copy, 629.57 s).
+- Loudness -16.7 LUFS / TP -1.4 dBFS.
+- Thumbnail rejected once: "BECAME A NUMBER" ran over the manuscript
+  edge; fixed by narrowing the photo panel and reducing that line 64->58.
+
+====================================================================
+6. PUSH / CLEANUP
+====================================================================
+Per the standing rule: pushed to GitHub (repo files + release tag ep65
+with 4 MP4 assets), then the local MP4s were deleted. Workspace keeps
+text + thumbnail only.
+
+====================================================================
+7. NEXT
+====================================================================
+EP66 per the growth plan: Chandrayaan-4 (the Moon sample-return mission
+with five modules and two launches).

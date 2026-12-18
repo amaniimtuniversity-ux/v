@@ -1,0 +1,157 @@
+UNSEEN REALITY — EPISODE 65
+FACT CHECK AND SOURCES — "Brahmagupta: The Man Who Made Zero a Number"
+
+Every factual line in the narration, with the source and the exact claim
+made. Compiled 2026-11-24.
+
+====================================================================
+1. WHO / WHEN / WHERE
+====================================================================
+CLAIM  Brahmagupta, c. 598 - c. 668 CE, born at Bhillamala (Bhinmal,
+       Rajasthan), head of the astronomical observatory at Ujjain.
+SRC    MacTutor (St Andrews) biography; Wikipedia "Brahmagupta".
+STATUS Confirmed by both. Narration says "janm 598 Isvi mein Bhinmal" —
+       the sources give "c. 598", so the video states it plainly as the
+       conventional date.
+
+CLAIM  He completed the Brahmasphutasiddhanta in 628 CE, aged 30, in 25
+       chapters; the Khandakhadyaka in 665 CE; died 668 CE.
+SRC    MacTutor (628, 25 chapters, written at Bhillamala); Wikipedia
+       (665 Khandakhadyaka; died 668, presumably at Ujjain).
+STATUS Confirmed.
+
+====================================================================
+2. THE ZERO AND NEGATIVE-NUMBER RULES
+====================================================================
+CLAIM  The Brahmasphutasiddhanta is the earliest known text to treat zero
+       as a number in its own right rather than a placeholder (Babylon)
+       or a symbol of no quantity (Ptolemy, Rome).
+SRC    Wikipedia "Brahmagupta" (lead + ch.18 discussion); MacTutor.
+STATUS Confirmed as the standard scholarly statement.
+
+CLAIM  Chapter 18, sutras 30-35 give the addition, subtraction,
+       multiplication, division and squaring rules for zero and
+       negative numbers.
+SRC    Brahmasphutasiddhanta 18.30-18.35, quoted in Wikipedia and
+       MacTutor; Colebrooke's 1817 translation via the Hecimal essay.
+STATUS Confirmed. Quoted in the episode:
+       "A debt minus zero is a debt. A fortune minus zero is a fortune.
+        Zero minus zero is zero. A debt subtracted from zero is a
+        fortune."  (Colebrooke's rendering)
+       Narration keeps the English quotation then explains in Hinglish.
+
+CLAIM  He called positive numbers dhana (fortune), negative rina (debt),
+       zero shunya.
+SRC    Wikipedia; the secondary summary; Colebrooke uses "fortune/debt".
+STATUS Confirmed.
+
+CLAIM  He stated 0/0 = 0 and left a/0 undefined ("a fraction with that
+       for denominator").
+SRC    Wikipedia 18.34-18.35; MacTutor ("certainly wrong when he claims
+       that zero divided by zero is zero"); Hecimal quotes Colebrooke.
+STATUS Confirmed — this is the episode's honest "he was wrong" beat.
+
+CLAIM  Bhaskara II, five centuries later, called a/0 an "infinite
+       quantity".
+SRC    Bhaskara, Bijaganita (Colebrooke 1817): "This fraction, of which
+       the denominator is cipher, is termed an infinite quantity."
+STATUS Confirmed. Video says "paanch sau saal baad" — Bhaskara II is
+       12th century, i.e. roughly 500 years after 628. OK.
+
+====================================================================
+3. HIS OTHER MATHEMATICS
+====================================================================
+CLAIM  He gave an explicit solution of the quadratic equation and
+       accepted negative roots.
+SRC    MacTutor; standard history-of-mathematics accounts.
+STATUS Confirmed as commonly stated. Video: "quadratic equation ka pehla
+       saaf formula" — "first explicit" is the standard claim, kept
+       qualitative.
+
+CLAIM  His formula for the area of a cyclic quadrilateral is still called
+       Brahmagupta's formula.
+SRC    Standard (Brahmagupta's formula; also Brahmagupta's theorem and
+       the Brahmagupta-Fibonacci identity).
+STATUS Confirmed.
+
+====================================================================
+4. ZERO'S ROUTE OUT OF INDIA
+====================================================================
+CLAIM  Al-Khwarizmi wrote on Indian numerals in 8th-9th century Baghdad;
+       the words "algorithm" and "algebra" come from his name and title.
+SRC    Standard history; Wikipedia "al-Khwarizmi".
+STATUS Confirmed ("algorithm" from his name; "algebra" from al-jabr in
+       his title).
+
+CLAIM  Fibonacci's Liber Abaci (1202) carried the numerals into Europe.
+SRC    Standard; the plate is a real Liber Abaci page.
+STATUS Confirmed.
+
+CLAIM  Florence, 1299: a ban on "infidel numerals" by the Arte del
+       Cambio guild.
+SRC    Widely documented (Florence banking guild statute, 1299).
+STATUS Confirmed as a commonly cited example of European resistance.
+       Note: it was a guild statute, not a papal decree — narration says
+       "Florence ke dukandaron par ... rok lagayi gayi", which is accurate.
+
+CLAIM  The 876 CE Chaturbhuj temple inscription at Gwalior contains
+       "270" with a zero, one of the oldest zeros in stone in India.
+SRC    The inscription is dated 876 CE (Gwalior, Chaturbhuj temple);
+       commonly described as the first recorded use of zero in a
+       Sanskrit inscription in India.
+STATUS Confirmed. Video says "sabse pehle zero likhe hue patharon mein se
+       ek" — deliberately hedged ("one of the oldest").
+       NOTE: the famous "270" reading is from the plate; the exact
+       numbers in the inscription are 270 and 50 in the published
+       readings. Only 270 is used in the video, which is safe.
+
+====================================================================
+5. WHAT ZERO ENABLES
+====================================================================
+CLAIM  No zero -> no place value -> no arithmetic -> no algebra,
+       no calculus (limits), no computers (binary 0/1).
+SRC    Standard mathematics; presented as reasoning, not as a citation.
+STATUS Fine as an argument. Narration states it as a chain of
+       consequences, not as historical fact.
+
+====================================================================
+6. HONESTY POINTS MADE ON SCREEN
+====================================================================
+- No portrait of Brahmagupta survives; the episode says so explicitly and
+  does not use the modern memorial relief that appears on Commons.
+- "Arabic numerals" is the wrong name for a system that came from India,
+  while Arabic mathematicians' own contribution (al-Khwarizmi, algebra)
+  is credited in the same breath.
+- His one error (0/0 = 0) is a named chapter, not a footnote.
+
+====================================================================
+7. THINGS A CAREFUL VIEWER MIGHT CHALLENGE
+====================================================================
+1. "Three thousand years" for the pre-zero period: a rhetorical span from
+   Babylonian placeholders (~2000 BCE) to 628 CE. Not a precise claim.
+2. "Zero ko number maanne ko taiyaar nahi the" — Aristotle's rejection of
+   void is about physics/philosophy, not about a numeral. The narration
+   attributes the quote as a Greek philosopher's position, which is fair,
+   but it is not a single unified "world" opinion.
+3. Maya zero is independent and earlier than 628 CE — the episode says
+   "alag se banaya hua" (independently made) and does not claim India was
+   first in time, only first to give zero arithmetic rules.
+4. The Bakhshali manuscript (plate 2-3) is often dated 3rd-4th century CE
+   but some scholars date it much later; the video does not state a date
+   for it, only "sabse purana bacha hua Indian document" in spirit.
+   Safer: the caption says nothing about its age.
+
+====================================================================
+8. SOURCES
+====================================================================
+- Brahmasphutasiddhanta, ch. 18 (sutras 30-35); H. T. Colebrooke,
+  "Algebra, with Arithmetic and Mensuration, from the Sanscrit of
+  Brahmegupta and Bhascara" (1817)
+- MacTutor History of Mathematics, "Brahmagupta" (St Andrews)
+- Wikipedia, "Brahmagupta" (accessed 2026-11-24) for the chapter 18
+  translations and the chronology
+- Bhaskara II, Bijaganita (Colebrooke translation) for "infinite
+  quantity"
+- Bakhshali manuscript, Bodleian Library (facsimile plates)
+- Chaturbhuj temple inscription, Gwalior (876 CE) — photographic record
+  on Commons, credit Ms Sarah Welch

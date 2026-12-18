@@ -1,0 +1,61 @@
+UNSEEN REALITY — EPISODE 65
+DUPLICATE CHECK — run 2026-11-24 before publish
+
+====================================================================
+A. TOPIC CHECK
+====================================================================
+EP65 topic: Brahmagupta, the Brahmasphutasiddhanta (628 CE) and the
+formalisation of zero as a number.
+Archived specs examined: 22 (ep37 … ep59, ep62, ep63, ep64).
+Closest earlier episodes:
+- EP62 Aryabhata (the astronomer who lived ~100 years earlier, 476-550 CE)
+  -> ADJACENT but different: EP62 is about Aryabhata's astronomy and the
+     satellite named after him; EP65 is about zero as a number, the
+     Brahmasphutasiddhanta, and the transmission to Baghdad and Europe.
+     Aryabhata appears in EP65 only as "499 CE: he had already done the
+     hard part" (one shot) and is named once in the credits beat.
+- EP15 "the atom" and EP20 neutrinos -> unrelated.
+Verdict: FIRST TIME for Brahmagupta and for the history of zero.
+No earlier title in the archive mentions zero, Brahmagupta or the history
+of mathematics.
+
+====================================================================
+B. CAPTION CHECK (machine)
+====================================================================
+All 39 captions in ur_studio/ep65_spec.json compared for exact match
+against every caption in the 22 archived specs.
+Result: 0 overlapping captions.
+
+====================================================================
+C. PLATE CHECK (machine)
+====================================================================
+10 plate filenames compared against the archived specs.
+Initial result: 5 hits, all "ujjain.jpg" inside EP62 (Aryabhata).
+Assessment: this was the same Vedh Shala (Jantar Mantar) photograph used
+in EP62 and again four times in EP65 — genuine image reuse, not just a
+name collision.
+ACTION TAKEN: the Ujjain plate was replaced everywhere with a DIFFERENT
+photograph of the same observatory ("World Globe at Jantar Mantar
+observatories Ujjain", panoramio, CC BY 3.0, credit Gyanendra Singh
+Chauhan), saved as ujjain_shamsundar.jpg, and the four affected chapters
+(X1, S03, S07, S09) were re-rendered and the master re-joined.
+Re-run after the swap: 0 plate overlaps with any archived episode.
+
+Note: EP62 is the episode this one deliberately echoes (same city, same
+century of Indian science). Sharing a location is intended; sharing a
+frame is not, so the frame was changed.
+
+====================================================================
+D. FIGURE CONSISTENCY
+====================================================================
+- 628 CE / 25 chapters / age 30: consistent with EP62's Aryabhata
+  chronology (Aryabhata 499 CE precedes Brahmagupta 628 CE).
+- No earlier episode states a claim about the origin of zero, so there is
+  nothing to contradict.
+- Aryabhata's date (499 CE) is used once, consistent with EP62.
+
+====================================================================
+E. RESULT
+====================================================================
+PASS. Topics 1/1 unique, captions 0 clashes, plates 0 clashes after the
+Ujjain swap, figures consistent.

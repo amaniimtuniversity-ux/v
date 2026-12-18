@@ -1,0 +1,110 @@
+UNSEEN REALITY — EPISODE 65
+IMAGE AND MUSIC CREDITS / LICENCES
+"Brahmagupta: The Man Who Made Zero a Number"
+
+All visuals are photographs of real manuscripts, real inscriptions, real
+statues and real buildings, or public-domain archival scans. No CGI, no
+AI-generated imagery, no watermarked stills.
+
+IMPORTANT NOTE ON PORTRAITS
+No contemporary portrait of Brahmagupta exists, and the only Brahmagupta
+image on Wikimedia Commons is a modern memorial relief photographed next
+to a G20 signboard. It is NOT used. The episode shows his text instead,
+and the narration says so in the closing beat.
+
+====================================================================
+PLATES USED ON SCREEN (10 plates from 10 source files)
+====================================================================
+1. bss_manuscript  (the hero image: a 10th-century commentary that
+   preserves Brahmagupta's Brahmasphutasiddhanta text)
+   File:Pṛthūdhaka's 10th century commentary on Brahmagupta's
+        Brāhmasphuṭasiddhānta.jpg
+   Licence: Public domain (faithful reproduction of a 10th-century
+   manuscript; uploaded as PD-old)
+   Changes: letterboxed on blurred backdrop, sharpen, scrim.
+
+2. bakhshali  (Bakhshali manuscript, birch bark, the oldest known Indian
+   document containing a zero)
+   File:Bakhshali manuscript.jpg
+   Licence: Public domain (manuscript itself is >1000 years old)
+   Changes: letterboxed, sharpen, scrim.
+
+3. bakhshali_num  (the numerals page, 1 to 0, showing the dot as zero)
+   File:Bakhshali numerals 1.jpg
+   Credit: Augustus Hoernle (1841-1918), facsimile
+   Licence: Public domain
+   Changes: letterboxed, sharpen, scrim.
+
+4. gwalior  (876 CE Chaturbhuj temple inscription, Gwalior Fort — the
+   "270" with a zero, one of the oldest zeros carved in stone in India)
+   File:0121521 Chaturbhuj Temple, Gwalior Fort, Madhya Pradesh 37
+        (where is zero in this Hindu inscription).jpg
+   Credit: Ms Sarah Welch            Licence: CC0
+   Changes: cropped to remove the uploader's annotation panel, contrast,
+   sharpening, scrim.
+
+5. ujjain  (Vedh Shala / Jantar Mantar, Ujjain — the observatory city)
+   File:Vedh Shala, Ujjain 01.jpg
+   Credit: Bernard Gagnon            Licence: CC BY-SA 3.0
+   Changes: cropped to 16:9, sharpened, scrim.
+
+6. aryabhata  (statue of Aryabhata)
+   File:2064 aryabhata-crp.jpg
+   Licence: Public domain
+   Changes: cropped, sharpened, scrim.
+
+7. khwarizmi  (statue of al-Khwarizmi, Urgench)
+   File:Statue of Muhammad ibn Musa al-Khwarizmi in Urgench.jpg
+   Credit: Adam Harangozó            Licence: CC BY-SA 4.0
+   Changes: cropped, sharpened, scrim.
+
+8. fibonacci  (a page of Fibonacci's Liber Abaci, 1202)
+   File:Liber abbaci magliab f124r.jpg
+   Licence: Public domain
+   Changes: letterboxed, sharpen, scrim.
+
+9. palmleaf  (Sanskrit manuscript on palm leaf / old paper, used for
+   "written in verse" and "later copies" beats)
+   File:13th-century Niruktam Vedanga 13 Chapters, Yaska, cover plus
+        page 4v and 4r, Sanskrit, Devanagari script, Kashmir.jpg
+   Credit: Ms Sarah Welch            Licence: CC BY-SA 4.0
+   Changes: cropped, sharpened, scrim.
+
+10. cyclicquad  (figure for Brahmagupta's cyclic-quadrilateral area
+    formula — a plain mathematical diagram, not an illustration)
+    File:Cyclicquadrilateral.png
+    Credit: SuprathiHi              Licence: CC BY-SA 4.0
+    Changes: letterboxed on dark backdrop, scrim.
+
+SOURCES DOWNLOADED BUT NOT USED
+- "Bas-relief of Brahmagupta.jpg" (CC0) — a modern memorial relief shot
+  beside a G20 signboard; not a portrait of the man, would mislead.
+- "Classic Maya Stucco Glyph..." (PD) — 689 px wide scan, too grainy at
+  plate size.
+- "Hindu astronomer, 19th-century illustration.jpg" (PD) — only 300 px.
+
+====================================================================
+MUSIC
+====================================================================
+Kevin MacLeod (incompetech.com), CC BY 4.0:
+  "Controlled Chaos" (352 s) · "Meditation Impromptu 02" (249 s) ·
+  "Firesong" (213 s)
+Mixed as one bed, 5 s equal-power crossfades, base 0.13 linear (-17.7 dB)
+lifted to 0.215 (-13.3 dB) under the four music-only interludes, 1.6 s
+ramps, ducked under narration.
+
+====================================================================
+ATTRIBUTION TEXT FOR THE DESCRIPTION
+====================================================================
+Images: 10th-c. commentary on the Brahmasphutasiddhanta (PD) · Bakhshali
+manuscript (PD) · Gwalior 876 CE inscription, Ms Sarah Welch (CC0) ·
+Vedh Shala Ujjain, B. Gagnon (CC BY-SA 3.0) · Aryabhata statue (PD) ·
+al-Khwarizmi statue, A. Harangozó (CC BY-SA 4.0) · Liber Abaci (PD) ·
+Sanskrit palm-leaf manuscript, Ms Sarah Welch (CC BY-SA 4.0) ·
+cyclic-quadrilateral figure, SuprathiHi (CC BY-SA 4.0).
+Music: Kevin MacLeod — CC BY 4.0.
+Share-alike note: plates 5, 7, 9 and 10 are CC BY-SA; those frames remain
+under those licences. The rest of the video is the studio's own work.
+
+Checked 2026-11-24 against the Commons file page for each file
+(.cache/ep65/meta.json).

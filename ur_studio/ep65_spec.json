@@ -1,0 +1,472 @@
+{
+ "ep": 65,
+ "title": "Brahmagupta: The Man Who Made Zero a Number",
+ "tagline": "628 CE, Ujjain, chapter 18",
+ "cta": "If zero had never been a number, which of these would not exist today — phone, money, or science? Tell us in the comments.",
+ "outro_sub": "Sources and image credits: description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep65",
+ "music": "/home/user/.cache/ep65/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 34.0,
+ "gap": 5.5,
+ "out": "/home/user/ep65_zero.mp4",
+ "short_prefix": "/home/user/ep65_short",
+ "short_chapters": [
+  "S02",
+  "S04",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "audio": "/home/user/.cache/ep65/audio/S00.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/bss_manuscript.jpg",
+     "caption": "628 CE. Ujjain. One book.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/bakhshali_num.jpg",
+     "caption": "And one small round mark.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/palmleaf.jpg",
+     "caption": "Behind it: three thousand years of argument.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "audio": "/home/user/.cache/ep65/audio/X1.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/bakhshali.jpg",
+     "caption": "First a placeholder. Then a number.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/ujjain_shamsundar.jpg",
+     "caption": "The line was drawn in India.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "audio": "/home/user/.cache/ep65/audio/S01.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/bakhshali.jpg",
+     "caption": "A placeholder only holds a place.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/palmleaf.jpg",
+     "caption": "Roman numerals had no zero at all.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/bakhshali_num.jpg",
+     "caption": "105 and 15: one empty space apart.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "1 gap",
+      "two very different numbers"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep65/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/bss_manuscript.jpg",
+     "caption": "Dhana. Rina. Shunya.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/bss_manuscript.jpg",
+     "caption": "Chapter 18, sutras 30 to 35.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "0",
+      "finally a number"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/palmleaf.jpg",
+     "caption": "Written in verse, in Sanskrit.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/home/user/.cache/ep65/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/ujjain_shamsundar.jpg",
+     "caption": "598: Bhinmal. 628: Ujjain.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "628 CE",
+      "Brahmasphutasiddhanta"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/bss_manuscript.jpg",
+     "caption": "Twenty-five chapters: astronomy, algebra, geometry.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/cyclicquad.jpg",
+     "caption": "Brahmagupta's formula: area of a cyclic quadrilateral.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep65/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/bss_manuscript.jpg",
+     "caption": "And in one place, he was wrong.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/bakhshali.jpg",
+     "caption": "Zero divided by zero is NOT zero.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/palmleaf.jpg",
+     "caption": "Five centuries later: \"infinite quantity\".",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/home/user/.cache/ep65/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/khwarizmi.jpg",
+     "caption": "Baghdad, 8th century: al-Khwarizmi.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/fibonacci.jpg",
+     "caption": "1202: Liber Abaci carries it to Europe.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/bakhshali_num.jpg",
+     "caption": "Florence, 1299: a ban on \"infidel numerals\".",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep65/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/gwalior.jpg",
+     "caption": "876 CE. Chaturbhuj temple, Gwalior.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/gwalior.jpg",
+     "caption": "Cut into the stone: 270.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "270",
+      "a zero, in stone"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/bakhshali_num.jpg",
+     "caption": "Not in a book. In the bazaar.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "audio": "/home/user/.cache/ep65/audio/X2.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/aryabhata.jpg",
+     "caption": "499 CE: Aryabhata had already done the hard part.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/palmleaf.jpg",
+     "caption": "A tradition, century after century.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "audio": "/home/user/.cache/ep65/audio/S07.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/bakhshali_num.jpg",
+     "caption": "No zero, no place value.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/cyclicquad.jpg",
+     "caption": "No zero, no algebra, no calculus.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/ujjain_shamsundar.jpg",
+     "caption": "And no computer: only 0 and 1.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/home/user/.cache/ep65/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/aryabhata.jpg",
+     "caption": "Aryabhata, 499 CE.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/khwarizmi.jpg",
+     "caption": "\"Arabic numerals\" is the wrong name.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/palmleaf.jpg",
+     "caption": "India to Baghdad to Europe.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "audio": "/home/user/.cache/ep65/audio/X3.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/gwalior.jpg",
+     "caption": "Stone does not lie.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/fibonacci.jpg",
+     "caption": "Paper carried it further.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "audio": "/home/user/.cache/ep65/audio/S09.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/bss_manuscript.jpg",
+     "caption": "No portrait of Brahmagupta survives.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/palmleaf.jpg",
+     "caption": "Only his book, in later copies.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/bakhshali_num.jpg",
+     "caption": "And one small round mark.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/ujjain_shamsundar.jpg",
+     "caption": "So: what would not exist without zero?",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "audio": "/home/user/.cache/ep65/audio/X4.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/gwalior.jpg",
+     "caption": "876 to 2026.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep65/plate/bakhshali.jpg",
+     "caption": "The smallest number. The biggest idea.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  }
+ ]
+}

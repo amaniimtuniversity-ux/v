@@ -1,0 +1,91 @@
+UNSEEN REALITY — EPISODE 65
+YOUTUBE UPLOAD KIT — "Brahmagupta: The Man Who Made Zero a Number"
+NEW RULE FROM THIS EPISODE: titles are in ENGLISH. Narration stays
+Hinglish (voice-00); on-screen captions stay English.
+
+====================================================================
+1. TITLE (choose one; A recommended)
+====================================================================
+A. Brahmagupta: The Man Who Made Zero a Number (628 CE)
+B. Zero Was Not a Number for 3,000 Years. Then an Indian Fixed It
+C. The 10 Lines From 628 CE That Your Phone Still Runs On
+
+Rule applied: subject first (searchable name), then the promise, with a
+date for the history crowd. No Hindi in the title from now on ($).
+
+====================================================================
+2. THUMBNAIL (ep65_thumbnail.jpg)
+====================================================================
+Left: "ZERO" (huge) / "A NUMBER AT LAST" / "628 CE" over dark panel.
+Right: the 10th-century manuscript page of the Brahmasphutasiddhanta.
+English only. Number + three words, same family as EP63/EP64.
+
+====================================================================
+3. DESCRIPTION (paste as-is)
+====================================================================
+In 628 CE, in Ujjain, a 30-year-old astronomer finished a 25-chapter book.
+Chapter 18 contained the first written rules for treating zero as a
+number — something you can add, subtract and multiply.
+
+That chapter is why you can read a battery percentage, an odometer or a
+bank balance today. This is the story of Brahmagupta, the zero he tamed,
+the one thing he got wrong, and the stone in Gwalior that proves zero
+made it out of the library and into the bazaar.
+
+Chapters / timestamps:
+00:00 Opening
+01:44 Zero ki problem
+02:40 Dhana, rina, shunya (the 10 rules)
+03:16 Who was Brahmagupta
+03:56 His one mistake
+04:31 Zero ka safar
+05:22 876 CE: zero in stone
+06:05 Zero ke bina kya nahi hota
+07:28 Credit ka sawaal
+08:22 No portrait survives
+09:32 End
+
+Sources: Brahmasphutasiddhanta ch. 18 (sutras 30-35, Colebrooke's 1817
+translation), MacTutor History of Mathematics, Bakhshali manuscript
+(Oxford, Bodleian), Gwalior Chaturbhuj inscription (876 CE).
+Image credits in the pinned comment and in EP65_CREDITS_AND_LICENSES.txt.
+Music: Kevin MacLeod (incompetech.com), CC BY 4.0.
+
+Ek sawaal: agar zero kabhi number na banta, to aaj kaunsi cheez maujood
+nahi hoti — phone, paisa, ya science? Comments mein batao.
+
+#Brahmagupta #Zero #IndianMathematics #HistoryOfScience #unseenreality
+#scienceinhindi #hindi
+
+====================================================================
+4. TAGS
+====================================================================
+Brahmagupta, zero, history of zero, who invented zero, Indian
+mathematics, Brahmasphutasiddhanta, 628 CE, Ujjain observatory, Gwalior
+zero inscription 876 CE, Bakhshali manuscript, Aryabhata, al-Khwarizmi,
+Fibonacci Liber Abaci, Arabic numerals, negative numbers, ancient India
+science, science in hindi, unseen reality
+
+====================================================================
+5. PINNED COMMENT
+====================================================================
+One correction-friendly note: Brahmagupta wrote "zero divided by zero is
+zero", which is wrong — and he left a/0 undefined rather than guessing.
+Bhaskara II called that fraction an "infinite quantity" 500 years later.
+Zero remains the only number we still cannot divide by.
+Image credits: see the description. Which one would you delete first —
+phone, money, or science?
+
+====================================================================
+6. SHORTS (see ep65_shorts_reels_kit.txt)
+====================================================================
+Short 1 — the 10 rules (S02)   Short 2 — his one mistake (S04)
+Short 3 — 876 CE, zero in stone (S06)
+Publish: Day 1 Short 1, Day 2 Short 2, Day 3 Short 3.
+
+====================================================================
+7. COMMENT PROMPTS
+====================================================================
+- "Aapke ghar mein zero ka sabse bada kirdar kya hai — bijli meter ya
+   bank balance?"
+- Poll: "Phone / Paisa / Science — zero na hota to kaunsa gayab?"

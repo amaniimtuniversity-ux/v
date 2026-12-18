@@ -1,0 +1,142 @@
+UNSEEN REALITY — EPISODE 65
+NARRATION — HINGLISH, voice-00
+Title (English, on-screen and on YouTube): "Brahmagupta: The Man Who
+Made Zero a Number"
+Rule: 10 spoken beats. S02 / S04 / S06 are SHORT-SAFE (22-27 s,
+self-contained) and become the three Shorts from this same audio.
+
+====================================================================
+S00 — HOOK (target 45 s)
+====================================================================
+Ek number hai jo tum din mein sau baar dekhte ho: phone ki battery
+percentage, gadi ka odometer, ghar ka bijli meter. Zero.
+Aaj yeh itna normal lagta hai ki sochna mushkil hai — lekin teen hazaar
+saal tak duniya ke sabse smart log zero ko number maanne ko taiyaar nahi
+the. Greek philosopher Aristotle ne kaha: kuch nahi ka matlab kuch nahi,
+shunya ki koi jagah nahi.
+
+Aur phir, 628 Isvi mein, Ujjain mein ek tees saal ke aadmi ne ek kitab
+likhi. Chaubees chapter. Uska atharahvaan chapter duniya ka pehla
+document hai jahan zero ko number maana gaya — jise jod sakte ho, ghata
+sakte ho, guna kar sakte ho.
+
+Uska naam tha Brahmagupta. Aur usne jo das lines likhi, aaj unhi par
+tumhara poora phone chal raha hai.
+
+====================================================================
+S01 — ZERO KI PROBLEM (target 40 s)
+====================================================================
+Zero ka idea naya nahi tha. Problem yeh thi ki koi use number nahi maanta
+tha.
+Babylon ke log khali jagah bharne ke liye nishaan lagate the — jaise
+placeholder. Maya logon ke paas apna zero tha, alag se banaya hua.
+Roman numerals mein zero hai hi nahi: 1999 likhne ke liye MCMXCIX chahiye.
+Ek jagah khaali chhodo, to number ka matlab badal jaata hai — 105 aur 15.
+
+Farq yahan hai: placeholder ek jagah rakhta hai. Number ginti mein aata
+hai. Tum 5 mein se 5 ghatao, to bacha kya? Kuch nahi — par woh kuch bhi
+ek number hai. Yeh line India mein khinchi gayi.
+
+====================================================================
+S02 — SHORT 1: CHAUBEES LINE (target 26 s)  [SHORT-SAFE]
+====================================================================
+Brahmagupta ne sign wale numbers ko naam diye: dhana, yaani fortune —
+positive. Rina, yaani debt — negative. Aur shunya — zero.
+
+Chapter atharah ke sutra aise hain: "A debt minus zero is a debt. A
+fortune minus zero is a fortune. Zero minus zero is zero. A debt
+subtracted from zero is a fortune."
+
+Sunne mein kavita jaisa hai. Hai bhi — Sanskrit chhand mein likha gaya
+tha. Aur ganit bilkul aaj ka hai.
+
+====================================================================
+S03 — YEH AADMI KAUN THA (target 38 s)
+====================================================================
+Brahmagupta ka janm 598 Isvi mein Bhinmal, Rajasthan mein hua. Woh Ujjain
+ki astronomical observatory ke pramukh bane — us waqt India ka sabse bada
+ganit kendra.
+628 mein, tees saal ki umar mein, Brahmasphutasiddhanta poori ki —
+pachees chapter, astronomy, arithmetic, algebra, geometry. 665 mein
+Khandakhadyaka. 668 mein unka dehant.
+
+Zero unka sirf ek hissa tha. Unke paas quadratic equation ka pehla saaf
+formula tha, negative jawab bhi maany the — Europe mein yeh nau sau saal
+baad tak "impossible" kehlate. Aur cyclic quadrilateral ka area nikalne
+ka sutra — aaj bhi Brahmagupta ka formula kehlata hai.
+
+====================================================================
+S04 — SHORT 2: UNKI EK GALTI (target 26 s)  [SHORT-SAFE]
+====================================================================
+Aur ab imaandaari. Brahmagupta ne ek jagah galti ki. Unhone likha: "zero
+divided by zero is zero." Yeh galat hai.
+Aur kisi number ko zero se bantne par unhone kuch bataya hi nahi — bas
+likh diya ki woh ek fraction hai jiska denominator zero hai. Sawal chhod
+diya.
+
+Paanch sau saal baad Bhaskara ne isi sawal ka naam rakha: infinite
+quantity. Aur aaj bhi zero se bhaag ka jawab nahi nikalta.
+
+====================================================================
+S05 — ZERO KA SAFAR (target 38 s)
+====================================================================
+Toh ek number Ujjain se duniya tak kaise pahuncha?
+Aathvin sadi mein Baghdad. Wahan al-Khwarizmi ne Indian numerals par
+kitaben likhi — aur unke naam se hi "algorithm" shabd bana. Gyarahvin sadi
+mein yeh numerals Europe pahunche, Fibonacci ki kitab Liber Abaci ke
+raaste.
+
+Europe ne pehle inkaar kiya. 1299 mein Florence ke dukandaron par
+"infidel numerals" likhne ki rok lagayi gayi — kyunki zero ke saath
+dhokha aasan tha. Phir bhi zero jeeta, kyunki hisaab aasan ho gaya.
+
+====================================================================
+S06 — SHORT 3: PATHAR PAR ZERO (target 25 s)  [SHORT-SAFE]
+====================================================================
+Ek chhota pathar, Gwalior ka Chaturbhuj mandir, 876 Isvi. Deewar par
+Sanskrit shlok khuda hua hai, aur usme ek chhota gol nishaan hai: "270".
+
+Yeh duniya ke sabse pehle zero likhe hue patharon mein se ek hai. Matlab
+kya? Matlab yeh ki zero sirf kitabon mein nahi tha — bazaar ke hisaab
+mein, roz ke kharch mein, aam aadmi ke hisaab-kitab mein tha.
+
+====================================================================
+S07 — ZERO SE KYA HUA (target 36 s)
+====================================================================
+Zero ke bina kya nahi hota?
+Zero ke bina place value nahi. Place value ke bina arithmetic nahi —
+ginti hi nahi likh sakte. Negative numbers nahi hotay, kyunki negative
+ke liye zero chahiye. Algebra nahi hoti. Calculus nahi hoti — limit
+ka matlab hi zero ki taraf jaana hai. Aur computer nahi hota.
+
+Tumhare phone ke andar har cheez zero aur one par chalti hai. Do
+hazaarsaal purani ek sankhya, aaj machine ki bhasha.
+
+====================================================================
+S08 — CREDIT KA SAWAAL (target 40 s)
+====================================================================
+Ek baat saaf kar lein. Aaj inhe "Arabic numerals" kaha jaata hai. Woh
+naam galat hai.
+Yeh numerals India se aaye: decimal place value, zero, negative numbers.
+Arab mathematicians ne inhe padha, sambhala, aage badhaya — aur unka
+credit bhi bahut hai, "algorithm" aur "algebra" unhi ke shabd hain. Par
+source India hai.
+
+Bhaskara, Mahavira, Aryabhata, Brahmagupta — yeh log is idea ko sadiyon
+mein paale. Aur phir duniya bhool gayi ki woh kahan se aaya tha.
+
+====================================================================
+S09 — SEEDHI BAAT + SAWAAL (target 42 s)
+====================================================================
+Ek bhi Brahmagupta ki tasveer aaj nahi bachi. Hum jante hain ki woh
+Ujjain mein ek observatory chalate the, woh shlok mein likhte the, aur
+woh apne virodhiyon se ladte the. Bas.
+Unki kitab ki pratiyan bachi hain — kuch 10 sadi ke commentary ke roop
+mein, palm leaf par.
+
+Aaj tumhari battery zero ho jaati hai, tumhara balance zero ho jaata
+hai, aur computer roz asankhya baar zero likhta hai. Ek laghu gol nishaan
+ne poori duniya ka ganit badal diya.
+
+Sawaal yeh hai: agar zero na hota, to aaj kaunsi cheez maujood nahi
+hoti — phone, paisa, ya science? Comments mein batao.

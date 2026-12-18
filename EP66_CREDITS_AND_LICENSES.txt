@@ -1,0 +1,82 @@
+UNSEEN REALITY — EPISODE 66
+IMAGE AND MUSIC CREDITS / LICENCES
+"Chandrayaan-4: Five Modules, Two Rockets, 3 kg of Moon"
+
+All visuals are real photographs: ISRO mission photography (GODL-India),
+NASA orbital imagery, Apollo-era recovery photography. No CGI, no
+renders, no AI images, no watermarked news stills.
+NOTE: ISRO's own SpaDeX and Chandrayaan-4 "concept" pictures on Commons
+are RENDERS and were rejected for that reason. The episode shows real
+hardware and real mission photos instead.
+
+====================================================================
+PLATES USED ON SCREEN (11 plates from 11 source files)
+====================================================================
+1. ch3_stereo  (Vikram lander on the Moon, stereo view)
+   File:Chandrayaan 3 Vikram lander stereo (53167467822) crop.png
+   Credit: ISRO / Simeon Schmauß        Licence: CC BY 2.0
+2. ch3_orbiter  (Vikram seen from the Chandrayaan-2 orbiter's OHRC)
+   File:Image of Chandrayaan-3 Lander captured by OHRC camera aboard
+        Chandrayaan-2 Orbiter.webp
+   Credit: ISRO                          Licence: GODL-India
+3. pragyan_ramp  (Pragyan rover on the ramp with emblem and flag)
+   File:Chandrayaan-3 – Pragyan rover rolling out of Vikram lander via
+        ramp with Indian emblem and flag.webp
+   Credit: ISRO                          Licence: GODL-India
+4. ch3_cleanroom  (Chandrayaan-3 lander in the cleanroom — used for
+   "the spacecraft", "propulsion module", "satellite hardware")
+   File:Chandrayaan-3 lander in clean-room 05.webp
+   Credit: ISRO                          Licence: GODL-India
+5. lvm3_liftoff66  (LVM3 M3 / OneWeb India-2 lifting off from SDSC-SHAR)
+   File:LVM3 M3, OneWeb India-2 - Lift off from Second Launch Pad of
+        SDSC-SHAR 02.webp
+   Credit: ISRO                          Licence: GODL-India
+   NOTE: a different LVM3 mission and a different frame from EP63's M4
+   photographs, deliberately, to avoid repeating a plate.
+6. mox  (Mission Operations Complex, ISTRAC, Bengaluru)
+   File:A view of Mission Operations Complex 1 (MOX-1) at ISTRAC, Peenya
+        before commencement of fourth orbit raising burn for
+        Chandrayaan-2.jpg
+   Credit: ISRO                          Licence: GODL-India
+7. southpole  (LRO WAC south pole mosaic)
+   File:LRO WAC South Pole Mosaic.jpg
+   Credit: NASA/GSFC/Arizona State University   Licence: Public domain
+8. southpole2  (Lunar south pole, out of the shadows)
+   File:Lunar South Pole - Out of the Shadows (LROC98).png
+   Credit: NASA/GSFC/Arizona State University   Licence: Public domain
+9. sample  (Apollo 17 lunar sample under laboratory light)
+   File:LUNAR SAMPLES - APOLLO 17 - -7605500 (S73-15713).jpg
+   Credit: NASA Johnson Space Center     Licence: Public domain
+10. splash1  (Apollo 14 command module under parachutes over the Pacific —
+    used as the visual for "re-entry module")
+    File:Apollo 14 Command Module approaches touchdown in South Pacific
+         Ocean (s71-18753).jpg
+    Credit: NASA Johnson Space Center    Licence: Public domain
+    LABEL NOTE: the caption never claims this is Chandrayaan-4 hardware.
+11. regolith  (Chang'e-6 lunar regolith sample in its container)
+    File:Chang'e-6 lunar regolith.jpg
+    Credit: Chunlai Li, Hao Hu, Meng-Fei Yang   Licence: CC BY 4.0
+    LABEL NOTE: used for "ascender / container" beats; the sample is
+    Chinese, and no caption claims otherwise.
+
+REJECTED SOURCES
+- "PSLV-C60, SpaDeX — Render of Chaser and Target in docked
+  configuration" — a CGI render, not a photograph.
+- Chandrayaan-4 concept images on Commons — renders.
+- "Pragyan rover deployed on the moon.webp" — near-duplicate of plate 3.
+
+====================================================================
+MUSIC
+====================================================================
+Kevin MacLeod (incompetech.com), CC BY 4.0: "Controlled Chaos" (352 s),
+"Impact Moderato" (76 s), "Firesong" (213 s). One bed, 5 s equal-power
+crossfades, base 0.13 linear lifted to 0.215 under the four interludes,
+ducked under narration.
+
+====================================================================
+ATTRIBUTION TEXT FOR THE DESCRIPTION
+====================================================================
+Images: ISRO (GODL-India), ISRO/S. Schmauß (CC BY 2.0), NASA/GSFC/ASU
+(PD), NASA JSC (PD), C. Li et al. (CC BY 4.0). Music: Kevin MacLeod,
+CC BY 4.0. GODL-India requires attribution to ISRO; do not reuse these
+frames without the same credit.

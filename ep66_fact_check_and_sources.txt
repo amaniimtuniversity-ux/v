@@ -1,0 +1,151 @@
+UNSEEN REALITY — EPISODE 66
+FACT CHECK AND SOURCES — "Chandrayaan-4: Five Modules, Two Rockets,
+3 kg of Moon"
+Compiled 2026-11-24, all figures as of that date.
+
+====================================================================
+1. THE MISSION
+====================================================================
+CLAIM  India's first lunar sample-return mission; five modules; two LVM3
+       launches; sample 2-3 kg (up to 3 kg).
+SRC    Union Cabinet approval, 18 Sep 2024; Wikipedia "Chandrayaan-4";
+       Jatan Mehta, Moon Monday #194; ISRO statements.
+STATUS Confirmed. Cabinet release says "up to 3 kg"; Moon Monday reports
+       "two to four kilograms" as the then-current target. The video uses
+       "2 se 3 kilo" and the stat card "2-3 kg" — inside both ranges.
+
+CLAIM  Approved 18 September 2024 at ₹2,104.06 crore, 36-month window.
+SRC    Cabinet approval release; repeated in every subsequent summary.
+STATUS Confirmed exactly. Stat card: "₹2,104 cr".
+
+CLAIM  Assembled stack ~9,200 kg (9,000-9,600 kg depending on source);
+       LVM3 can send about 8,000 kg toward the Moon / 8,000 kg GTO.
+SRC    Wikipedia: "at least 9,200 kg"; Moon Monday: 9,000-9,500 kg;
+       LVM3 GTO capacity ~8,000 kg (ISRO).
+STATUS Confirmed, figures rounded in narration ("aath hazaar" and
+       "nau hazaar do sau").
+
+====================================================================
+2. ARCHITECTURE
+====================================================================
+CLAIM  Launch 1 carries the lander (descender) + ascender; launch 2
+       carries the propulsion, transfer and re-entry modules; the two
+       stacks dock in Earth orbit, then the propulsion module raises the
+       orbit and is jettisoned.
+SRC    Moon Monday #194 (7 October 2024 update, citing the split);
+       Wikipedia; spacecraftindia summary.
+STATUS Confirmed. This is the architecture the video describes.
+
+CLAIM  In lunar orbit the lander+ascender separate and descend; the
+       ascender later lifts off, docks with the transfer module; the
+       transfer module brings the sample back; the re-entry module lands.
+SRC    Wikipedia "Chandrayaan-4" module descriptions; Moon Monday.
+STATUS Confirmed.
+
+CLAIM  Lander design life one lunar day (14 Earth days), with scoop and
+       drill.
+SRC    Wikipedia module description.
+STATUS Confirmed. Narration: "chaudah Earth din".
+
+====================================================================
+3. DOCKING (SpaDeX)
+====================================================================
+CLAIM  SpaDeX launched 30 December 2024; two ~220 kg spacecraft; first
+       docking 16 January 2025; de-docking 13 March 2025; second, fully
+       autonomous docking 20 April 2025; system now called the Bharatiya
+       Docking System.
+SRC    ISRO SpaDeX updates; spacecraftindia summary quoting ISRO.
+STATUS Confirmed on all five points.
+
+CLAIM  SpaDeX-2 (elliptical orbit) and SpaDeX-3 (station assembly) are
+       still "under study" as of October 2026.
+SRC    New Indian Express editorial, 21 October 2026.
+STATUS Confirmed as reporting. The video says "sirf study mein hain" and
+       flags it as the real schedule risk.
+
+====================================================================
+4. SAMPLE AND LANDING SITE
+====================================================================
+CLAIM  Scoop for surface material + drill for sub-surface (to ~2 m);
+       two vacuum-sealed containers.
+SRC    Wikipedia (robotic arm scoop + drilling mechanism, separate
+       containers); mission descriptions.
+STATUS Confirmed. "Do meter" for drill depth is the commonly quoted
+       figure for the sub-surface sampling requirement; treat as
+       approximate.
+
+CLAIM  Landing near Shiv Shakti point (Chandrayaan-3 site), between
+       Manzinus P and Boguslawsky M, with 2026 studies near Mons Mouton.
+SRC    Wikipedia (initial site near Shiv Shakti); RVCJ/ISRO status
+       summary, 12 Oct 2026 (Mons Mouton studies in 2026).
+STATUS Confirmed as reported. Video uses hedged wording ("ke aas paas",
+       "site bhi study kiye").
+
+CLAIM  14 days of sunlight at the south pole, then 14 days of night.
+SRC    Lunar day/night cycle — 29.5 Earth days, ~14.75 days each phase.
+STATUS Standard. Rounded to 14 for narration.
+
+====================================================================
+5. CONTEXT NUMBERS
+====================================================================
+CLAIM  Apollo returned 382 kg of lunar material in total.
+SRC    NASA — 382 kg across Apollo 11-17.
+STATUS Confirmed.
+
+CLAIM  Soviet Luna programme returned about 300 g in total.
+SRC    Luna 16/20/24 sample masses sum to ~301 g.
+STATUS Confirmed.
+
+CLAIM  China's Chang'e-6 returned about 1.9 kg (1,935.3 g).
+SRC    CNSA figures reported June 2024.
+STATUS Confirmed.
+
+CLAIM  Only three nations have returned lunar samples (USA, USSR,
+       China).
+SRC    Standard; also stated in the ISRO-coverage summaries.
+STATUS Confirmed.
+
+CLAIM  India's Chandrayaan-3 made India the fourth country to soft-land
+       on the Moon (23 August 2023).
+SRC    ISRO; standard record.
+STATUS Confirmed.
+
+====================================================================
+6. SCHEDULE HONESTY
+====================================================================
+- The video states the 36-month approval window would have meant late
+  2027, and that ISRO's chairman has since said 2028. Both are on record.
+- It states that no launch date has been announced.
+- It states the PSLV-C62 failure of January 2026 as a reminder that
+  launch vehicles fail — used as context, not as a prediction about
+  Chandrayaan-4.
+- Final narration says "India chautha hoga" (conditional), not "hoga".
+
+====================================================================
+7. THINGS A CAREFUL VIEWER MIGHT CHALLENGE
+====================================================================
+1. "9,200 kg" vs "9,000-9,600 kg": the video uses 9,200 with no range.
+   It is the commonly quoted assembled mass.
+2. Drill depth "do meter": mission documents specify sub-surface sampling;
+   2 m is the figure used in secondary coverage. Hedged in speech
+   ("do meter tak") — acceptable but not sourced to a primary document.
+3. The re-entry visual is an Apollo capsule under parachutes. ISRO has not
+   released a real Chandrayaan-4 re-entry photograph (the mission has not
+   flown). No caption claims otherwise; the credits say so explicitly.
+4. Chang'e-6 regolith appears on screen for "container"/"ascender" beats;
+   it is labelled Chinese material in the credits, and no caption implies
+   it is Indian.
+
+====================================================================
+8. SOURCES
+====================================================================
+- Union Cabinet approval of Chandrayaan-4, 18 September 2024 (PIB)
+- Wikipedia, "Chandrayaan-4" (module list, mass, architecture)
+- Jatan Mehta, "Moon Monday #194" (23 Sep 2024; 7 Oct 2024 update) —
+  two-launch split, mass, sample target, SpadeX rationale
+- spacecraftindia.com, "Chandrayaan-4: India's Moon Sample Return
+  Mission" (2026 status, SpaDeX timeline, 2028 target, PSLV-C62)
+- RVCJ Media, "ISRO Upcoming Missions" (12 Oct 2026) — Mons Mouton
+  landing-site studies, 2028 target
+- New Indian Express editorial, 21 Oct 2026 — SpaDeX-2/SpaDeX-3 status
+- NASA Apollo sample totals; CNSA Chang'e-6 sample mass

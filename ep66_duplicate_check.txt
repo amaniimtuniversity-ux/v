@@ -1,0 +1,61 @@
+UNSEEN REALITY — EPISODE 66
+DUPLICATE CHECK — run 2026-11-24 (BEFORE the master render finished)
+
+====================================================================
+A. TOPIC CHECK
+====================================================================
+EP66 topic: Chandrayaan-4 — India's lunar sample-return mission.
+Archived specs compared: 23 (ep37 … ep59, ep62, ep63, ep64, ep65).
+Closest earlier episodes:
+- EP12 Artemis        -> different programme, crewed NASA Moon plan
+- EP45 DART           -> asteroid deflection, unrelated
+- EP63 Gaganyaan      -> Indian HUMAN spaceflight; Chandrayaan-4 is
+                         robotic lunar sample return. Different vehicles,
+                         different destination, different risks.
+- EP65 Brahmagupta    -> unrelated
+Verdict: FIRST TIME for Chandrayaan-4, and the first Indian lunar mission
+episode in the archive (EP62 was about Aryabhata the satellite).
+Chandrayaan-3 is used as context only (S00, 3 shots) and is not retold.
+
+====================================================================
+B. CAPTION CHECK (machine)
+====================================================================
+41 captions in ur_studio/ep66_spec.json vs every caption in the 23
+archived specs -> 0 exact overlaps.
+
+====================================================================
+C. PLATE CHECK (machine) — and the fix it triggered
+====================================================================
+11 plates vs the archived specs.
+First pass: 7 hits, all "lvm3_pad.jpg" inside EP63 (Gaganyaan), which
+used LVM3-M4 photographs. EP63's own plate files are gone, so the exact
+frame could not be compared — and a near-identical pad shot in two
+episodes is exactly the kind of repeat the rule exists to prevent.
+ACTION (taken before the master finished, this time): the plate was
+replaced with a DIFFERENT LVM3 mission and a different moment — "LVM3 M3,
+OneWeb India-2 — Lift off from Second Launch Pad of SDSC-SHAR 02"
+(GODL-India), saved as lvm3_liftoff66.jpg. The spec was updated and the
+three affected chapters (S01, S08, X2) were re-rendered, then the master
+re-joined.
+Re-run after the swap: 0 plate overlaps.
+
+Also rejected during sourcing (before plates were built):
+- PSLV-C60 / SpaDeX "Render of Chaser and Target" — CGI, not a photo.
+- Chandrayaan-4 concept art on Commons — CGI.
+- "Pragyan rover deployed on the moon" — near-duplicate of the ramp shot.
+
+====================================================================
+D. FIGURE CONSISTENCY
+====================================================================
+- EP63 states Gaganyaan's crewed target and 2028 programme goal; EP66
+  states Chandrayaan-4 as 2028. Both are ISRO's 2028 plans — no conflict,
+  but the two 2028s are different missions and the video does not conflate
+  them.
+- Chandrayaan-3 landing date (23 Aug 2023) matches EP63's timeline use.
+- No earlier episode makes a claim about lunar sample return.
+
+====================================================================
+E. RESULT
+====================================================================
+PASS. Topic unique, captions 0 clashes, plates 0 clashes after the LVM3
+swap, figures consistent with the archive.

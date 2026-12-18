@@ -1,0 +1,499 @@
+{
+ "ep": 66,
+ "title": "Chandrayaan-4: Five Modules, Two Rockets, 3 kg of Moon",
+ "tagline": "India ka pehla sample return, 2028",
+ "cta": "Those 3 kg of Moon soil: what should ISRO test first — water, age, or mining? Tell us in the comments.",
+ "outro_sub": "Sources and image credits: description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep66",
+ "music": "/home/user/.cache/ep66/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 34.0,
+ "gap": 5.5,
+ "out": "/home/user/ep66_chandrayaan4.mp4",
+ "short_prefix": "/home/user/ep66_short",
+ "short_chapters": [
+  "S02",
+  "S04",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "audio": "/home/user/.cache/ep66/audio/S00.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/ch3_stereo.jpg",
+     "caption": "August 2023: Vikram on the lunar surface.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/ch3_orbiter.jpg",
+     "caption": "Seen from orbit: India landed near the south pole.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/mox.jpg",
+     "caption": "Then the hard question: how do you bring it back?",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "audio": "/home/user/.cache/ep66/audio/X1.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/southpole.jpg",
+     "caption": "The south pole: 14 days of light, 14 days of night.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/ch3_cleanroom.jpg",
+     "caption": "And a spacecraft nobody has built in India before.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "audio": "/home/user/.cache/ep66/audio/S01.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/lvm3_liftoff66.jpg",
+     "caption": "LVM3 can send about 8,000 kg toward the Moon.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "8,000 kg",
+      "LVM3 capacity"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/ch3_cleanroom.jpg",
+     "caption": "Chandrayaan-4 needs 9,200 kg.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "9,200 kg",
+      "assembled stack"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/mox.jpg",
+     "caption": "Two launches. One docking.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep66/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/mox.jpg",
+     "caption": "Sriharikota, 30 December 2024.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/pslv.jpg",
+     "caption": "One PSLV. Two satellites.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/ch3_orbiter.jpg",
+     "caption": "16 January 2025: they docked.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "SpaDeX",
+      "India’s first docking"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/home/user/.cache/ep66/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/ch3_cleanroom.jpg",
+     "caption": "Propulsion module: pushes the stack to the Moon.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/ch3_stereo.jpg",
+     "caption": "Descender: the lander, with scoop and drill.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/regolith.jpg",
+     "caption": "Ascender: carries the sample off the surface.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/ch3_orbiter.jpg",
+     "caption": "Transfer module: waits in lunar orbit.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/splash1.jpg",
+     "caption": "Re-entry module: comes home through the air.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep66/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/ch3_stereo.jpg",
+     "caption": "Nobody has ever launched from the Moon except 3 nations.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/ch3_orbiter.jpg",
+     "caption": "Rendezvous in lunar orbit.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/southpole2.jpg",
+     "caption": "Automatic: the signal takes over a second each way.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/home/user/.cache/ep66/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/pragyan_ramp.jpg",
+     "caption": "A robotic arm with a scoop.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/regolith.jpg",
+     "caption": "A drill, two metres into the ground.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/sample.jpg",
+     "caption": "Vacuum-sealed containers, or the sample is ruined.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2-3 kg",
+      "scooped + drilled"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep66/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/sample.jpg",
+     "caption": "Apollo brought back 382 kg in total.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "382 kg",
+      "Apollo, six landings"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/regolith.jpg",
+     "caption": "The Soviets: 300 grams. China: 1.9 kg.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/southpole.jpg",
+     "caption": "This time: the south pole, where water ice may be.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "audio": "/home/user/.cache/ep66/audio/X2.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/mox.jpg",
+     "caption": "Fourteen days to do all of it.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/lvm3_liftoff66.jpg",
+     "caption": "And no second attempt if the window closes.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "audio": "/home/user/.cache/ep66/audio/S07.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/southpole.jpg",
+     "caption": "Near Shiv Shakti point, between two craters.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/southpole2.jpg",
+     "caption": "In 2026: studies near Mons Mouton.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/ch3_stereo.jpg",
+     "caption": "Fourteen Earth days of sunlight. That is the budget.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/home/user/.cache/ep66/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/mox.jpg",
+     "caption": "18 September 2024: approved at ₹2,104 crore.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "₹2,104 cr",
+      "Cabinet approval"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/lvm3_liftoff66.jpg",
+     "caption": "36 months meant late 2027. ISRO now says 2028.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/ch3_cleanroom.jpg",
+     "caption": "SpaDeX-2 and SpaDeX-3 are still \"under study\".",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "audio": "/home/user/.cache/ep66/audio/X3.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/ch3_orbiter.jpg",
+     "caption": "Four things India has never done.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/ch3_stereo.jpg",
+     "caption": "All four in one mission.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "audio": "/home/user/.cache/ep66/audio/S09.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/splash1.jpg",
+     "caption": "Docking. Launch from the Moon. Re-entry. Clean sample.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/sample.jpg",
+     "caption": "Only three nations have brought the Moon back.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "3",
+      "nations so far"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/southpole.jpg",
+     "caption": "India could be the fourth.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/mox.jpg",
+     "caption": "What should those 3 kg be tested for first?",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "audio": "/home/user/.cache/ep66/audio/X4.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/ch3_orbiter.jpg",
+     "caption": "2028, if the docking tests are done.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep66/plate/splash1.jpg",
+     "caption": "The hard part is not the Moon. It is the joining.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+UNSEEN REALITY — EPISODE 66
+YOUTUBE UPLOAD KIT — "Chandrayaan-4: Five Modules, Two Rockets, 3 kg
+of Moon"
+
+====================================================================
+1. TITLE (A recommended)
+====================================================================
+A. Chandrayaan-4: Five Modules, Two Rockets, 3 kg of Moon
+B. Chandrayaan-4: India's Hardest Mission Starts in Earth Orbit
+C. Why Chandrayaan-4 Needs TWO Rockets to Bring 3 kg Home
+
+Rule applied: mission name first (search), then the two numbers that make
+it strange (two rockets, 3 kg). English title, Hinglish narration.
+
+====================================================================
+2. THUMBNAIL (ep66_thumbnail.jpg)
+====================================================================
+Vikram lander on the Moon (real ISRO image) right; left panel reads
+"CHANDRAYAAN-4 / BRINGING THE MOON BACK / Two rockets. One docking. /
+3 kg · 2028".
+
+====================================================================
+3. DESCRIPTION (paste as-is)
+====================================================================
+India landed on the Moon in 2023. Chandrayaan-4 is the harder half: go
+back, pick up 2-3 kg of the Moon, and bring it home. It needs five
+modules, two LVM3 rockets, a docking in Earth orbit and another one in
+lunar orbit.
+
+That is why ISRO flew SpaDeX first — to prove India could dock two
+spacecraft at all.
+
+Chapters / timestamps:
+00:00 Opening
+01:50 The weight problem
+03:14 SpaDeX: India's first docking
+03:56 Five modules, five jobs
+04:58 Launching from the Moon
+05:48 Scoop, drill, vacuum container
+06:43 3 kg in context
+07:38 Where it lands
+08:36 The honest timeline
+09:12 End
+
+Sources: Union Cabinet approval (18 September 2024), ISRO statements on
+SpaDeX (Dec 2024 - Apr 2025) and the Chandrayaan-4 target year, Moon
+Monday coverage of the two-launch architecture.
+Image credits in the pinned comment and EP66_CREDITS_AND_LICENSES.txt.
+Music: Kevin MacLeod (incompetech.com) — CC BY 4.0.
+
+Ek sawaal: un 3 kilo mitti se ISRO ko sabse pehle kya test karna chahiye —
+paani, umar, ya mining? Comments mein batao.
+
+#Chandrayaan4 #ISRO #Moon #SampleReturn #unseenreality #scienceinhindi
+
+====================================================================
+4. TAGS
+====================================================================
+Chandrayaan-4, Chandrayaan 4 launch date, ISRO moon sample return, lunar
+sample return, SpaDeX docking, Bharatiya Docking System, LVM3, south
+pole, Shiv Shakti point, moon water ice, Chang'e 6, Apollo samples,
+ISRO 2028, science in hindi, unseen reality
+
+====================================================================
+5. PINNED COMMENT
+====================================================================
+Data as of 24 November 2026: Chandrayaan-4 is approved at ₹2,104.06 crore
+(18 Sep 2024). The 36-month window would have meant late 2027; ISRO's
+chairman has since stated 2028. SpaDeX-2 and SpaDeX-3 remain "under
+study" — those tests matter more than the launch date. If anything here
+dates badly, this comment gets updated.
+Images: ISRO (GODL-India), NASA, US Navy. Music: Kevin MacLeod, CC BY 4.0.
+
+====================================================================
+6. SHORTS
+====================================================================
+Short 1 — SpaDeX, India's first docking (S02)
+Short 2 — launching from the Moon (S04)
+Short 3 — 3 kg in context (S06)
+Day 1 / Day 2 / Day 3, pinned comment to the master.
+
+====================================================================
+7. COMMENT PROMPTS
+====================================================================
+- "Aapke hisaab se sabse mushkil step kaunsa hai: docking, Moon se
+   launch, ya re-entry?"
+- Poll: "Paani / Umar / Mining — 3 kg se pehle kya test karein?"

@@ -1,0 +1,104 @@
+UNSEEN REALITY — EPISODE 66
+COMPLETION RECORD
+"Chandrayaan-4: Five Modules, Two Rockets, 3 kg of Moon"
+Closed 2026-11-24. Third episode under the publish-then-delete rule and
+the second with English titles.
+
+====================================================================
+1. DELIVERED
+====================================================================
+MASTER
+  ep66_chandrayaan4.mp4
+  1920x1080 · 30 fps · 631.77 s (10 min 32 s) · 71.3 MB
+  H.264 + AAC 48 kHz stereo
+  Integrated loudness -16.9 LUFS · true peak -1.5 dBFS · LRA 6.9 LU
+  Renders: full master, then S01+S08+X2 (LVM3 plate swap), then S02 twice
+  (caption/image mismatch, then a brightness pass on the new plate). All
+  re-joins by stream copy.
+
+SHORTS (1080x1920)
+  ep66_short1.mp4  SpaDeX — India's first docking        (S02)
+  ep66_short2.mp4  Launching from the Moon               (S04)
+  ep66_short3.mp4  3 kg in context: Apollo vs Soviet vs China (S06)
+  (all three re-rendered after the S02 plate change; final durations in
+  the shorts kit)
+
+THUMBNAIL
+  ep66_thumbnail.jpg 1280x720 — real Vikram lander on the Moon,
+  "CHANDRAYAAN-4 / BRINGING THE MOON BACK / Two rockets. One docking. /
+  3 kg · 2028".
+
+TEXT
+  ep66_youtube_upload_kit.txt · ep66_shorts_reels_kit.txt
+  ep66_fact_check_and_sources.txt · EP66_CREDITS_AND_LICENSES.txt
+  ep66_duplicate_check.txt · ep66_production_notes/
+  NARRATION_HINGLISH_voice00.txt · ur_studio/ep66_spec.json
+
+====================================================================
+2. STRUCTURE
+====================================================================
+14 chapters, 41 shots, 12 plates.
+  0:00  opener, EPISODE 66
+  0:11  August 2023: India landed. Now bring it back.
+  0:56  Interlude: the south pole, 14 days of light
+  1:50  The weight problem (8,000 kg vs 9,200 kg)
+  3:16  SpaDeX: India's first docking          <- Short 1
+  3:56  Five modules, five jobs
+  5:00  Launching from the Moon                <- Short 2
+  5:50  Scoop, drill, vacuum container
+  6:45  3 kg in context                        <- Short 3
+  7:40  Interlude: 14 days, no second attempt
+  8:32  Where it lands
+  9:30  The honest timeline
+ 10:10  Interlude: four things India has never done
+ 10:38  Only three nations + the question
+ 11:2x  end card  (final 10:32)
+Ends on: "3 kg Moon ki mitti se ISRO ko sabse pehle kya test karna
+chahiye — paani, umar, ya mining?"
+
+====================================================================
+3. WHAT WENT RIGHT / WHAT WAS CAUGHT
+====================================================================
+RIGHT: the duplicate check was run BEFORE the master finished this time
+(the lesson from EP65), and it caught the LVM3 pad frame that EP63 had
+already used. Swapping to a different LVM3 mission (M3/OneWeb liftoff)
+took two chapters plus one interlude, not a full re-render.
+
+CAUGHT IN QC: the SpaDeX beat had the Chandrayaan-3 lander in a cleanroom
+under the caption "Two satellites, 220 kg each" — a caption/image
+mismatch of exactly the kind EP64 taught us to look for. Fixed by
+sourcing a real PSLV pad photo (night launch) and re-captioning "One
+PSLV. Two satellites.", then brightening the plate because at thumbnail
+size the night shot read as black.
+
+HONESTY BUILT IN: no real Chandrayaan-4 hardware photo exists (the
+mission has not flown), so the re-entry beat uses Apollo-era recovery
+photography and the credits say so; the sample-container beat uses a
+Chang'e-6 sample photograph, also credited. No caption implies these are
+Indian hardware.
+
+====================================================================
+4. IMAGES AND MUSIC
+====================================================================
+12 plates, all real: Vikram on the surface (ISRO/S. Schmauß, CC BY 2.0),
+Vikram seen from the Chandrayaan-2 orbiter, Pragyan on the ramp, lander
+cleanroom, LVM3 M3 liftoff, PSLV-C52 liftoff, ISTRAC mission control (all
+GODL-India), LRO south-pole mosaics (NASA PD), Apollo 17 sample (PD),
+Apollo 14 recovery (PD), Chang'e-6 regolith (CC BY 4.0).
+Rejected: every ISRO concept render, including the SpaDeX docking render
+and the Chandrayaan-4 stack renders on Commons.
+Music: Kevin MacLeod — Controlled Chaos, Impact Moderato, Firesong
+(CC BY 4.0).
+
+====================================================================
+5. PUSH / CLEANUP
+====================================================================
+Pushed to GitHub: repo files + release tag ep66 with 4 MP4 assets, then
+the local MP4s were deleted. Workspace keeps text + thumbnail only.
+
+====================================================================
+6. NEXT
+====================================================================
+EP67 per the growth plan: Thumba Equatorial Rocket Launching Station —
+the church, the bishop's house and the bicycle that started Indian
+spaceflight.

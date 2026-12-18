@@ -1,0 +1,59 @@
+UNSEEN REALITY — EPISODE 66
+SHORTS / REELS KIT — three vertical cuts, 1080x1920, 30 fps
+
+====================================================================
+SHORT 1 — ep66_short1.mp4 — 29.7 s  (chapter S02: SpaDeX)
+====================================================================
+TITLE:
+  A. India's First Docking Was the Easy Part
+  B. SpaDeX: Two Satellites That Learned to Park
+
+FIRST FRAME: "16 JAN 2025"
+BEATS: 30 Dec 2024 launch → two 220 kg satellites → 16 Jan first docking
+→ undock 13 Mar → autonomous docking 20 Apr
+CAPTION:
+30 December 2024. Two 220 kg satellites, one PSLV. On 16 January 2025 they
+docked in orbit — India's first. De-docked in March, docked again fully
+autonomously in April. Chandrayaan-4 will use the same Indian system.
+HASHTAGS: #SpaDeX #ISRO #docking #chandrayaan4 #shorts #unseenreality
+
+====================================================================
+SHORT 2 — ep66_short2.mp4 — 26.8 s  (chapter S04: launch from the Moon)
+====================================================================
+TITLE:
+  A. Chandrayaan-4 Has to Launch FROM the Moon
+  B. No Launch Pad on the Moon? The Lander Is the Pad
+
+FIRST FRAME: "LAUNCH FROM THE MOON"
+BEATS: India can land (2023) → has never launched from another world →
+lander becomes the pad → rendezvous in lunar orbit, fully automatic
+CAPTION:
+India has landed on the Moon. It has never launched from it. Chandrayaan-4
+needs an ascender to lift off using the lander as its pad, then dock with
+the transfer module — automatic, because a signal takes over a second
+each way.
+HASHTAGS: #chandrayaan4 #isro #moon #space #shorts #unseenreality
+
+====================================================================
+SHORT 3 — ep66_short3.mp4 — 26.8 s  (chapter S06: 3 kg in context)
+====================================================================
+TITLE:
+  A. Apollo Brought 382 kg. Chandrayaan-4 Brings 3 kg.
+  B. Why 3 kg of Moon Soil Matters More Than 382
+
+FIRST FRAME: "382 kg vs 3 kg"
+BEATS: Apollo 382 kg → Soviets 300 g → China 1.9 kg → India: south pole,
+water ice
+CAPTION:
+Apollo: 382 kg. Soviet Luna: 300 grams. China's Chang'e-6: 1.9 kg.
+Chandrayaan-4 targets 2-3 kg — from the south pole, where water ice may be
+buried. Three kilos from a place nobody has sampled can outrank six Apollo
+missions.
+HASHTAGS: #moon #isro #chandrayaan4 #apollo #shorts #unseenreality
+
+====================================================================
+POSTING PLAN
+====================================================================
+Day 1: Short 1 (2 h after master). Day 2: Short 3 (comparison formats
+perform). Day 3: Short 2.
+Pinned comment: master link + "docking, Moon launch, ya re-entry?"

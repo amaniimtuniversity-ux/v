@@ -625,3 +625,45 @@ NEW LESSONS
 
 WORKSPACE: no video files kept.
 Next: EP66 = Chandrayaan-4.
+
+====================================================================
+EPISODE 66 — "CHANDRAYAAN-4: FIVE MODULES, TWO ROCKETS, 3 KG OF MOON"
+Appended 2026-11-24.
+====================================================================
+DELIVERED
+- Master ep66_chandrayaan4.mp4 — 1080p30, 631.77 s (10:32), 71.3 MB,
+  -16.9 LUFS / TP -1.5 dBFS / LRA 6.9 LU.
+- Shorts ep66_short1/2/3.mp4 — SpaDeX / Moon launch / 3 kg comparison.
+- Thumbnail ep66_thumbnail.jpg — Vikram on the Moon, "BRINGING THE MOON
+  BACK / 3 kg · 2028".
+- Kits: upload, shorts, fact-check, credits, duplicate check, completion
+  record, narration, ur_studio/ep66_spec.json.
+- Pushed: repo files + release tag ep66 (4 MP4 assets), local MP4s
+  deleted.
+
+NEW LESSONS
+1. DUPLICATE CHECK BEFORE THE RENDER SAVES HOURS. Running it during the
+   render (not after) caught the LVM3 frame EP63 had used; the fix cost
+   3 chapters instead of a full 45-minute render.
+2. THE SAME MISTAKE COMES BACK: a caption described two SpaDeX satellites
+   over a Chandrayaan-3 cleanroom photo. QC frames caught it because the
+   QC pass compares every caption to what is actually visible. Keep doing
+   that — captions must describe the picture, not the script.
+3. NO REAL HARDWARE FOR UNFLOWN MISSIONS. Chandrayaan-4 has no flight
+   photos, and every ISRO "concept" image is a render. Solution used: real
+   predecessor hardware (Chandrayaan-3, LVM3, PSLV, ISTRAC) plus
+   Apollo/Chang'e sample photography, with the credits stating plainly
+   what each frame is. Never dress a render as the future mission.
+4. NIGHT LAUNCH PLATES NEED A BRIGHTNESS PASS: a real night liftoff at
+   plate size reads as a black frame. Brightness ~1.7 + contrast 1.1
+   before the scrim.
+5. SHORTS INHERIT CHAPTER CHANGES: if a chapter that feeds a Short is
+   re-rendered, the Short must be re-rendered too. Order of operations:
+   fix master chapters -> confirm -> render shorts.
+6. SPEECH LENGTH VARIES A LOT per script (294-344 s across EP64-66).
+   Budget interludes AFTER seeing the speech total: 4 interludes of
+   44-58 s landed 10:32 here, whereas the first pass with 58-70 s hit
+   11:20 and had to be rebuilt.
+
+WORKSPACE: no video files kept.
+Next: EP67 = Thumba.

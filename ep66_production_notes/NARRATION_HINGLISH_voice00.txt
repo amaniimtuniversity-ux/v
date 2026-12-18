@@ -1,0 +1,139 @@
+UNSEEN REALITY — EPISODE 66
+NARRATION — HINGLISH, voice-00
+Title (English): "Chandrayaan-4: Five Modules, Two Rockets, 3 kg of Moon"
+Rule: 10 spoken beats. S02 / S04 / S06 are SHORT-SAFE (22-27 s) and
+become the three Shorts from this same audio.
+
+====================================================================
+S00 — HOOK (target 45 s)
+====================================================================
+August 2023. Chandrayaan-3 ki Vikram lander ne Moon ke south pole ke
+paas landing ki — aur India chautha mulk ban gaya jo Moon par utra.
+Poora mulk jashn mana raha tha.
+
+Lekin ISRO ke andar ek sawaal tha: yahan tak pahunchna aasan tha. Iska
+jawab wapas laana kaise?
+
+Chandrayaan-4. 2028. Isme paanch alag module hain, do alag LVM3 rockets
+se launch honge, aasman mein khud se judege, aur Moon se do se teen kilo
+mitti aur pathar le kar Earth par wapas aayenge.
+
+Yeh India ka sabse mushkil space mission hoga. Aur uski sabse badi
+chunauti Moon par nahi — Earth ki orbit mein hai.
+
+====================================================================
+S01 — ASLI PROBLEMA (target 40 s)
+====================================================================
+Problem simple hai: vajan.
+LVM3 India ka sabse taqatwar rocket hai, lekin Moon ke raaste par woh
+aath thousand kilo tak le ja sakta hai. Chandrayaan-4 ka poora stack —
+paanch module, dhakelne wala fuel, sab kuch — nau hazaar do sau kilo ka
+hai.
+
+Yani ek rocket se kaam nahi chalega. Isliye ISRO ne mission ko do
+hisson mein toda: do launch, aur phir dono hisson ko space mein jodna —
+docking.
+
+Aur docking woh cheez thi jo ISRO ne kabhi ki hi nahi thi. Isliye
+Chandrayaan-4 se pehle ek chhota experiment bhejna pada.
+
+====================================================================
+S02 — SHORT 1: SPADEX (target 26 s)  [SHORT-SAFE]
+====================================================================
+30 December 2024. Do chhote satellite, do sau bees kilo ke, ek hi PSLV
+se. Naam: SpaDeX.
+16 January 2025: dono aasman mein mile aur jude — India ki pehli docking.
+13 March: alag hue. 20 April 2025: dobara jude, is baar poora automatic.
+
+Yeh system ab Bharatiya Docking System kehlata hai. Aur Chandrayaan-4
+yahi system use karega.
+
+====================================================================
+S03 — PAANCH MODULE (target 40 s)
+====================================================================
+Paanch module, paanch kaam:
+Propulsion module — stack ko Earth orbit se Moon tak dhakelta hai, phir
+alag ho jaata hai.
+Descender — yaani lander. Moon par utarta hai, drill aur scoop le kar.
+Ascender — sample container lekar Moon se wapas udta hai.
+Transfer module — lunar orbit mein intezaar karta hai, sample leta hai,
+aur Earth ki taraf chalta hai.
+Re-entry module — Earth ki hawa mein ghusa kar samples zameen par laata hai.
+
+Pehle launch mein lander aur ascender. Doosre mein baaki teen. Earth
+orbit mein docking, phir Moon.
+
+====================================================================
+S04 — SHORT 2: MOON SE LAUNCH (target 27 s)  [SHORT-SAFE]
+====================================================================
+Ab mission ka sabse naya hissa: ascender ko Moon se udna hai.
+India ne Moon par utarna seekh liya — Chandrayaan-3. Par Moon se launch
+kabhi nahi kiya. Yahan lander khud launch pad banta hai, kyunki Moon par
+koi pad nahi hai.
+
+Aur woh lunar orbit mein transfer module se milega — poora automatic,
+kyunki Earth se signal pahunchne mein ek second se zyada lagta hai.
+
+====================================================================
+S05 — SAMPLE KAISE (target 36 s)
+====================================================================
+Sample kaise niklega? Do tarike.
+Ek robotic arm par laga scoop — surface ki mitti khuredta hai.
+Doosra drill — do meter tak neeche jaakar andar ka material nikalta hai.
+
+Aur phir sabse important part: container. Moon ki mitti vacuum mein
+banti hai, Earth ki hawa aur nami se turant react karti hai. Isliye
+sample vacuum-sealed container mein band hota hai — do alag containers,
+surface ke liye ek, subsurface ke liye doosra.
+
+Kitna? Do se teen kilo.
+
+====================================================================
+S06 — SHORT 3: TEEN KILO KYUN (target 25 s)  [SHORT-SAFE]
+====================================================================
+Teen kilo kam lagta hai? Iska comparison dekho.
+Apollo missions ne kul milakar 382 kilo Moon ka material laaya.
+Soviet Luna ne sirf 300 gram. China ka Chang'e-6 ek kilo nau sau gram.
+
+Chandrayaan-4 south pole ilaake se sample laayega — jahan scientists ko
+paani ki barf hone ki umeed hai. Woh teen kilo itihaas badal sakte hain.
+
+====================================================================
+S07 — KAHAN UTREGA (target 36 s)
+====================================================================
+Landing kahan? South pole ke ilaake mein — Chandrayaan-3 ke Shiv Shakti
+point ke aas paas, Manzinus P aur Boguslawsky M craters ke beech.
+2026 mein ISRO ne Mons Mouton naam ke pahad ke paas ke site bhi study
+kiye.
+
+South pole par suraj do hafte chhupa rehta hai aur do hafte dikhta hai.
+Lander ek lunar day — yaani chaudah Earth din — kaam karega. Itne hi din
+mein sample nikalna hai, band karna hai, aur ascender ko udna hai.
+
+====================================================================
+S08 — TARIKH KI SEEDHI BAAT (target 40 s)
+====================================================================
+Timeline ki imaandaar tasveer.
+18 September 2024: cabinet ne mission approve kiya, do hazaar ek sau
+char crore rupaye, aur kaha ki kaam chhattis mahine mein hoga — yaani
+2027 ke aakhir tak.
+2026 mein ISRO chairman ne saaf kaha: target 2028 hai.
+
+Kyun deri? Kyunki doosra aur teesra docking test — SpaDeX-2 aur SpaDeX-3
+— abhi October 2026 tak sirf study mein hain. Aur January 2026 mein
+PSLV-C62 fail hua tha — yaad dilata hai ki rocket bhi insaan banate
+hain.
+
+====================================================================
+S09 — SEEDHI BAAT + SAWAAL (target 42 s)
+====================================================================
+Yeh mission sirf pathar laane ke liye nahi hai. Yeh India ke liye ek
+exam hai: space mein docking, Moon se launch, Earth ki hawa mein wapas
+aana, aur sample ko saaf rakhna — chaar aise kaam jo India ne kabhi
+nahi kiye.
+
+Aaj tak sirf teen mulk Moon ki mitti laaye hain: America, Soviet Union,
+aur China. Agar Chandrayaan-4 kaam karta hai, to India chautha hoga.
+
+Sawaal yeh hai: teen kilo Moon ki mitti se ISRO ko sabse pehle kya test
+karna chahiye — paani, umar, ya mining? Comments mein batao.

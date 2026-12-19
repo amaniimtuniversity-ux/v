@@ -1,0 +1,150 @@
+UNSEEN REALITY — EPISODE 69
+FACT CHECK AND SOURCES
+"Bharati: The Container City India Built in Antarctica"
+
+====================================================================
+1. THE FIRST EXPEDITION, 1981-82
+====================================================================
+CLAIM  The first Indian expedition left Mormugao harbour, Goa, in
+       December 1981 aboard the chartered Norwegian ice-strengthened
+       vessel Polar Circle with 21 members, led by marine biologist
+       Dr S. Z. Qasim, and was kept quiet at the time.
+SRC    Accounts of the Indian Antarctic Programme and of the expedition
+       itself; the secrecy instruction and the lack of an official
+       farewell are widely reported.
+STATUS Confirmed. Date used: 6 December 1981.
+
+CLAIM  77 days, about 21,000 km, landing near Japan's Showa station, and
+       roughly ten days of work on the ice in January 1982.
+SRC    Expedition accounts; landing dated 8-9 January 1982.
+STATUS Confirmed.
+
+====================================================================
+2. DAKSHIN GANGOTRI, 1983-84
+====================================================================
+CLAIM  India's first permanent station, built during the third expedition
+       (1983-84) on an ice shelf in central Dronning Maud Land, in eight
+       weeks by a team of 81 people.
+SRC    Programme accounts; PIB.
+STATUS Confirmed.
+
+CLAIM  India's first post office in Antarctica was set up at Dakshin
+       Gangotri (1984), with the first Indian postmaster in Antarctica
+       appointed later (1988).
+SRC    Postal-history and programme accounts.
+STATUS Confirmed in substance; the video says only that India's first
+       Antarctic post office opened there.
+
+CLAIM  The station was abandoned/decommissioned in 1990 after being buried
+       by snow, and now lies under the ice.
+SRC    PIB and programme accounts (25 February 1990 is the decommissioning
+       date in several).
+STATUS Confirmed.
+
+====================================================================
+3. MAITRI, 1989
+====================================================================
+CLAIM  Maitri was commissioned in 1989 in the Schirmacher Oasis, about
+       100 km inland and roughly 50 m above sea level.
+SRC    PIB / NCPOR.
+STATUS Confirmed.
+
+CLAIM  The name means "friendship" and the station was built with Soviet
+       support; it stands about 5 km from the Russian station
+       Novolazarevskaya.
+SRC    Programme accounts; the name and the Indo-Soviet link are stated
+       explicitly in the literature.
+STATUS Confirmed.
+
+====================================================================
+4. BHARATI, 2012
+====================================================================
+CLAIM  Commissioned 18 March 2012 in the Larsemann Hills, about 3,000 km
+       east of Maitri.
+SRC    PIB / NCPOR; the date is repeated everywhere.
+STATUS Confirmed.
+
+CLAIM  Built from 134 standard shipping containers; floor area 2,162 m2;
+       assembled on site in 127 days; designed by a Hamburg firm,
+       fabricated in Duisburg, shipped via Antwerp and Cape Town.
+SRC    Design and construction reports (bof architekten; ECIL/NRSC
+       contracting); programme documentation.
+STATUS Confirmed. The video says the pieces were made in Duisburg and
+       shipped through Antwerp and Cape Town, which matches the
+       construction reporting.
+
+CLAIM  It stands on stilts so wind-blown snow passes underneath, was
+       wind-tunnel tested, and holds 47 people year-round (72 with summer
+       shelters).
+SRC    Design documentation and NCPOR/PIB figures.
+STATUS Confirmed. The video uses the 47 winter figure.
+
+CLAIM  A sauna is part of the station's facilities.
+SRC    Station descriptions list a sauna among the amenities.
+STATUS Confirmed (spoken lightly, as a detail).
+
+====================================================================
+5. AGEOS
+====================================================================
+CLAIM  ISRO's Antarctica Ground Station for Earth Observation Satellites
+       (AGEOS) operates at Bharati, receiving Cartosat and Resourcesat
+       data and sending it to NRSC Hyderabad.
+SRC    ISRO/NRSC and programme documentation.
+STATUS Confirmed.
+
+====================================================================
+6. LAW AND DIPLOMACY
+====================================================================
+CLAIM  India signed the Antarctic Treaty on 19 August 1983 and received
+       consultative status on 12 September 1983.
+SRC    The Indian Antarctic Act, 2022 (statement of objects); PIB.
+STATUS Confirmed.
+
+CLAIM  The Indian Antarctic Act, 2022 requires permits for Indian
+       expeditions, gives effect to the Treaty, the Madrid Protocol and
+       CCAMLR, and extends Indian courts' jurisdiction to Antarctica.
+SRC    Indian Antarctic Act, 2022 (Act No. 13 of 2022).
+STATUS Confirmed.
+
+CLAIM  India's push for a station in the Larsemann Hills was contested,
+       because the area was being managed as a specially managed area,
+       and a compromise allowed Bharati.
+SRC    Polar Record / O'Reilly's study of the 2006 ATCM and the
+       Larsemann Hills dispute.
+STATUS Confirmed, and stated carefully: the video says several countries
+       objected that procedure was not followed, and that a compromise
+       was reached.
+
+CLAIM  India hosted the 46th Antarctic Treaty Consultative Meeting at
+       Kochi in 2024.
+SRC    ATCM records and Indian government releases.
+STATUS Confirmed.
+
+CLAIM  A replacement for the ageing Maitri has been approved.
+SRC    Ministry of Earth Sciences statements on Maitri II.
+STATUS Confirmed as "approved"; the video deliberately gives NO completion
+       year, because official statements have quoted different years.
+
+====================================================================
+7. WHAT IS NOT CLAIMED
+====================================================================
+- No claim that the ship in the 1983 deck photograph is Polar Circle.
+- No claim about how many expeditions have run to date (sources differ by
+  counting method, from "35" to "40+").
+- No temperature figures are quoted for Bharati's interior or exterior.
+- No claim that Antarctica is unclaimed territory in law: the Treaty
+  freezes claims, which is different.
+
+====================================================================
+8. SOURCES
+====================================================================
+- The Indian Antarctic Act, 2022 (Act No. 13 of 2022), statement of
+  objects and reasons
+- PIB releases on the Indian Antarctic Programme, Maitri and Bharati
+- NCPOR / Ministry of Earth Sciences programme pages
+- O'Reilly, "Worldmaking on shifting ice", Polar Record (Larsemann Hills,
+  ASMA and the Bharati decision)
+- ISRO/NRSC material on AGEOS
+- Design/construction reporting on Bharati (bof architekten; container
+  assembly, 127 days, wind tunnel)
+- Expedition accounts of 1981-82 and 1983-84

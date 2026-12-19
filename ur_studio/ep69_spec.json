@@ -1,0 +1,508 @@
+{
+ "ep": 69,
+ "title": "Bharati: The Container City India Built in Antarctica",
+ "tagline": "1981 se aaj tak, teen station",
+ "cta": "Antarctica mein poora saal bitana pade, ek cheez le ja sakte hain \u2014 kya le jaate? Comments mein likhiye.",
+ "outro_sub": "Sources and image credits: description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep69",
+ "music": "/home/user/.cache/ep69/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 34.0,
+ "gap": 5.5,
+ "out": "/home/user/ep69_bharati.mp4",
+ "short_prefix": "/home/user/ep69_short",
+ "short_chapters": [
+  "S02",
+  "S04",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "audio": "/home/user/.cache/ep69/audio/S00.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/ice.jpg",
+     "caption": "December 1981. Goa se ek jahaz chala.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/ship.jpg",
+     "caption": "Kisi ko bataya nahi gaya ki woh kahan ja rahe hain.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/bharati.jpg",
+     "caption": "Aaj wahan India ke do station chalte hain.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "audio": "/home/user/.cache/ep69/audio/S01.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/larsemann.jpg",
+     "caption": "Larsemann Hills: Gondwana ka ek tukda.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "96 million yrs",
+      "India + Antarctica, ek zameen"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/ice.jpg",
+     "caption": "Antarctic ki barf mausam ka engine hai.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/larsemann_map.jpg",
+     "caption": "Aur jo wahan kaam karta hai, woh table par baithta hai.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "audio": "/home/user/.cache/ep69/audio/X1.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/gangotri_build.jpg",
+     "caption": "1983.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/ship.jpg",
+     "caption": "Sattattar din ka rasta.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/ice.jpg",
+     "caption": "Ek mahadeep, jahan sirf science chalti hai.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep69/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/ship.jpg",
+     "caption": "Polar Circle, chhe December 1981.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "21 log",
+      "pehli expedition"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/ice.jpg",
+     "caption": "Sattattar din, ikkees hazaar kilometre.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "77 din",
+      "21,000 km"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/larsemann.jpg",
+     "caption": "Das din: barf aur chattanon par kaam.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/home/user/.cache/ep69/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/gangotri_build.jpg",
+     "caption": "1983: Dakshin Gangotri, aath hafton mein.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "81 log",
+      "8 hafte"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/gangotri.jpg",
+     "caption": "Wahan India ka pehla Antarctic daak ghar khula.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/gangotri.jpg",
+     "caption": "Aur 1990: station barf ke neeche chala gaya.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "1990",
+      "decommissioned"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep69/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/maitri.jpg",
+     "caption": "1989: Maitri, Schirmacher Oasis.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "1989",
+      "doosra station"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/schirmacher.jpg",
+     "caption": "Novolazarevskaya se sirf paanch kilometre door.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "5 km",
+      "Russian station"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "audio": "/home/user/.cache/ep69/audio/X2.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/lake.jpg",
+     "caption": "Ek oasis.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/schirmacher.jpg",
+     "caption": "Barf ke beech zameen.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/larsemann.jpg",
+     "caption": "Chattanein, jo kahani sunti hain.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/home/user/.cache/ep69/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/bharati.jpg",
+     "caption": "Bharati, atharah March do hazaar baarah.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "134 containers",
+      "127 din mein assemble"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/lake.jpg",
+     "caption": "Larsemann Hills: do hazaar ek sau baisath square metre.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/larsemann_map.jpg",
+     "caption": "Maitri se teen hazaar kilometre door.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "3,000 km",
+      "East Antarctica"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep69/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/bharati.jpg",
+     "caption": "AGEOS: ISRO ka ground station, Bharati ke paas.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "AGEOS",
+      "ISRO, Bharati"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/ice.jpg",
+     "caption": "Cartosat aur Resourcesat ka data, seedha NRSC.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/larsemann.jpg",
+     "caption": "Polar orbit ka gap: Antarctica se bharta hai.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "audio": "/home/user/.cache/ep69/audio/S07.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/ice.jpg",
+     "caption": "2022: Indian Antarctic Act.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Act No. 13",
+      "2022"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/larsemann_map.jpg",
+     "caption": "Bina permit Antarctica jaana \u2014 ab galat hai.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "audio": "/home/user/.cache/ep69/audio/X3.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/bharati.jpg",
+     "caption": "Stilts par khadi building.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/maitri.jpg",
+     "caption": "Container se bana ghar.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/maitri_flag.jpg",
+     "caption": "Aur bahar, sirf barf.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/home/user/.cache/ep69/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/larsemann_map.jpg",
+     "caption": "1983: consultative status, voting ka haq.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "12 Sep 1983",
+      "consultative member"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/maitri_flag.jpg",
+     "caption": "Larsemann Hills par ek jhagda bhi hua.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/lake.jpg",
+     "caption": "Kochi, 2024: chhiyalisvin Antarctic Treaty meeting.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "ATCM 46",
+      "Kochi, 2024"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "audio": "/home/user/.cache/ep69/audio/S09.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/ice.jpg",
+     "caption": "Ek ship. Hazaaron kilometre. Ek winter.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/maitri.jpg",
+     "caption": "Aur Maitri ab purana ho raha hai.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/lake.jpg",
+     "caption": "Ek cheez le ja sakte hain. Kya le jaate?",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "audio": "/home/user/.cache/ep69/audio/X4.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/lake.jpg",
+     "caption": "Sawaal khaali hai.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/ice.jpg",
+     "caption": "Agli expedition.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep69/plate/bharati.jpg",
+     "caption": "Larsemann Hills, Antarctica.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  }
+ ]
+}

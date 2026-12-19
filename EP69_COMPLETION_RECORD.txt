@@ -1,0 +1,107 @@
+UNSEEN REALITY — EPISODE 69
+COMPLETION RECORD
+"Bharati: The Container City India Built in Antarctica"
+Closed 2026-11-24. Sixth episode under publish-then-delete.
+
+====================================================================
+1. DELIVERED
+====================================================================
+MASTER
+  ep69_bharati.mp4
+  1920x1080 · 30 fps · 639.52 s (10 min 39 s) · 66.2 MB · 828 kb/s
+  H.264 + AAC 160k 48 kHz stereo, faststart
+  Integrated loudness -16.6 LUFS · true peak -1.1 dBFS · LRA 9.5 LU
+  (render came out at -17.7; two-pass loudnorm, video stream copied)
+
+SHORTS (1080x1920)
+  ep69_short1.mp4  30.4 s  4.1 MB  the secret first expedition   (S02)
+  ep69_short2.mp4  26.1 s  3.6 MB  Maitri, 1989                  (S04)
+  ep69_short3.mp4  31.0 s  3.8 MB  AGEOS, ISRO's Antarctic eye    (S06)
+
+THUMBNAIL
+  ep69_thumbnail.jpg 1280x720 — the real Bharati station at dusk, full
+  bleed, "INDIA BUILT A CITY OF CONTAINERS / 134 shipping containers.
+  127 days. / BHARATI".
+
+TEXT
+  ep69_youtube_upload_kit.txt · ep69_shorts_reels_kit.txt
+  ep69_fact_check_and_sources.txt · EP69_CREDITS_AND_LICENSES.txt
+  ep69_duplicate_check.txt · ep69_production_notes/
+  NARRATION_HINGLISH_voice00.txt · ur_studio/ep69_spec.json
+
+====================================================================
+2. STRUCTURE (14 chapters, 40 shots, 11 plates)
+====================================================================
+  0:00  opener, EPISODE 69
+  0:11  December 1981, Mormugao
+  0:45  why Antarctica at all
+  1:22  interlude: 1983
+  2:30  the secret first expedition          <- Short 1
+  3:02  Dakshin Gangotri
+  3:35  Maitri, 1989                         <- Short 2
+  4:02  interlude: ek oasis
+  5:11  Bharati, 18 March 2012
+  5:49  AGEOS                                <- Short 3
+  6:21  the law on the ice
+  6:47  interlude: stilts par khadi building
+  7:56  consultative status, the ATCM row
+  8:32  the question
+  8:57  interlude: sawaal khaali hai
+ 10:39  end card
+Ends on: "ek cheez le ja sakte hain. Kya le jaate?"
+
+====================================================================
+3. THE EDITORIAL PROBLEM OF THIS EPISODE
+====================================================================
+The best free photographs of Bharati and Maitri are 900x596 and 768x576 —
+PIB/GODL frames that were never published large. The temptation is to
+blow them up. Instead both are shown as framed plates with a thin border
+on a dark ground, and the episode's close-ups come from the archival and
+landscape plates (Dakshin Gangotri 1983, Schirmacher Oasis aerial,
+Larsemann sandstone, Lake Priyadarshini, the Antarctic ice sheet).
+The thumbnail runs the Bharati photograph full-bleed, where 900 px
+up-scaled 1.4x is invisible because the text carries the frame.
+
+Second editorial call: the episode does NOT give a completion year for
+Maitri II, because official statements have quoted both 2029 and 2032.
+It says only that a replacement has been approved.
+
+====================================================================
+4. IMAGES AND MUSIC
+====================================================================
+11 plates, all real: Bharati (PIB, GODL-India), Maitri aerial (PIB,
+GODL-India), Dakshin Gangotri as built and under construction (CC BY-SA
+4.0), Schirmacher Hills aerial (CC BY-SA 4.0), Larsemann Hills sandstone
+(CC BY 4.0), Lake Indira Priyadarshini (CC BY-SA 4.0), Antarctic ice
+sheet (NASA, PD), helicopter over Maitri with the flag (PIB, GODL-India),
+COMNAP Larsemann Hills map (CC BY-SA 3.0), Finnpolaris deck 1983
+(CC BY-SA 4.0).
+One rejection: the ESA Novolazarevskaya/Maitri image carries a
+watermark.
+Music: Snowdrop / Fretless / Bittersweet — Kevin MacLeod, CC BY 4.0.
+
+====================================================================
+5. QC
+====================================================================
+- Duplicate check before render: 0 caption clashes, 0 plate clashes
+  against 26 archived specs.
+- 17-frame contact sheet: TWO caption/plate mismatches found and fixed:
+  (a) "Nau January: barf par pehla qadam" sat on a sandstone close-up ->
+      reworded to "Das din: barf aur chattanon par kaam", which is both
+      true and describes the plate;
+  (b) "Ek mahadeep, jo kisi ka nahi" is legally sloppy (the Treaty
+      freezes claims, it does not void them) -> "Ek mahadeep, jahan sirf
+      science chalti hai".
+  Both touched chapters re-rendered with REUSE_SEGMENTS=1.
+- Loudness: two-pass loudnorm to -16.6 LUFS.
+
+====================================================================
+6. PUSH / CLEANUP
+====================================================================
+Pushed to GitHub (repo files + release tag ep69 with 4 MP4 assets), then
+local MP4s deleted.
+
+====================================================================
+7. NEXT
+====================================================================
+EP70 = Ramanujan, per the growth plan.

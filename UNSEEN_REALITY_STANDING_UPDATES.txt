@@ -745,3 +745,43 @@ NEW LESSONS
 
 WORKSPACE: no video files kept.
 Next: EP69 = BAS, India's Antarctic station.
+
+====================================================================
+EPISODE 69 — "BHARATI: THE CONTAINER CITY INDIA BUILT IN ANTARCTICA"
+Appended 2026-11-24.
+====================================================================
+DELIVERED
+- Master ep69_bharati.mp4 — 1080p30, 639.52 s (10:39), 66.2 MB,
+  -16.6 LUFS / TP -1.1 dBFS / LRA 9.5 LU.
+- Shorts ep69_short1/2/3.mp4 — 30.4 / 26.1 / 31.0 s.
+- Thumbnail ep69_thumbnail.jpg — real Bharati at dusk, full-bleed,
+  "INDIA BUILT A CITY OF CONTAINERS".
+- Kits: upload (real timestamps), shorts, fact-check, credits, duplicate
+  check, completion record, narration, ur_studio/ep69_spec.json.
+- Pushed: repo files + release tag ep69 (4 MP4 assets), local MP4s
+  deleted.
+
+NEW LESSONS
+1. THE THUMBNAIL LAYOUT IS NOT SACRED; THE SOURCE IS. Brand layout is
+   left-panel + right-image, but a 900x596 landscape station photo cannot
+   be cropped to a portrait panel without destroying the subject. Solution:
+   full-bleed photo + left gradient scrim + brand type and logo. Same
+   channel identity, no fake crop. (Corollary of the EP67 portrait rule —
+   the crop rule runs in both directions.)
+2. PIB / GODL-INDIA is the best free source for Indian government
+   facilities, but the frames are small (768-900 px). Present them framed,
+   and let archival landscapes carry the close-ups.
+3. HUMAN STORIES BEAT INFRASTRUCTURE. The narration's strongest beat was
+   the 1981 secrecy instruction and the post office buried in ice; the
+   container-building facts are the hook, not the story.
+4. LEGAL PRECISION IS PART OF TONE: "Antarctica belongs to nobody" is
+   wrong — the Treaty freezes claims. Reworded before the render.
+5. WHEN A CAPTION AND A PLATE CLASH, CHANGE THE CAPTION FIRST if it can be
+   made truer; re-render only the affected chapters (REUSE_SEGMENTS=1,
+   ~6 min for 2 chapters + concat).
+6. Speech total 257.8 s — the shortest yet — so the four interludes had to
+   run 62 s each. Pacing held because each interlude carried three
+   different plates.
+
+WORKSPACE: no video files kept.
+Next: EP70 = Ramanujan.

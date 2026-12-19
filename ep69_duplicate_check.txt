@@ -1,0 +1,44 @@
+UNSEEN REALITY — EPISODE 69
+DUPLICATE CHECK — run 2026-11-24, BEFORE the master render
+
+====================================================================
+A. TOPIC CHECK
+====================================================================
+EP69 topic: India in Antarctica — the 1981 expedition, Dakshin Gangotri,
+Maitri, Bharati, AGEOS, the Antarctic Act 2022 and the Treaty diplomacy.
+Archived specs compared: 26 (ep37 … ep68).
+Closest earlier episodes:
+- EP67 Thumba   -> Indian space origins; shares "institution building"
+                    but no imagery, people or events overlap
+- EP62 Aryabhata -> Indian science history, different era
+- EP68 Solar storms -> Earth's environment from space, not polar research
+Verdict: FIRST polar / Antarctic episode in the archive, and the first
+India-diplomacy episode.
+
+====================================================================
+B. CAPTION CHECK (machine)
+====================================================================
+40 captions in ur_studio/ep69_spec.json vs all captions in the 26
+archived specs -> 0 exact overlaps.
+
+====================================================================
+C. PLATE CHECK (machine)
+====================================================================
+11 plates vs 26 archived specs -> 0 overlaps. No plate from EP62-68
+returns. The map plate (COMNAP Larsemann Hills) is new to the archive.
+
+====================================================================
+D. FIGURE CONSISTENCY
+====================================================================
+- ISRO appears again, but here as a ground-segment user (AGEOS), which
+  does not contradict anything said in EP66/EP67/EP68.
+- Dates used (1981, 1983, 1989, 2012, 2022, 2024) do not clash with any
+  earlier episode.
+- No claim is made about the number of expeditions, avoiding a clash with
+  episodes that quote "40+" figures for other programmes.
+
+====================================================================
+E. RESULT
+====================================================================
+PASS. Topic unique, captions 0 clashes, plates 0 clashes, figures
+consistent.

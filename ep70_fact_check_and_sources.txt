@@ -1,0 +1,143 @@
+UNSEEN REALITY — EPISODE 70
+FACT CHECK AND SOURCES
+"Ramanujan: The Clerk Who Rewrote Mathematics"
+
+====================================================================
+1. THE LETTER
+====================================================================
+CLAIM  In January 1913 Ramanujan, then a clerk at the Madras Port Trust,
+       sent G. H. Hardy at Trinity College, Cambridge a letter with about
+       120 theorems and almost no proofs; it opened with a formal
+       self-introduction.
+SRC    Ramanujan's letter is preserved and widely published; the "120
+       theorems" count is the standard figure.
+STATUS Confirmed. Narration says "nau page, sau bees se zyada formula" —
+       nine pages, 120+ results.
+
+CLAIM  Hardy first thought it might be a hoax, and concluded the formulas
+       must be true because no one would have the imagination to invent
+       them; he replied on 8 February 1913.
+SRC    Hardy's own accounts; the reply date is documented.
+STATUS Confirmed. The narration paraphrases the famous line rather than
+       quoting it word for word.
+
+CLAIM  The University of Madras gave him a research scholarship in May
+       1913.
+SRC    Programme and biographical records.
+STATUS Confirmed.
+
+====================================================================
+2. BIOGRAPHY
+====================================================================
+CLAIM  Born 22 December 1887 in Erode; brought up in Kumbakonam; given
+       Carr's Synopsis at about fifteen; worked on a slate because paper
+       was expensive, copying only results into notebooks; failed college
+       because he studied nothing but mathematics.
+SRC    Standard biographies; the Carr story and the slate detail are both
+       well attested.
+STATUS Confirmed.
+
+CLAIM  He reached England in April 1914 and worked at Trinity with Hardy.
+SRC    Biographies.
+STATUS Confirmed.
+
+CLAIM  Elected FRS on 2 May 1918, and a Fellow of Trinity on 10 October
+       1918.
+SRC    Royal Society and Trinity records as reported in the standard
+       biographies.
+STATUS Confirmed.
+
+CLAIM  He returned to India in 1919 and died on 26 April 1920, aged 32.
+SRC    Biographies and contemporary records.
+STATUS Confirmed.
+HONESTY NOTE: sources differ on whether he died at Kumbakonam or Madras.
+       The episode gives the date and the age only, and never states the
+       place of death.
+
+====================================================================
+3. 1729
+====================================================================
+CLAIM  Hardy visited him in a nursing home in Putney and remarked that
+       his taxi number, 1729, seemed dull; Ramanujan replied that it is
+       the smallest number expressible as the sum of two cubes in two
+       different ways.
+SRC    Hardy's own telling, repeated in every biography.
+STATUS Confirmed as Hardy's anecdote. The episode says "do tarah se do
+       cubes ka jod" and shows 1³+12³ = 9³+10³ = 1729.
+
+====================================================================
+4. PARTITIONS
+====================================================================
+CLAIM  p(5) = 7, p(20) = 627, p(200) = 3,972,999,029,388.
+SRC    Computed directly for this episode with an exact dynamic-programming
+       partition algorithm, not copied from a table.
+STATUS Confirmed by computation. (The Hardy-Ramanujan asymptotic formula
+       gives about 4.1x10^12 for p(200) — close, and the narration
+       describes it as an approximation, correctly.)
+NOTE: the on-screen stat card carries the exact digits; the narration says
+       "teen trillion se bhi zyada" rather than reading out thirteen
+       digits, because read aloud the number is meaningless to a listener.
+
+CLAIM  The Hardy-Ramanujan asymptotic formula, and the circle method
+       developed with Hardy and Littlewood, are the foundation of modern
+       partition theory.
+SRC    Standard number theory.
+STATUS Confirmed.
+
+====================================================================
+5. THE LOST NOTEBOOK
+====================================================================
+CLAIM  In his last year Ramanujan wrote more than 600 formulas with no
+       proofs (the "lost notebook", 138 written sides); the papers went
+       to Hardy, ended up among G. N. Watson's effects, were nearly
+       destroyed, and were found by George Andrews in the Wren Library at
+       Trinity in 1976.
+SRC    The lost-notebook literature: Andrews; Berndt; Rankin's account of
+       the Watson papers.
+STATUS Confirmed. The "nearly incinerated" detail belongs to J. M.
+       Whittaker's 1968 rescue of Watson's papers; the video compresses
+       this into "kho gaye" and does not claim the incinerator story on
+       screen.
+
+CLAIM  The mock theta functions from his final letters later appeared in
+       physics, including work on black hole entropy, and Bruce Berndt
+       produced five volumes proving notebook results.
+SRC    Mock modular form literature; Berndt's "Ramanujan's Notebooks",
+       five volumes.
+STATUS Confirmed.
+
+====================================================================
+6. LEGACY FIGURES
+====================================================================
+CLAIM  About 3,900 results in total.
+SRC    The standard count used in the literature.
+STATUS Confirmed ("teen hazaar nau sau se zyada").
+
+CLAIM  The Ramanujan Journal exists; 22 December is National Mathematics
+       Day in India.
+SRC    Journal (founded 1997); Government of India declaration in 2012.
+STATUS Confirmed.
+
+====================================================================
+7. WHAT IS NOT CLAIMED
+====================================================================
+- No cause of death is stated. (Hepatic amoebiasis is the modern
+  consensus; earlier accounts said tuberculosis. The episode avoids it.)
+- No claim that Ramanujan "could not prove anything" — he published
+  proofs; the point made is that many notebook results arrived without
+  them.
+- No dramatised dialogue. The only quoted words are Hardy's recollection
+  and the letter's opening.
+
+====================================================================
+8. SOURCES
+====================================================================
+- Ramanujan's Collected Papers and his letters to Hardy
+- G. H. Hardy's own accounts of Ramanujan and the 1729 anecdote
+- Andrews and Berndt on the lost notebook; Rankin's description of the
+  Watson papers
+- Standard biographies (Ranganathan; Kanigel) for dates and the
+  Carr/Synopsis and slate details
+- Royal Society and Trinity College election records
+- National Mathematics Day / Government of India material
+- In-house computation of p(5), p(20), p(200)

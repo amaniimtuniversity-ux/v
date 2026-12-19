@@ -785,3 +785,45 @@ NEW LESSONS
 
 WORKSPACE: no video files kept.
 Next: EP70 = Ramanujan.
+
+====================================================================
+EPISODE 70 — "RAMANUJAN: THE CLERK WHO REWROTE MATHEMATICS"
+Appended 2026-11-24.
+====================================================================
+DELIVERED
+- Master ep70_ramanujan.mp4 — 1080p30, 631.00 s (10:31), 70.7 MB,
+  -16.7 LUFS / TP -1.2 dBFS / LRA 8.1 LU.
+- Shorts ep70_short1/2/3.mp4 — 26.2 / 31.0 / 26.5 s.
+- Thumbnail ep70_thumbnail.jpg — 1913 portrait, "A CLERK WROTE TO
+  CAMBRIDGE".
+- Kits: upload, shorts, fact-check, credits, duplicate check, completion
+  record, narration, ur_studio/ep70_spec.json.
+- Pushed: repo files + release tag ep70 (4 MP4 assets), local MP4s
+  deleted.
+
+NEW LESSONS
+1. STORAGE LIMIT CAN DRIVE THE ENCODER. A single high-entropy plate (a
+   full-colour mathematical plot with motion) pushed the master to 96 MB
+   — too close to GitHub's 100 MB limit. Fix: one crf-30 slow re-encode
+   with loudnorm in the same pass (70.7 MB, indistinguishable). Rule for
+   future episodes: check master size BEFORE the shorts, and treat
+   >85 MB as a stop signal.
+2. PORTRAIT PLATES: the mkplates fit() function assumed landscape sources
+   and was silently cropping heads off 1913-era portraits. Fixed in
+   kit_ep70: if the fitted height would exceed 90% of the plate, fit by
+   height instead. Portraits now show the whole person, framed.
+3. THEMATIC REPEAT NEEDS A DIFFERENT SPINE. EP62 (Aryabhata) and EP65
+   (Brahmagupta) used "ancient Indian glory"; EP70 could not. It is built
+   on one letter and one notebook instead. Duplicate check now records
+   thematic repeats explicitly, not just title and image clashes.
+4. VERIFY NUMBERS BY COMPUTING THEM. p(5), p(20) and p(200) were computed
+   in-house rather than copied, and the exact 13-digit value goes on the
+   stat card while the narration says "teen trillion se bhi zyada" — the
+   rule is: a number a listener cannot hold in their head belongs on
+   screen, not in the voice.
+5. SAY WHAT IS NOT KNOWN. Cause of death and place of death are both
+   disputed in the sources, so the episode gives neither. This reads as
+   confidence, not vagueness.
+
+SLATE: EP64-EP70 complete. The planned slate is finished; new topics must
+be chosen before EP71.

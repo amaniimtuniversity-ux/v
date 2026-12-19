@@ -1,0 +1,50 @@
+UNSEEN REALITY — EPISODE 70
+DUPLICATE CHECK — run 2026-11-24, BEFORE the master render
+
+====================================================================
+A. TOPIC CHECK
+====================================================================
+EP70 topic: Srinivasa Ramanujan (1887-1920) — the 1913 letter, Cambridge,
+partitions, 1729, the lost notebook, mock theta functions.
+Archived specs compared: 27 (ep37 … ep69).
+Closest earlier episodes:
+- EP65 Brahmagupta  -> ancient/medieval Indian mathematics, zero as a
+                        number. DIFFERENT PERSON, DIFFERENT ERA.
+- EP62 Aryabhata     -> ancient Indian astronomy.
+- EP67 Thumba        -> 20th-century Indian science institutions.
+Verdict: this is the archive's third Indian science-history episode and
+its FIRST on modern pure mathematics. Declared openly: the "Indian
+genius" framing is now used three times (EP62, EP65, EP70), so EP70 is
+built on a different spine — a single document (the letter) and a
+single object (the notebook) — rather than on "ancient glory".
+If the slate continues, avoid a fourth Indian-science-history episode for
+at least 5 episodes.
+
+====================================================================
+B. CAPTION CHECK (machine)
+====================================================================
+42 captions in ur_studio/ep70_spec.json vs all captions in the 27
+archived specs -> 0 exact overlaps.
+
+====================================================================
+C. PLATE CHECK (machine)
+====================================================================
+10 plates vs 27 archived specs -> 0 overlaps. Notably no Cambridge or
+Trinity imagery was used in EP67 (Thumba was entirely Indian archival),
+so there is no collision to fix.
+
+====================================================================
+D. FIGURE CONSISTENCY
+====================================================================
+- Partition values p(5)=7, p(20)=627, p(200)=3,972,999,029,388 were
+  computed in-house for this episode; they do not appear in any earlier
+  spec.
+- Dates (1887, 1913, 1914, 1918, 1919, 1920) do not clash with EP62/EP65.
+- National Mathematics Day is stated without a "since" year, avoiding a
+  clash with how EP65 dated its material.
+
+====================================================================
+E. RESULT
+====================================================================
+PASS. Topic unique (with a declared thematic repeat), captions 0
+clashes, plates 0 clashes, figures verified.

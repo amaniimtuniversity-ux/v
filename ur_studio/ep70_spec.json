@@ -1,0 +1,517 @@
+{
+ "ep": 70,
+ "title": "Ramanujan: The Clerk Who Rewrote Mathematics",
+ "tagline": "1913 ki ek chitthi, aur ek so saal ka kaam",
+ "cta": "Genius paida hota hai, ya banaya jaata hai? Comments mein likhiye.",
+ "outro_sub": "Sources and image credits: description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep70",
+ "music": "/home/user/.cache/ep70/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 34.0,
+ "gap": 5.5,
+ "out": "/home/user/ep70_ramanujan.mp4",
+ "short_prefix": "/home/user/ep70_short",
+ "short_chapters": [
+  "S02",
+  "S04",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "audio": "/home/user/.cache/ep70/audio/S00.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/ramanujan.jpg",
+     "caption": "Ek clerk ne Cambridge ko chitthi likhi.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/hardy.jpg",
+     "caption": "Hardy ko pehle shak tha: dhokha?",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Jan 1913",
+      "9 page, 120 theorems"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/ramanujan_cam.jpg",
+     "caption": "Chaar saal baad woh Cambridge mein tha.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "audio": "/home/user/.cache/ep70/audio/S01.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/erode.jpg",
+     "caption": "Erode, battis December unnees sau sattasi.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "22 Dec 1887",
+      "janam"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/house.jpg",
+     "caption": "Kumbakonam: bachpan ka ghar.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/sarangapani.jpg",
+     "caption": "Ek mandir wala kasba, aur ek slate.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "audio": "/home/user/.cache/ep70/audio/X1.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/house.jpg",
+     "caption": "Ek chhota ghar.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/erode.jpg",
+     "caption": "Ek badi zindagi.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/sarangapani.jpg",
+     "caption": "Kumbakonam, Tamil Nadu.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep70/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/ramanujan.jpg",
+     "caption": "\"Sir, main apna parichay dena chahta hoon.\"",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/hardy.jpg",
+     "caption": "\"Inhe main bilkul samajh nahi paaya.\"",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/statue.jpg",
+     "caption": "May 1913: Madras University ki scholarship.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "May 1913",
+      "research scholarship"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/home/user/.cache/ep70/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/trinity.jpg",
+     "caption": "April 1914: Trinity College, Cambridge.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "1914",
+      "WWI se pehle"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/ramanujan.jpg",
+     "caption": "Result the. Proof nahi the.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/ramanujan_cam.jpg",
+     "caption": "1918: FRS, aur Trinity ka Fellow.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2 May 1918",
+      "FRS"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep70/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/ramanujan.jpg",
+     "caption": "Putney nursing home, 1918.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/hardy.jpg",
+     "caption": "Hardy ki taxi: number 1729.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/rogers400.jpg",
+     "caption": "1729 = 1\u00b3+12\u00b3 = 9\u00b3+10\u00b3.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "1729",
+      "sabse chhota taxicab number"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/home/user/.cache/ep70/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/rogers400.jpg",
+     "caption": "Partition: ek number ko todne ke kitne tareeke.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "3,972,999,029,388",
+      "p(200), exactly"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/ramanujan.jpg",
+     "caption": "Paanch: saat. Bees: chhe sau sattais.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "p(5) = 7",
+      "p(20) = 627"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/statue.jpg",
+     "caption": "Aur Hardy ke saath: ek formula, jo kareeb se bata de.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "audio": "/home/user/.cache/ep70/audio/X2.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/wren.jpg",
+     "caption": "Proof baad mein aata hai.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/trinity.jpg",
+     "caption": "Result pehle.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/sarangapani.jpg",
+     "caption": "Kumbakonam se Cambridge.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep70/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/wren.jpg",
+     "caption": "Lost notebook: Wren Library, Trinity.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/ramanujan.jpg",
+     "caption": "1919-20: chhe sau se zyada formula, bina proof.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "600+",
+      "formula, aakhri saal"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/house.jpg",
+     "caption": "India wapasi, 1919.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "audio": "/home/user/.cache/ep70/audio/S07.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/rogers400.jpg",
+     "caption": "Mock theta functions: ek so saal baad physics mein.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/wren.jpg",
+     "caption": "Aaj bhi prove ho rahe hain.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/ramanujan_cam.jpg",
+     "caption": "Paanch volumes: Bruce Berndt.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "audio": "/home/user/.cache/ep70/audio/X3.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/statue.jpg",
+     "caption": "Ek statue Kumbakonam mein.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/ramanujan.jpg",
+     "caption": "Ek tasveer 1913 ki.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/house.jpg",
+     "caption": "Ek ghar, jahan sab shuru hua.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/home/user/.cache/ep70/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/statue.jpg",
+     "caption": "Chhabbis April unnees sau bees. Umar battis.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "26 Apr 1920",
+      "age 32"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/ramanujan_cam.jpg",
+     "caption": "Peechhe: teen hazaar nau sau se zyada result.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/sarangapani.jpg",
+     "caption": "Baees December: National Mathematics Day.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "audio": "/home/user/.cache/ep70/audio/S09.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/ramanujan.jpg",
+     "caption": "Sirf ek notebook, ek slate, aur zid.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/sarangapani.jpg",
+     "caption": "Sawaal: genius paida hota hai, ya banaya jaata hai?",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/house.jpg",
+     "caption": "Kumbakonam, Tamil Nadu.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "audio": "/home/user/.cache/ep70/audio/X4.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/trinity.jpg",
+     "caption": "Trinity College.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/wren.jpg",
+     "caption": "Wren Library.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep70/plate/rogers400.jpg",
+     "caption": "Ek formula jo abhi bhi khula hai.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  }
+ ]
+}

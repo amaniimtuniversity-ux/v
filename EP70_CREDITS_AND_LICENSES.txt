@@ -1,0 +1,75 @@
+UNSEEN REALITY — EPISODE 70
+IMAGE AND MUSIC CREDITS / LICENCES
+"Ramanujan: The Clerk Who Rewrote Mathematics"
+
+Every visual is a real photograph or a real mathematical visualisation.
+No CGI, no AI imagery, no actors.
+
+====================================================================
+PLATES USED ON SCREEN (10 plates)
+====================================================================
+1. ramanujan — the 1913 photograph of Srinivasa Ramanujan (from the
+   OPC-1 file). 960x1315.
+   Credit: unknown photographer           Licence: Public domain
+   NOTE: this is the single most-reproduced photograph of him, taken in
+   Madras in 1913 — the year of the letter.
+
+2. ramanujan_cam — Ramanujan with other Indian students/mathematicians
+   in Cambridge, photographed by Charles F. Wilson.
+   Credit: Charles F. Wilson              Licence: Public domain
+
+3. hardy — G. H. Hardy.
+   Credit: unknown photographer           Licence: Public domain
+   (500x500; shown as a framed plate.)
+
+4. trinity — Trinity College, Cambridge: Great Court.
+   Credit: Rafa Esteve                    Licence: CC BY-SA 4.0
+
+5. wren — the Wren Library, Trinity College, Cambridge (where the lost
+   notebook was found in 1976).
+   Credit: Hans Wolff                     Licence: Public domain
+
+6. house — Ramanujan's house in Kumbakonam (now a memorial).
+   Credit: Prabhachatterji                Licence: CC BY-SA 4.0
+
+7. erode — 18 Alahiri Street, Erode: Ramanujan's birthplace.
+   Credit: Vassia Atanassova - Spiritia   Licence: CC BY-SA 4.0
+
+8. sarangapani — Sarangapani temple street, Kumbakonam, today.
+   Credit: Prabhachatterji                Licence: CC BY-SA 4.0
+
+9. statue — the Ramanujan statue at SASTRA, Kumbakonam.
+   Credit: Dcrjsr                         Licence: CC BY 3.0
+
+10. rogers400 — a domain-colouring plot of the Rogers-Ramanujan
+    continued fraction (a mathematical object, rendered from its actual
+    values).
+    Credit: Empetrisor                   Licence: CC BY-SA 4.0
+    NOTE: this is a computed visualisation of a real function, used the
+    way a map is used — not an illustration or a render of a scene.
+
+REJECTED SOURCES
+- "RAMANUJAM - OIL PAINTING BY RAJASEKHARAN" — a modern painting, not a
+  photograph.
+- A museum-exhibit snapshot and a white-background function plot: both
+  broke the dark house look.
+- The 288-px "cleaned" portrait file: the 960-px scan was used instead.
+
+====================================================================
+MUSIC
+====================================================================
+Kevin MacLeod (incompetech.com), CC BY 4.0: "Snowdrop", "Bittersweet",
+"Fretless". Quiet piano-led beds — this episode is about paper and
+patience, not hardware.
+
+====================================================================
+ATTRIBUTION TEXT FOR THE DESCRIPTION
+====================================================================
+Ramanujan photographs, 1913 and Cambridge (PD; Charles F. Wilson, PD);
+G. H. Hardy (PD); Trinity College Great Court (Rafa Esteve, CC BY-SA
+4.0); Wren Library (Hans Wolff, PD); Ramanujan's house and Sarangapani
+temple street, Kumbakonam (Prabhachatterji, CC BY-SA 4.0); birthplace,
+Erode (Vassia Atanassova, CC BY-SA 4.0); SASTRA statue (Dcrjsr, CC BY
+3.0); Rogers-Ramanujan function plot (Empetrisor, CC BY-SA 4.0).
+Music: Kevin MacLeod — CC BY 4.0.
+Share-alike note: plates 4, 6, 7, 8, 9 and 10 stay under their licences.

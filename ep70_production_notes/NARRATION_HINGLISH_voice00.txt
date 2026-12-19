@@ -1,0 +1,134 @@
+UNSEEN REALITY — EPISODE 70
+NARRATION — HINGLISH, voice-00
+Title (English): "Ramanujan: The Clerk Who Rewrote Mathematics"
+Rule: 10 spoken beats. S02 / S04 / S06 are SHORT-SAFE.
+
+====================================================================
+S00 — HOOK (target 38 s)
+====================================================================
+January, unnees sau terah. Madras mein ek clerk chitthi likhta hai —
+Cambridge ke ek professor ko, jise woh kabhi mila nahi.
+
+Chitthi mein nau page, aur sau bees se zyada aise formula jinke saath
+koi proof nahi. Professor ne pehle socha: koi pagal hai, ya dhokha de
+raha hai. Phir usne apne dost se kaha — yeh formula sach hi honge,
+kyunki jhoothe hote to kisi ki kalpana unhe bana nahi sakti thi.
+
+Woh professor tha G. H. Hardy. Aur woh clerk tha Srinivasa Ramanujan.
+
+====================================================================
+S01 — WOH KAUN THA (target 30 s)
+====================================================================
+Ramanujan ka janam unnees sau sattasi mein hua — Erode mein, battis
+December. Bachpan Kumbakonam mein gaya, ek mandir wale kasbe mein, ek
+chhote se ghar mein.
+
+Pandrah saal ki umar mein ek dost ne usse ek kitaab di — Carr's
+Synopsis. Usme paanch hazaar formula the, bina proof ke. Ramanujan ne
+usse aage badhkar apne formula likhna shuru kiya.
+
+Kagaz mehnga tha, to kaam slate par hota, aur sirf result notebook mein
+copy hota. College mein woh fail hua — kyunki woh sirf maths padhta tha.
+
+====================================================================
+S02 — SHORT 1: CHITTHI (target 26 s)  [SHORT-SAFE]
+====================================================================
+Chitthi ki shuruaat thi: "Sir, main apna parichay dena chahta hoon."
+Uske baad theorems.
+
+Hardy ne baad mein likha ki yeh cheezein usne kabhi dekhi hi nahi —
+"inhe main bilkul samajh nahi paaya". Usne aath February unnees sau
+terah ko jawab diya.
+
+Aur May unnees sau terah mein Madras University ne usse research
+scholarship de di. Ab woh poora waqt sirf maths karta tha.
+
+====================================================================
+S03 — CAMBRIDGE (target 36 s)
+====================================================================
+April unnees sau chaudah: Ramanujan England pahuncha — World War One
+shuru hone se kuch hi mahine pehle. Trinity College, Cambridge.
+
+Dikkat yeh thi: Ramanujan ke paas result the, proof nahi. Hardy proof
+maangta tha. Ramanujan ko pata tha formula sach hai, par bata nahi
+sakta tha ki kaise.
+
+Unnees sau atharah, do May: Royal Society ne usse FRS chuna. Usi saal
+October mein Trinity ne Fellow banaya. Saath milkar atthais papers.
+
+Ek aadmi, jiske paas maths ki koi degree nahi thi.
+
+====================================================================
+S04 — SHORT 2: 1729 (target 22 s)  [SHORT-SAFE]
+====================================================================
+Woh sawaal jo aaj bhi har maths class mein dohraya jaata hai.
+
+Hardy usse milne nursing home aaya, aur bola: meri taxi ka number 1729
+tha — koi boring number lagta hai. Ramanujan ne turant kaha: nahi, yeh
+bahut interesting hai — do tarah se do cubes ka jod.
+
+Ek cube plus baarah cube. Aur nau cube plus das cube. Dono 1729. Aise
+numbers ko aaj taxicab numbers kehte hain.
+
+====================================================================
+S05 — PARTITION (target 34 s)
+====================================================================
+Ramanujan ka sabse mashhoor kaam: partition.
+
+Ek number ko kitne tareeke se tod sakte hain? Paanch ke saath saat
+tareeke. Bees ke saath chhe sau sattais.
+
+Aur do sau ke saath? Teen trillion se bhi zyada. Usne Hardy ke saath ek
+aisa formula banaya jo bade numbers ke liye partition ki ginti ko bahut
+kareeb se bata deta hai.
+
+Ek formula, jo us se pehle duniya mein nahi tha. Aaj wohi math ka poora
+branch hai.
+
+====================================================================
+S06 — SHORT 3: KHOOYI HUI NOTEBOOK (target 29 s)  [SHORT-SAFE]
+====================================================================
+Aur ek twist, jo kisi kahani se kam nahi.
+
+Unnees sau unnees mein wapas India aakar, marne se pehle ke ek saal
+mein Ramanujan ne chhe sau se zyada formula likhe — bina proof. Un
+panna ko "lost notebook" kehte hain.
+
+Woh pages London gaye, aur phir G. N. Watson ke papers mein kho gaye.
+Unnees sau chhihattar mein George Andrews ne Trinity ki Wren Library
+mein unhe dhunda.
+
+====================================================================
+S07 — EK SO SAAL BAAD (target 27 s)
+====================================================================
+Us aakhri saal mein unhone mock theta functions likhe. Us waqt kisi ko
+samajh nahi aaya ki yeh kya hain.
+
+Ek so saal baad yeh functions physics mein nikal aaye — black hole ki
+entropy ke hisaab mein, aur string theory ke kaam mein. Aur notebook ke
+formula aaj bhi prove ho rahe hain: Bruce Berndt ne paanch volumes likhe.
+
+====================================================================
+S08 — ANJAAM AUR VIRASAT (target 34 s)
+====================================================================
+Unnees sau unnees mein woh England se wapas aaya, bimaar. Chhabbis April
+unnees sau bees: Ramanujan ki mrityu. Umar — battis saal.
+
+Peechhe teen hazaar nau sau se zyada result. Unke naam par ek journal —
+The Ramanujan Journal. Aur India mein unka janamdin, baees December,
+National Mathematics Day hai.
+
+Ek zindagi, jo aaj bhi har saal naye students ko maths ki taraf
+kheenchti hai.
+
+====================================================================
+S09 — OUTRO + SAWAAL (target 26 s)
+====================================================================
+Uske paas na training thi, na degree, na lab. Sirf ek notebook, ek
+slate, aur woh zid — ki formula sach hai, chahe proof baad mein aaye.
+
+Woh battis saal ki umar mein chale gaye, par unka kaam abhi poora nahi
+hua.
+
+Sawaal: genius paida hota hai, ya banaya jaata hai? Comments mein
+likhiye.

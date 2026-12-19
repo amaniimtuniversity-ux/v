@@ -1,0 +1,95 @@
+UNSEEN REALITY — EPISODE 70
+YOUTUBE UPLOAD KIT
+File: ep70_ramanujan.mp4  (1080p30, ~10:31)
+Thumbnail: ep70_thumbnail.jpg
+
+====================================================================
+1. TITLE
+====================================================================
+Ramanujan: The Clerk Who Rewrote Mathematics
+
+====================================================================
+2. DESCRIPTION
+====================================================================
+In January 1913 a clerk at the Madras Port Trust posted nine pages of
+formulas to a professor at Cambridge he had never met. The letter began:
+"Sir, I beg to introduce myself." What followed were about 120 theorems,
+almost none of them with a proof.
+
+G. H. Hardy first suspected a hoax. Then he concluded that the formulas
+must be true — because if they were not, no one would have had the
+imagination to invent them. He wrote back on 8 February 1913. By May the
+University of Madras had given Ramanujan a research scholarship, and in
+April 1914 he reached England, months before the First World War.
+
+This is the story of what happened next: five years at Trinity College
+where Hardy demanded proofs Ramanujan often could not give; the
+Fellowship of the Royal Society on 2 May 1918, and of Trinity that
+October; the taxi numbered 1729; and the partition function, where
+p(5) = 7, p(20) = 627, and p(200) = 3,972,999,029,388 — a number nobody
+could have counted by hand.
+
+He went home in 1919, wrote more than 600 formulas in his last year, and
+died on 26 April 1920, aged thirty-two. Those pages became the "lost
+notebook", found by George Andrews in the Wren Library at Trinity in
+1976. His mock theta functions turned up, a century later, in the physics
+of black hole entropy.
+
+Chapters / timestamps (master runs 10:31):
+00:00 Opening
+00:11 Ek clerk ne Cambridge ko chitthi likhi
+00:46 Erode and Kumbakonam
+01:22 Ek chhota ghar
+02:33 The letter
+03:00 Cambridge, 1914
+03:38 1729
+04:10 Partitions
+04:41 Proof baad mein aata hai
+05:51 The lost notebook
+06:19 A hundred years later
+06:42 Ek statue Kumbakonam mein
+07:53 The end, and the legacy
+08:23 Genius: born or made?
+08:46 Trinity College
+10:31 End card
+
+Sources: Ramanujan's collected papers and letters, Hardy's own accounts,
+the Ramanujan lost-notebook literature (Andrews; Berndt), National
+Mathematics Day material, and direct computation of the partition
+numbers quoted in the episode.
+Image credits in the pinned comment and EP70_CREDITS_AND_LICENSES.txt.
+Music: Kevin MacLeod (incompetech.com) — CC BY 4.0.
+
+Ek sawaal: genius paida hota hai, ya banaya jaata hai? Comments mein
+likhiye.
+
+#Ramanujan #Mathematics #NationalMathematicsDay #1729 #Cambridge
+#unseenreality #scienceinhindi
+
+====================================================================
+3. TAGS
+====================================================================
+Srinivasa Ramanujan, Ramanujan 1729, Hardy Ramanujan, partition function,
+mock theta functions, lost notebook, National Mathematics Day, Trinity
+College Cambridge, FRS 1918, Kumbakonam, Erode, Indian mathematics,
+taxicab number, black hole entropy, science in hindi, unseen reality
+
+====================================================================
+4. PINNED COMMENT (credits)
+====================================================================
+Photographs of Srinivasa Ramanujan in 1913 (public domain) and at
+Cambridge (Charles F. Wilson, public domain); G. H. Hardy (public
+domain); Trinity College Great Court (Rafa Esteve, CC BY-SA 4.0); Wren
+Library, Trinity (Hans Wolff, public domain); Ramanujan's house and the
+Sarangapani temple street, Kumbakonam (Prabhachatterji, CC BY-SA 4.0);
+Ramanujan's birthplace, Erode (Vassia Atanassova, CC BY-SA 4.0); the
+SASTRA statue (Dcrjsr, CC BY 3.0); Rogers-Ramanujan function plot
+(Empetrisor, CC BY-SA 4.0). Music: Kevin MacLeod (CC BY 4.0).
+Full list: EP70_CREDITS_AND_LICENSES.txt
+
+====================================================================
+5. END SCREEN / CARDS
+====================================================================
+- End screen: link EP65 (Brahmagupta) and EP62 (Aryabhata) — the science
+  history trio.
+- Playlist: "Indian Science History".

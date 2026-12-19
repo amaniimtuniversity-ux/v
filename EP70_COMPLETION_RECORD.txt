@@ -1,0 +1,108 @@
+UNSEEN REALITY — EPISODE 70
+COMPLETION RECORD
+"Ramanujan: The Clerk Who Rewrote Mathematics"
+Closed 2026-11-24. Seventh episode under publish-then-delete.
+
+====================================================================
+1. DELIVERED
+====================================================================
+MASTER
+  ep70_ramanujan.mp4
+  1920x1080 · 30 fps · 631.00 s (10 min 31 s) · 70.7 MB · 951 kb/s
+  H.264 High @ 4.1 + AAC 160k 48 kHz stereo, faststart
+  Integrated loudness -16.7 LUFS · true peak -1.2 dBFS · LRA 8.1 LU
+
+SHORTS (1080x1920)
+  ep70_short1.mp4  26.2 s  3.8 MB  the letter            (S02)
+  ep70_short2.mp4  31.0 s  3.3 MB  1729                  (S04)
+  ep70_short3.mp4  26.5 s  4.4 MB  the lost notebook     (S06)
+
+THUMBNAIL
+  ep70_thumbnail.jpg 1280x720 — the 1913 Ramanujan portrait on the right,
+  "MADRAS, 1913 / A CLERK WROTE TO CAMBRIDGE / 120 theorems. No proofs. /
+  RAMANUJAN".
+
+TEXT
+  ep70_youtube_upload_kit.txt · ep70_shorts_reels_kit.txt
+  ep70_fact_check_and_sources.txt · EP70_CREDITS_AND_LICENSES.txt
+  ep70_duplicate_check.txt · ep70_production_notes/
+  NARRATION_HINGLISH_voice00.txt · ur_studio/ep70_spec.json
+
+====================================================================
+2. STRUCTURE (14 chapters, 42 shots, 10 plates)
+====================================================================
+  0:00  opener, EPISODE 70
+  0:11  ek clerk ne Cambridge ko chitthi likhi
+  0:46  Erode and Kumbakonam
+  1:22  interlude: ek chhota ghar
+  2:33  the letter                          <- Short 1
+  3:00  Cambridge, 1914
+  3:38  1729                                <- Short 2
+  4:10  partitions
+  4:41  interlude: proof baad mein aata hai
+  5:51  the lost notebook                   <- Short 3
+  6:19  a hundred years later
+  6:42  interlude: ek statue Kumbakonam mein
+  7:53  the end, and the legacy
+  8:23  genius: born or made?
+  8:46  interlude: Trinity College
+ 10:31  end card
+Ends on: "genius paida hota hai, ya banaya jaata hai?"
+
+====================================================================
+3. DECISIONS
+====================================================================
+- The episode is built on two objects: one letter and one notebook. That
+  is deliberate — EP62 and EP65 already used the "ancient Indian glory"
+  spine, and a third would have felt like a rerun. The duplicate check
+  records this openly.
+- No cause of death is given (hepatic amoebiasis vs the older
+  tuberculosis accounts), and no place of death (sources say Madras,
+  other sources Kumbakonam). Date and age only.
+- The partition numbers were COMPUTED for this episode with an exact
+  dynamic-programming algorithm: p(5)=7, p(20)=627,
+  p(200)=3,972,999,029,388. The narration says p(200) is "teen trillion
+  se bhi zyada" and the stat card carries the digits, because thirteen
+  digits read aloud are noise.
+
+====================================================================
+4. IMAGES AND MUSIC
+====================================================================
+10 plates: the 1913 portrait (PD), the Cambridge group photograph
+(Charles F. Wilson, PD), G. H. Hardy (PD), Trinity Great Court (CC BY-SA
+4.0), the Wren Library (PD), Ramanujan's house and Sarangapani temple
+street in Kumbakonam (CC BY-SA 4.0), the Erode birthplace (CC BY-SA
+4.0), the SASTRA statue (CC BY 3.0), and a Rogers-Ramanujan domain
+colouring plot (CC BY-SA 4.0) used the way a map is used.
+Rejected: a modern oil painting, a museum-exhibit snapshot, a
+white-background function plot.
+Music: Snowdrop / Bittersweet / Fretless — Kevin MacLeod, CC BY 4.0.
+
+====================================================================
+5. QC — AND THE ONE REAL DEFECT THIS EPISODE HAD
+====================================================================
+- Duplicate check before render: 0 caption clashes, 0 plate clashes.
+- Contact sheet: two caption/plate mismatches. (a) "Hardy proof maangta
+  tha" sat on a Wren Library exterior -> moved to the Ramanujan portrait
+  as "Result the. Proof nahi the."; (b) the 1729 line sat on a Trinity
+  exterior -> moved to Hardy's portrait. Both chapters re-rendered with
+  REUSE_SEGMENTS=1.
+- FILE SIZE: the first master came out at 96 MB — the busiest plate (a
+  full-colour domain-colouring plot with motion) forced a very high
+  bitrate, and 96 MB is dangerously close to GitHub's 100 MB per-file
+  limit. Re-encoded once at crf 30 with slow preset: 70.7 MB, no visible
+  difference at this content. This is the first episode where the
+  storage limit, not quality, set the encoder settings.
+- Loudness: two-pass loudnorm folded into the same re-encode.
+
+====================================================================
+6. PUSH / CLEANUP
+====================================================================
+Pushed to GitHub (repo files + release tag ep70 with 4 MP4 assets), then
+local MP4s deleted.
+
+====================================================================
+7. SLATE STATUS
+====================================================================
+EP64-EP70 are complete. The planned slate ends here; new topics needed
+before the next build.

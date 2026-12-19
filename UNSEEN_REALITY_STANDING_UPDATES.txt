@@ -706,3 +706,42 @@ NEW LESSONS
 
 WORKSPACE: no video files kept.
 Next: EP68 = solar storms / space weather.
+
+====================================================================
+EPISODE 68 — "SOLAR STORMS: THE DAY THE SUN COULD SWITCH OFF THE WORLD"
+Appended 2026-11-24.
+====================================================================
+DELIVERED
+- Master ep68_solarstorm.mp4 — 1080p30, 637.60 s (10:37), 65.3 MB,
+  -16.7 LUFS / TP -1.2 dBFS / LRA 11.9 LU.
+- Shorts ep68_short1/2/3.mp4 — 28.1 / 28.3 / 36.4 s.
+- Thumbnail ep68_thumbnail.jpg — the real February 2026 X-class flare,
+  "THE SUN TURNED OFF A COUNTRY / 1859 · 2026".
+- Kits: upload, shorts, fact-check, credits, duplicate check, completion
+  record, narration, ur_studio/ep68_spec.json.
+- Pushed: repo files + release tag ep68 (4 MP4 assets), local MP4s
+  deleted.
+
+NEW LESSONS
+1. A SUN EPISODE DIES OF REPETITION. The first cut used the same yellow
+   SDO disc in five shots and the back half looked like a screensaver.
+   Any object with one canonical image needs at least three genuinely
+   different views (white light / H-alpha / EUV / eclipse corona), or the
+   episode needs more non-Sun plates (grid, instrument, archive).
+2. LOUDNESS: single-pass loudnorm does NOT hit the target. It landed at
+   -17.2 when asked for -16.5. Do the two-pass (measure with
+   print_format=json, then feed measured_I/TP/LRA/thresh + offset=0.71
+   with linear=true). Video can be stream-copied, so the fix costs ~70 s
+   and does not touch picture quality.
+3. DUPLICATE CHECK MUST RUN ON THE PLATE *SOURCE*, not the file name.
+   Two plates collided by name with EP59/EP66 (cme, pslv). Renaming them
+   would have hidden the collision rather than fixing it — replace the
+   actual imagery, then rename (cme68, pslv68).
+4. TIMESTAMP KITS: compute chapter starts from the spec
+   (lead + speech + gap + fades), not by eyeballing the master.
+5. PLATE ORDER IS PACING. Interludes placed between dated storms (1859 →
+   1989 → 2026) carried the story forward; three interludes in a row at
+   the end (an early bug in mkspec ordering) would have killed it.
+
+WORKSPACE: no video files kept.
+Next: EP69 = BAS, India's Antarctic station.

@@ -1,0 +1,502 @@
+{
+ "ep": 68,
+ "title": "Solar Storms: The Day the Sun Could Switch Off the World",
+ "tagline": "1859, 1989, 2026 \u2014 aur agla",
+ "cta": "Ek din pehle warning mil jaaye to aap sabse pehle kya band karte? Comments mein likhiye.",
+ "outro_sub": "Sources and image credits: description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep68",
+ "music": "/home/user/.cache/ep68/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 34.0,
+ "gap": 5.5,
+ "out": "/home/user/ep68_solarstorm.mp4",
+ "short_prefix": "/home/user/ep68_short",
+ "short_chapters": [
+  "S02",
+  "S04",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "audio": "/home/user/.cache/ep68/audio/S00.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/aurora.jpg",
+     "caption": "Pehli September, 1859.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/carrington.jpg",
+     "caption": "Carrington ne sooraj par safed roshni dekhi.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "1 Sep 1859",
+      "pehla solar flare, records mein"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/telegraph.jpg",
+     "caption": "Satrah ghante baad: telegraph lines mein current.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/aurora_polar.jpg",
+     "caption": "Us raat aurora Panama tak dikha.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "audio": "/home/user/.cache/ep68/audio/S01.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/cme68.jpg",
+     "caption": "Teen khatre: flare, CME, aur solar wind.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "CME",
+      "1-3 din ka safar"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/sdo_sun.jpg",
+     "caption": "Flare ki roshni aath minute mein pahunchti hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "8 min",
+      "sooraj se zameen"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/flare2026.jpg",
+     "caption": "2026: ek X-class flare, bilkul aisa hi.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "audio": "/home/user/.cache/ep68/audio/X1.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/carrington.jpg",
+     "caption": "1859. Ek raat.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/aurora_polar.jpg",
+     "caption": "Poori duniya ne dekha.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep68/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/telegraph.jpg",
+     "caption": "Battery nikaal do \u2014 line phir bhi chalti rahi.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/carrington.jpg",
+     "caption": "Bombay ke Colaba magnetometer ne woh raat record ki.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/aurora_polar.jpg",
+     "caption": "Aurora Panama tak. Akhbaar roshni mein padhi.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "-1750 nT",
+      "Carrington storm, estimated"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/home/user/.cache/ep68/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/sun_halpha.jpg",
+     "caption": "March 1989: ek active region, kai flares.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "-589 nT",
+      "Dst, 13 March 1989"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/grid.jpg",
+     "caption": "Quebec ka grid 92 second mein gir gaya.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "92 s",
+      "poora grid collapse"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/aurora.jpg",
+     "caption": "Aurora Texas aur Florida tak.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep68/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/grid.jpg",
+     "caption": "GIC: transformer ka core saturate, aur garam.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/aurora.jpg",
+     "caption": "Aasman ka current zameen par voltage banaata hai.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "audio": "/home/user/.cache/ep68/audio/X2.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/telegraph.jpg",
+     "caption": "Battery nahi. Aasman.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/grid.jpg",
+     "caption": "1989. Quebec. Andhera.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/home/user/.cache/ep68/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/starlink.jpg",
+     "caption": "Feb 2022: 38 Starlink satellites jalke wapas.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "38 of 49",
+      "G1 storm, Feb 2022"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/sdo_sun.jpg",
+     "caption": "Hawa garam hui \u2014 aur drag badh gaya.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/aurora.jpg",
+     "caption": "May 2024, G5: 10,000 satellites ne orbit badla.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "G5",
+      "May 2024"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep68/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/flare2026.jpg",
+     "caption": "Jan 2026: AR 4341, X1.9 flare.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "X1.9",
+      "18 January 2026"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/cme68.jpg",
+     "caption": "Full halo CME \u2014 seedha hamari taraf.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "25 h",
+      "Sun se Earth tak"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/aurora.jpg",
+     "caption": "G4 storm. Aurora Alabama tak. S4 radiation storm.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "S4",
+      "first since 2003"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "audio": "/home/user/.cache/ep68/audio/S07.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/cme68.jpg",
+     "caption": "Waqt: 8 minute, 15-60 ghante, ya 1 ghanta.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "L1",
+      "~1 ghanta pehle alert"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/aurora_polar.jpg",
+     "caption": "L1 point par ek satellite \u2014 wahi trick.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/sdo_sun.jpg",
+     "caption": "Isliye sooraj ke aur paas jaana padta hai.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "audio": "/home/user/.cache/ep68/audio/X3.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/starlink.jpg",
+     "caption": "2022. 38 satellites.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/aurora.jpg",
+     "caption": "2024. G5.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/home/user/.cache/ep68/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/pslv68.jpg",
+     "caption": "Sep 2023: PSLV-C57, Aditya-L1.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "L1",
+      "halo orbit, 6 Jan 2024"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/flare2026.jpg",
+     "caption": "Feb 2025: SUIT ne pehli baar X6.3 ka kernel dekha.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/cme68.jpg",
+     "caption": "VELC: 1.3 lakh km upar shock, 1,700 km/s.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "1,700 km/s",
+      "27 May 2024"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/corona.jpg",
+     "caption": "2026: Aditya-L1 + Proba-3, pehla CME energy budget.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "audio": "/home/user/.cache/ep68/audio/S09.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/grid.jpg",
+     "caption": "India: lambi lines, purane transformers.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/aurora.jpg",
+     "caption": "Agla storm bina bulaye aayega.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/sdo_sun.jpg",
+     "caption": "Ek din pehle warning mile to?",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "audio": "/home/user/.cache/ep68/audio/X4.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/pslv68.jpg",
+     "caption": "2023. Aditya-L1.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep68/plate/corona.jpg",
+     "caption": "Ab aankh sooraj par hai.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  }
+ ]
+}

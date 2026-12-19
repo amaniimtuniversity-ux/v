@@ -1,0 +1,140 @@
+UNSEEN REALITY — EPISODE 68
+NARRATION — HINGLISH, voice-00
+Title (English): "Solar Storms: The Day the Sun Could Switch Off the World"
+Rule: 10 spoken beats. S02 / S04 / S06 are SHORT-SAFE.
+
+====================================================================
+S00 — HOOK (target 38 s)
+====================================================================
+Pehli September, 1859. Ek angrez astronomer sooraj ko dekh raha tha.
+Achanak sooraj ke ek dhabbe ke upar safed roshni chamki — paanch minute
+ki ek aag, jo itni chhoti lagi ki usne socha kuch nahi hua.
+
+Satrah ghante baad zameen par ek toofan aaya. Telegraph ki lines
+aag pakadne lagi, operatoron ko current ka jhatka laga, aur Bombay ki
+observatory ka magnetic needle pagal ho gaya.
+
+Yeh kahani ek sau pachhas saal purani hai. Aur aaj bhi, ek din, wahi
+cheez ek modern mulk ki bijli baandh sakti hai.
+
+====================================================================
+S01 — SOORAJ MEIN KYA HOTA HAI (target 30 s)
+====================================================================
+Teen alag cheezein, teen alag khatre.
+
+Pehla: solar flare. Sooraj ke upar ek flash — roshni aath minute mein
+pahunchti hai. Isse HF radio mar jaata hai, airline ke pilots radio sun nahi paate.
+Doosra: CME — coronal mass ejection. Charged plasma ka ek badal, jo
+ek din se teen din mein pahunchta hai. Asli khatra yahi hai.
+Teesra: solar wind, jo hamesha chalta rehta hai, aur kabhi-kabhi coronal
+hole se tez ho jaata hai.
+
+CME sun ke saath nahi aata bina chetavni ke. Par galti yeh hai ki log
+samajhte hain yeh sirf Norway ka aasman hai.
+
+====================================================================
+S02 — SHORT 1: 1859 (target 27 s)  [SHORT-SAFE]
+====================================================================
+Samjho us raat kaisa laga hoga.
+
+Telegraph offices mein kagaz jalne laga. Operators ne battery nikaal di,
+aur line phir bhi kaam karti rahi — kyunki current aasman se aa raha tha,
+battery se nahi. Boston mein logon ne aadhi raat ko akhbaar padh liya.
+Aur Bombay mein Colaba ki observatory ka magnetometer — usne woh raat
+record kar li.
+
+Us ek raat ko aaj hum Carrington Event kehte hain.
+
+====================================================================
+S03 — QUEBEC 1989 (target 37 s)
+====================================================================
+Ab aao 1989 mein. March ki ek raat, sawa teen baje. Canada, Quebec.
+
+Ek solar storm ne Quebec ke grid mein current bheja. Do minute se bhi kam
+mein poora grid gir gaya — hazaron kilometre lambi transmission lines,
+zameen se aasman tak, ek antenna ki tarah.
+Har transformer ka core magnet se bhar gaya, voltage hilne laga, safety
+relay ne trip kiya, aur cascade shuru ho gaya.
+
+Chhe million log andhere mein, nau ghante tak, minus pandrah degree
+Celsius mein. New Jersey mein ek transformer permanently jal gaya.
+
+Ek solar storm, ek raat mein, ek poori province.
+
+====================================================================
+S04 — SHORT 2: TRANSFORMER (target 21 s)  [SHORT-SAFE]
+====================================================================
+CME nikal chuki hai. Ab zameen par kya hota hai?
+
+Jab aasman mein ek bada current chalta hai, woh zameen ke upar magnetic
+field ko hilaata hai. Magnetic field badalne se long wire mein voltage ban
+jaata hai — usko geomagnetically induced current kehte hain.
+
+Yeh current transformer ke core ko saturate kar deta hai, aur transformer
+garam ho jaata hai. Transmission line jitni lambi, khatra utna hi zyada.
+
+====================================================================
+S05 — SATELLITES AUR AAM AADMI (target 31 s)
+====================================================================
+February 2022. SpaceX ne ek launch mein unchaas satellite bheje. Kuch din
+baad ek chhota, G1 level solar storm aaya.
+
+Upar ki hawa garam hui, thermosphere phail gaya, aur hawa ki rosh se
+satellite neeche khich gaye. Unchaas mein se adtees jalke wapas aa gaye.
+
+May 2024, G5 storm: duniya ke lagbhag das hazaar satellites ne ek saath
+apna orbit badla — record. GPS, aviation, HF radio, aur bijli — sab par
+rokein lagi. Aur yeh sab tab hua jab hum so rahe the.
+
+====================================================================
+S06 — SHORT 3: JANUARY 2026 (target 29 s)  [SHORT-SAFE]
+====================================================================
+Ab pichhla saal. January 2026 ka asar waqai hua.
+
+Ek sunspot region, AR 4341, se X1.9 flare aaya — aur ek poora halo CME
+nikla, seedha hamari taraf. Us CME ne sirf pachhees ghante mein earth tak ka safar kiya —
+1000 km per second se tez.
+
+G4 severe storm pahuncha. S4 radiation storm — aisa 2003 ke baad pehli
+baar. Aurora Alabama tak dikha. Aur sab kuch ek paanch minute ki flash se
+shuru hua tha.
+
+====================================================================
+S07 — CHETAVNI KA SAMAY (target 24 s)
+====================================================================
+To chetavni kitna pehle milti hai?
+
+Flare ki roshni aath minute mein pahunchti hai — utna hi waqt milta hai.
+CME ke liye pandrah se saath ghante. Aur L1 point par ek satellite
+rakho, to CME ki speed aur disha ek ghanta pehle pata chal jaati hai.
+
+Isliye sooraj ke aur paas jaana padta hai — CME ko uske bachpan mein
+pakadne ke liye.
+
+====================================================================
+S08 — ADITYA-L1 (target 35 s)
+====================================================================
+September 2023: ISRO ne Aditya-L1 bheja — PSLV-C57 se, aur January 2024
+mein woh L1 point ke halo orbit mein pahuncha. Wahan se sooraj par kabhi
+raat nahi padti.
+
+VELC — corona ka coronagraph, jo sooraj ke kinare ke bilkul paas se dekhta
+hai. SUIT — near-ultraviolet mein, photosphere se chromosphere tak.
+February 2025 mein SUIT ne duniya ko pehli baar ek X6.3 flare ka kernel
+dikhaya.
+May 2024 mein VELC ne sooraj se ek lakh tees hazaar kilometre upar ek
+shock pakda — satrah sau kilometre per second.
+
+Aur 2026 mein Aditya-L1 aur Europe ke Proba-3 ne milkar pehli baar ek CME
+ka poora energy budget banaya.
+
+====================================================================
+S09 — OUTRO + SAWAAL (target 27 s)
+====================================================================
+Sun abhi apne cycle ke neeche ja raha hai — par bade storms theek isi waqt
+aate hain, jab sooraj thoda shaant dikhta hai. Isliye 2026 abhi khatam nahi
+hua.
+
+Aur India ke liye seedha sawaal: lambi lines, purane transformers,
+satellite timing. Ek din pehle warning mil jaaye to aap sabse pehle kya
+band karte? Comments mein likhiye.

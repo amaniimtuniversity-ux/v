@@ -1,0 +1,77 @@
+UNSEEN REALITY — EPISODE 68
+IMAGE AND MUSIC CREDITS / LICENCES
+"Solar Storms: The Day the Sun Could Switch Off the World"
+
+Every visual is a real photograph, a real instrument image or a real
+archival drawing. No CGI, no AI-generated imagery, no reconstructions.
+
+====================================================================
+PLATES USED ON SCREEN (10 plates)
+====================================================================
+1. carrington — Richard Carrington's own drawing of the sunspot group of
+   1859, from his published observations.
+   File:Carrington Richard drawing of 1859 sunspots.jpeg
+   Credit: Richard Christopher Carrington   Licence: Public domain
+   Note: shown as a framed archival plate on a dark ground (the drawing
+   is a scan of a printed page; blowing it up would look like a fake).
+
+2. telegraph — a J.H. Bunnell & Co. telegraph key and sounder of the kind
+   in use in the 1859-1900 period.
+   Credit: NPS photo (museum object)      Licence: Public domain
+   HONESTY NOTE: this is a museum instrument of the era, not the exact key
+   that sparked in 1859; no such photograph exists.
+
+3. sdo_sun — full-disc Sun in extreme ultraviolet, NASA Solar Dynamics
+   Observatory (SDO).
+   Credit: NASA/GSFC/SDO                Licence: Public domain
+
+4. cme68 — a coronal mass ejection seen by a space coronagraph, 20 May
+   2024.
+   Credit: European Space Agency        Licence: CC BY-SA 3.0 IGO
+
+5. flare2026 — an X-class flare observed by SDO in February 2026 (NASA
+   Scientific Visualization Studio).
+   Credit: NASA's Scientific Visualization Studio / NASA SDO
+   Licence: Public domain
+
+6. aurora — the G5 aurora of May 2024 over Tuntorp, Lysekil, Sweden.
+   Credit: W.carter                      Licence: CC BY-SA 4.0
+
+7. aurora_polar — the northern auroral oval seen from space on
+   15 May 2024 (NOAA/NESDIS).
+   Credit: NOAA                          Licence: Public domain
+
+8. grid — a high-voltage substation at night.
+   Credit: Unnerving duck                Licence: CC BY-SA 4.0
+   Note: a real substation, not pictured as any specific country's grid.
+
+9. starlink — a Starlink satellite train crossing the sky, 2020.
+   Credit: Steve Elliott                 Licence: CC BY-SA 2.0
+
+10. pslv68 — PSLV-XL (C57), the Aditya-L1 launch vehicle, on the pad.
+    Credit: ISRO                         Licence: CC BY 3.0
+
+REJECTED SOURCES
+- Any Aditya-L1 spacecraft artwork: those are ISRO renders, and this
+  channel does not use CGI.
+- Two earlier picks (a SOHO LASCO frame and a second PSLV frame) were
+  dropped because EP59 and EP66 had already used them.
+
+====================================================================
+MUSIC
+====================================================================
+Kevin MacLeod (incompetech.com), CC BY 4.0: "Interloper", "Anguish",
+"Decline". Darker, more driving beds than EP67 — this is a threat episode.
+
+====================================================================
+ATTRIBUTION TEXT FOR THE DESCRIPTION
+====================================================================
+Carrington 1859 sunspot drawing (PD); telegraph key and sounder, NPS
+museum photo (PD); NASA SDO full-disc Sun and the February 2026 X-class
+flare (PD); CME coronagraph image, ESA (CC BY-SA 3.0 IGO); May 2024 G5
+aurora (W.carter, CC BY-SA 4.0); NOAA auroral oval from space (PD);
+substation at night (Unnerving duck, CC BY-SA 4.0); Starlink train
+(Steve Elliott, CC BY-SA 2.0); PSLV-XL C57 / Aditya-L1 (ISRO, CC BY 3.0).
+Music: Kevin MacLeod — CC BY 4.0.
+Share-alike note: plates 4, 6, 8, 9 and 10 include CC BY-SA / CC BY
+material; those frames stay under their licences.

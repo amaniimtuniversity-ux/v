@@ -1,0 +1,48 @@
+UNSEEN REALITY — EPISODE 68
+DUPLICATE CHECK — run 2026-11-24, BEFORE the master render
+
+====================================================================
+A. TOPIC CHECK
+====================================================================
+EP68 topic: solar storms / space weather — Carrington 1859, Quebec 1989,
+Starlink 2022, January 2026, Aditya-L1.
+Archived specs compared: 25 (ep37 … ep67).
+Closest earlier episodes:
+- EP59 Lagrange Points  -> EP68 mentions L1 only as the place Aditya-L1
+                           sits; the L1 mechanics are NOT retold
+- EP62 Aryabhata        -> ancient/early Indian astronomy, no overlap
+- EP64 2024 YR4 / EP45 DART -> asteroid hazard, a different threat
+- EP43 ISS / EP44 Tiangong  -> satellites as hardware, not as storm
+                               casualties
+Verdict: FIRST space-weather episode in the archive. The Sun has appeared
+as a background object (EP59, EP50) but never as the subject.
+
+====================================================================
+B. CAPTION CHECK (machine)
+====================================================================
+39 captions in ur_studio/ep68_spec.json vs every caption in the 25
+archived specs -> 0 exact overlaps.
+
+====================================================================
+C. PLATE CHECK (machine)
+====================================================================
+First pass found 2 collisions:
+  - cme.jpg  already used in EP59  -> replaced with a different coronagraph
+    frame (ESA, 2024 CME) and renamed cme68.jpg
+  - pslv.jpg already used in EP66  -> replaced with a second PSLV-C57
+    frame and renamed pslv68.jpg
+Second pass: 10 plates vs 25 archived specs -> 0 overlaps.
+
+====================================================================
+D. FIGURE CONSISTENCY
+====================================================================
+- Aditya-L1 launch 2 Sep 2023 / halo orbit 6 Jan 2024 — used only here.
+- L1 ("1.5 million km sunward") matches the figure used in EP59.
+- ISRO dates (PSLV-C57, Proba-3 launched on PSLV-XL 5 Dec 2024) are
+  consistent with how Indian launches were described in EP66/EP67.
+
+====================================================================
+E. RESULT
+====================================================================
+PASS. Topic unique, captions 0 clashes, plates 0 clashes after two
+replacements, figures consistent with the archive.

@@ -1,0 +1,105 @@
+UNSEEN REALITY — EPISODE 68
+COMPLETION RECORD
+"Solar Storms: The Day the Sun Could Switch Off the World"
+Closed 2026-11-24. Fifth episode under publish-then-delete.
+
+====================================================================
+1. DELIVERED
+====================================================================
+MASTER
+  ep68_solarstorm.mp4
+  1920x1080 · 30 fps · 637.60 s (10 min 37 s) · 65.3 MB · 772 kb/s
+  H.264 + AAC 160k 48 kHz stereo, faststart
+  Integrated loudness -16.7 LUFS · true peak -1.2 dBFS · LRA 11.9 LU
+  (the render came out at -17.5 LUFS; two-pass loudnorm brought it to
+  -16.7 to match EP66/EP67)
+
+SHORTS (1080x1920)
+  ep68_short1.mp4  28.1 s  3.2 MB  the night the telegraph ran on sky (S02)
+  ep68_short2.mp4  28.3 s  3.6 MB  why a solar storm cooks a transformer (S04)
+  ep68_short3.mp4  36.4 s  5.5 MB  January 2026, 25 hours (S06)
+
+THUMBNAIL
+  ep68_thumbnail.jpg 1280x720 — the real February 2026 X-class flare on
+  the right, "SOLAR STORM / THE SUN TURNED OFF A COUNTRY / 1989, Quebec:
+  6 million in the dark / 1859 · 2026".
+
+TEXT
+  ep68_youtube_upload_kit.txt · ep68_shorts_reels_kit.txt
+  ep68_fact_check_and_sources.txt · EP68_CREDITS_AND_LICENSES.txt
+  ep68_duplicate_check.txt · ep68_production_notes/
+  NARRATION_HINGLISH_voice00.txt · ur_studio/ep68_spec.json
+
+====================================================================
+2. STRUCTURE (14 chapters, 39 shots, 12 plates)
+====================================================================
+  0:00  opener, EPISODE 68
+  0:11  1 September 1859
+  0:50  three different dangers (flare / CME / solar wind)
+  1:30  interlude: 1859, ek raat
+  2:26  battery out, the line still worked      <- Short 1
+  2:56  1989: Quebec, 92 seconds
+  3:38  what a CME does to a transformer        <- Short 2
+  4:08  interlude: battery nahi, aasman
+  5:04  2022: 38 satellites
+  5:43  2026: it happened again                 <- Short 3
+  6:21  how much warning we get
+  6:48  interlude: 2022 / 2024
+  7:46  Aditya-L1
+  8:40  the question for India
+  9:06  interlude: 2023
+ 10:37  end card
+Ends on: "ek din pehle warning mil jaaye to aap sabse pehle kya band
+karte?"
+
+====================================================================
+3. WHY THIS STRUCTURE
+====================================================================
+The episode had to earn the 2026 hook without becoming a prophecy
+episode. So it runs on three dated storms — 1859, 1989, 2026 — with the
+mechanism (what GIC does to a transformer) wedged between 1989 and 2022,
+and it ends on a question about India's own grid rather than on a
+countdown. Aditya-L1 is the turn: the country in the danger zone is also
+the one that now has an instrument 1.5 million km sunward.
+
+====================================================================
+4. IMAGES AND MUSIC
+====================================================================
+12 plates, all real: Carrington's own 1859 sunspot drawing (PD), an era
+telegraph key and sounder (NPS, PD), SDO full-disc Sun (PD), an ESA
+coronagraph CME (CC BY-SA 3.0 IGO), the February 2026 X-class flare
+(NASA SVS, PD), a May 2024 G5 aurora (CC BY-SA 4.0) and the NOAA polar
+auroral oval (PD), an H-alpha Sun with prominences (CC BY-SA 4.0), a
+total-eclipse corona (CC BY 2.0), a substation at night (CC BY-SA 4.0), a
+Starlink train (CC BY-SA 2.0), PSLV-C57 on the pad (ISRO, CC BY 3.0).
+No CGI. No Aditya-L1 artwork (those are renders).
+Music: Interloper / Anguish / Decline — Kevin MacLeod, CC BY 4.0.
+
+====================================================================
+5. QC
+====================================================================
+- Duplicate check before render: 0 caption clashes; 2 plate clashes
+  (a CME frame used in EP59 and a PSLV frame used in EP66) — both
+  replaced with different frames and renamed, then 0 clashes.
+- 17-frame contact sheet: captions match plates.
+- SECOND PASS because of a real defect: the first cut used the same
+  yellow SDO disc in five places, and the back half of the episode
+  looked repetitive. Added an H-alpha Sun (1989 beat) and a total-eclipse
+  corona (Aditya-L1 payoff + closing interlude), then re-rendered only
+  S03/S08/X4 with REUSE_SEGMENTS=1.
+- Loudness fixed with a two-pass loudnorm (video stream copied, no
+  re-encode of picture).
+- Thumbnail: first crop showed the flare but the headline ran into the
+  Sun; headline re-sized and the source cropped away from a stray blue
+  artifact at the frame edge.
+
+====================================================================
+6. PUSH / CLEANUP
+====================================================================
+Pushed to GitHub (repo files + release tag ep68 with 4 MP4 assets), then
+local MP4s deleted.
+
+====================================================================
+7. NEXT
+====================================================================
+EP69 = BAS (Indian Antarctic station) per the growth plan.

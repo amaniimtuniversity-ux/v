@@ -1,0 +1,102 @@
+UNSEEN REALITY — EPISODE 68
+YOUTUBE UPLOAD KIT
+File: ep68_solarstorm.mp4  (1080p30, ~10:38)
+Thumbnail: ep68_thumbnail.jpg
+
+====================================================================
+1. TITLE
+====================================================================
+Solar Storms: The Day the Sun Could Switch Off the World
+
+====================================================================
+2. DESCRIPTION
+====================================================================
+1 September 1859. An English astronomer was sketching sunspots when a
+white flash broke out across one of them. Five minutes of light. He
+thought little of it.
+
+Seventeen hours later it reached Earth. Telegraph wires threw sparks.
+Operators took their hands off the keys and got shocks. Some stations
+disconnected their batteries and kept sending — running on current that
+came from the sky, not the battery. In Bombay, the magnetometer at the
+Colaba observatory recorded the whole thing. That night is the Carrington
+Event, and it is the strongest solar storm in our records.
+
+In March 1989 the same physics took down an entire Canadian province in
+92 seconds. Six million people in Quebec, nine hours, minus fifteen
+degrees. In February 2022 a storm NOAA classed as "minor" — G1, the
+lowest level — still dragged 38 of 49 freshly launched Starlink
+satellites out of orbit. In May 2024, a G5 storm made about 10,000
+satellites change orbit together, the largest satellite migration on
+record.
+
+And in January 2026 it happened again. Sunspot region AR 4341 fired an
+X1.9 flare and a full-halo CME that crossed 150 million km in 25 hours.
+Severe G4 conditions, an S4 radiation storm not seen since 2003, and
+aurora as far south as Alabama.
+
+This episode is about what a solar storm actually does — to transformers,
+to pipelines, to satellites, to your GPS — and about India's own eyes on
+the Sun: Aditya-L1, in its halo orbit at L1, which in 2025 caught the
+first near-UV image of a flare kernel and, with Europe's Proba-3, built
+the first energy budget of a CME from very close to the Sun.
+
+Chapters / timestamps (master runs 10:37):
+00:00 Opening
+00:11 1 September 1859
+00:50 Three different dangers
+01:30 1859: the night the telegraph ran on sky
+02:26 Battery out, the line still worked
+02:56 1989: Quebec, 92 seconds
+03:38 What a CME does to a transformer
+04:08 Battery nahi. Aasman.
+05:04 2022: 38 satellites
+05:43 2026: it happened again
+06:21 How much warning we get
+06:48 2022. 2024.
+07:46 Aditya-L1
+08:40 The question for India
+09:06 2023. Aditya-L1.
+10:37 End card
+
+Sources: NOAA SWPC storm reports (January 2026), ISRO and IIA on Aditya-L1
+and the VELC/ASPIICS joint study (A&A, 2026), Space Weather papers on the
+February 2022 Starlink loss, contemporary 1859 accounts and the Colaba
+magnetogram reconstruction, Hydro-Québec and Lloyd's storm-risk studies.
+Image credits in the pinned comment and EP68_CREDITS_AND_LICENSES.txt.
+Music: Kevin MacLeod (incompetech.com) — CC BY 4.0.
+
+Ek sawaal: agar ek din pehle warning mil jaaye ki bada solar storm aa
+raha hai, aap sabse pehle kya band karte? Comments mein likhiye.
+
+#SolarStorm #SpaceWeather #CarringtonEvent #Aditya L1 #ISRO #aurora
+#unseenreality #scienceinhindi
+
+====================================================================
+3. TAGS
+====================================================================
+solar storm, space weather, Carrington event 1859, Quebec blackout 1989,
+CME, coronal mass ejection, solar flare, geomagnetic storm, G4 storm,
+Aditya-L1, ISRO solar mission, VELC, SUIT, Proba-3, Lagrange point L1,
+Starlink satellite loss 2022, May 2024 aurora, aurora India, power grid,
+transformer, GIC, NOAA SWPC, science in hindi, unseen reality
+
+====================================================================
+4. PINNED COMMENT (credits)
+====================================================================
+Images: Carrington's 1859 sunspot drawing (public domain); telegraph key
+and sounder, NPS museum photo (public domain); NASA SDO full-disc Sun and
+the 2026 X-class flare (public domain, NASA SVS); ESA/NASA coronagraph
+image of a CME (ESA, CC BY-SA 3.0 IGO); G5 aurora of May 2024 (W.carter,
+CC BY-SA 4.0); NOAA north-polar aurora view (public domain); substation at
+night (Unnerving duck, CC BY-SA 4.0); Starlink train over the UK (Steve
+Elliott, CC BY-SA 2.0); PSLV-XL C57 / Aditya-L1 on the pad (ISRO, CC BY
+3.0). Music: Kevin MacLeod, CC BY 4.0. Full list:
+EP68_CREDITS_AND_LICENSES.txt
+
+====================================================================
+5. END SCREEN / CARDS
+====================================================================
+- End screen last 20 s: link EP59 (Lagrange Points — the parking spots
+  Aditya-L1 lives in) and EP64/EP45 (space hazards).
+- Playlist: "Space Weather & The Sun".

@@ -1,0 +1,163 @@
+UNSEEN REALITY — EPISODE 68
+FACT CHECK AND SOURCES
+"Solar Storms: The Day the Sun Could Switch Off the World"
+
+====================================================================
+1. THE CARRINGTON EVENT, 1859
+====================================================================
+CLAIM  On 1 September 1859 Richard Carrington saw a white-light flare
+       above a sunspot group; it lasted about five minutes.
+SRC    Carrington's own published account; Richard Hodgson saw the same
+       flare independently.
+STATUS Confirmed. Narration says "paanch minute".
+
+CLAIM  The storm reached Earth about 17 hours later; the CME transit of
+       17.6 hours is the fastest on record.
+SRC    Standard reconstruction of the event; 17.6 h is the figure most
+       often quoted in the literature.
+STATUS Confirmed ("satrah ghante").
+
+CLAIM  Telegraph lines sparked and shocked operators; some stations kept
+       sending with their batteries disconnected, running on the induced
+       current.
+SRC    Contemporary newspaper reports and operator logs; widely
+       reproduced in the literature.
+STATUS Confirmed.
+
+CLAIM  Aurora was seen as far as Panama/Hawaii/Cuba, and in Boston a
+       newspaper could be read at midnight by auroral light.
+SRC    Contemporary reports; aurora reached ~18° corrected geomagnetic
+       latitude.
+STATUS Confirmed, but note: the video says "aurora Panama tak dikha"
+       (southernmost), which is the most-cited limit. The Boston
+       newspaper detail is spoken in the Short version only.
+
+CLAIM  The Colaba (Bombay) magnetometer recorded the storm, and the
+       reconstruction from that trace gives a minimum Dst of roughly
+       -1750 nT.
+SRC    Reconstruction of the Colaba magnetogram (the trace did not go
+       off-scale, which is why it is so valuable).
+STATUS Confirmed as a RECONSTRUCTION, and the on-screen stat says
+       "estimated". The narration only says Colaba recorded the night,
+       which is not in doubt.
+
+====================================================================
+2. QUEBEC, 13 MARCH 1989
+====================================================================
+CLAIM  A geomagnetic storm collapsed the Hydro-Québec grid in about
+       92 seconds; 6 million people lost power for around 9 hours.
+SRC    Hydro-Québec and the standard engineering accounts; Dst reached
+       about -589 nT.
+STATUS Confirmed. Narration says "do minute se bhi kam" and "nau ghante".
+
+CLAIM  It was cold — about minus 15 °C.
+SRC    Contemporary reporting, widely repeated.
+STATUS Confirmed.
+
+CLAIM  A transformer at a New Jersey nuclear station was permanently
+       damaged.
+SRC    The Salem Generating Station step-up transformer failure is the
+       standard example.
+STATUS Confirmed.
+
+CLAIM  Long transmission lines act like antennas for geomagnetically
+       induced currents, and poor ground conductivity (the Canadian
+       Shield) made Quebec worse.
+SRC    Lloyd's / engineering literature on solar storm risk.
+STATUS Confirmed.
+
+====================================================================
+3. SATELLITES
+====================================================================
+CLAIM  3 February 2022: 49 Starlink satellites launched; 38 re-entered.
+       The storm was only G1.
+SRC    Fang et al., Space Weather (2022); NOAA SWPC / CIRES releases.
+STATUS Confirmed. Later work (2024) adds that low insertion altitude and
+       low mass-to-area ratio also contributed — the video does not claim
+       space weather was the only cause, and says "hawa garam hui, drag
+       badh gaya".
+
+CLAIM  May 2024 was a G5 storm; roughly 10,000 satellites made a
+       coordinated orbit change, the largest migration on record.
+SRC    May 2024 storm documentation; Dst reached about -412 nT.
+STATUS Confirmed.
+
+====================================================================
+4. JANUARY 2026
+====================================================================
+CLAIM  18 January 2026: region AR 4341 produced an X1.9 flare and a
+       full-halo CME; the CME crossed to Earth in about 25 hours at more
+       than 1,000 km/s.
+SRC    NOAA SWPC alerts and watches for 18-20 January 2026.
+STATUS Confirmed.
+
+CLAIM  G4 severe storm levels on 19-20 January 2026; an S4 radiation
+       storm, the first since October 2003.
+SRC    NOAA SWPC: "S4 ... a level SWPC said had not been seen since
+       October 2003".
+STATUS Confirmed.
+
+CLAIM  Aurora reached Alabama; SWPC notified airlines, the FAA, NASA,
+       FEMA and NERC.
+SRC    NOAA SWPC and press reporting, 19-20 January 2026.
+STATUS Confirmed.
+
+====================================================================
+5. WARNING TIMES AND ADITYA-L1
+====================================================================
+CLAIM  Flare light arrives in 8 minutes; CMEs take ~15-72 hours; an L1
+       monitor gives roughly an hour of warning.
+SRC    Standard space-weather operations.
+STATUS Confirmed. (L1 sits 1.5 million km sunward; solar wind at
+       ~500 km/s covers that in under an hour.)
+
+CLAIM  Aditya-L1 launched 2 September 2023 on PSLV-C57; entered a halo
+       orbit around L1 on 6 January 2024.
+SRC    ISRO.
+STATUS Confirmed.
+
+CLAIM  February 2025: SUIT produced the first near-ultraviolet image of
+       an X6.3 flare kernel.
+SRC    ISRO / IIA; reported February 2025.
+STATUS Confirmed.
+
+CLAIM  May 2024: VELC and ground radio observations detected CME-driven
+       shocks about 130,000 km above the Sun's surface, at nearly
+       1,700 km/s.
+SRC    IIA / ISRO release on the 27 May 2024 event.
+STATUS Confirmed ("ek lakh tees hazaar kilometre").
+
+CLAIM  2026: Aditya-L1 (VELC) and ESA's Proba-3 (ASPIICS) jointly
+       measured the mass, density and energy of two CMEs (14 and 16
+       September 2025); published in Astronomy & Astrophysics, 2026.
+SRC    ISRO release, October 2026; Agarwal et al., A&A (2026).
+STATUS Confirmed.
+
+CLAIM  Solar Cycle 25 is now declining, and big storms often occur in the
+       declining phase.
+SRC    NASA/NOAA statements on cycle 25 and its decline; 2026 storm list.
+STATUS Confirmed.
+
+====================================================================
+6. WHAT IS NOT CLAIMED
+====================================================================
+- No claim that a Carrington-class event will hit on any particular date.
+- No claim that Quebec's outage was caused by a single transformer; the
+  cascade is described as a chain (protection systems tripping).
+- The 1859 telegraph instrument shown is a museum piece of the era, not
+  the actual key. The credits say so.
+- The substation plate is a real substation, not a picture of Quebec's
+  grid, and is not captioned as one.
+
+====================================================================
+7. SOURCES
+====================================================================
+- NOAA SWPC news and alerts, 18-21 January 2026; 2026 storm log
+- NOAA SWPC / CIRES, "Minor geomagnetic storm, big impact" (Nov 2022);
+  Fang et al., Space Weather 20(11), 2022
+- ISRO release on the Aditya-L1 + Proba-3 coronagraph study (Oct 2026);
+  Agarwal et al., Astronomy & Astrophysics (2026)
+- ISRO/IIA notes on SUIT (Feb 2025) and the May 2024 shock detection
+- Lloyd's, "Solar Storm Risk to the North American Electric Grid"
+- Contemporary 1859 accounts and the Colaba magnetogram reconstruction
+- Hydro-Québec accounts of the March 1989 collapse
